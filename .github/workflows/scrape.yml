@@ -1,0 +1,92 @@
+name: Scrape MNRE state-wise RE capacity
+
+on:
+  schedule:
+    # 03:30 UTC = 09:00 IST, every day from the 8th to the 25th (MNRE releases "by the 15th")
+    - cron: "30 3 8-25 * *"
+  workflow_dispatch:
+    inputs:
+      retry_failed:
+        description: "Re-try items that failed data checks in an earlier run"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      HAS_SHEET_KEY: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Scrape and check
+        id: scrape
+        run: |
+          if [ "${{ inputs.retry_failed }}" = "true" ]; then
+            python -m scraper.run --retry-failed
+          else
+            python -m scraper.run
+          fi
+
+      - name: Commit data, raw copies and run log
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data raw
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "Data: ${{ steps.scrape.outputs.status || 'error' }} (run ${{ github.run_id }})"
+            git push
+          fi
+
+      - name: Sync Google Sheet
+        if: success() && env.HAS_SHEET_KEY == 'true' && (steps.scrape.outputs.new_data == 'true' || github.event_name == 'workflow_dispatch')
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          SHEET_ID: ${{ vars.SHEET_ID || '11wfGMaV5U46rXZSKj9VVbqk0315umBZ9O4A9yCOLlfc' }}
+        run: python -m scraper.sync_sheet
+
+      - name: Open an issue when the run fails
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "The scraper run failed (status: ${{ steps.scrape.outputs.status || 'error' }})."
+            echo
+            echo "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo
+            [ -f run_summary.md ] && cat run_summary.md
+            echo
+            echo "Items that failed checks are kept only under raw/_failed/. After fixing, run the workflow by hand with 'retry_failed' ticked."
+          } > issue.md
+          gh issue create --title "Scraper failed: run ${{ github.run_id }} ($(date -u +%F))" --body-file issue.md
+
+      - name: Open an issue if MNRE's monthly release is late
+        if: steps.scrape.outputs.late == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="MNRE state-wise data as on ${{ steps.scrape.outputs.expected_as_on }} not yet published"
+          if gh issue list --state open --search "\"$title\" in:title" --json number --jq 'length' | grep -q '^0$'; then
+            gh issue create --title "$title" --body "No state-wise PDF as on ${{ steps.scrape.outputs.expected_as_on }} after the 20th. The scraper is working; MNRE has not released it yet. This issue is not repeated while it stays open."
+          fi

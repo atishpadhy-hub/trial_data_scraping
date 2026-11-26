@@ -1,0 +1,6 @@
+requests>=2.31
+pandas>=2.2
+lxml>=5.0
+pdfplumber==0.11.*
+gspread>=6.1
+google-auth>=2.29
