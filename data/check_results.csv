@@ -1,0 +1,428 @@
+run_id,table,as_on_date,check,subject,parts_sum,reported_total,pct_of_total,passed,note,severity
+45810640852,national_progress,2026-10-31,RE technologies sum to Sub Total (month),All India,3966.95,3966.95,100.0,True,,error
+45810640852,national_progress,2026-10-31,Sub Total + Large Hydro = Total RE (month),All India,4216.95,4216.95,100.0,True,,error
+45810640852,national_progress,2026-10-31,Total RE + Nuclear = Total Non-Fossil (month),All India,4216.95,4216.95,100.0,True,,error
+45810640852,national_progress,2026-10-31,RE technologies sum to Sub Total (FY to date),All India,27875.38,27875.38,100.0,True,,error
+45810640852,national_progress,2026-10-31,Sub Total + Large Hydro = Total RE (FY to date),All India,28775.38,28775.38,100.0,True,,error
+45810640852,national_progress,2026-10-31,Total RE + Nuclear = Total Non-Fossil (FY to date),All India,28775.38,28775.38,100.0,True,,error
+45810640852,national_progress,2026-10-31,RE technologies sum to Sub Total (cumulative),All India,251148.81,251148.81,100.0,True,,error
+45810640852,national_progress,2026-10-31,Sub Total + Large Hydro = Total RE (cumulative),All India,303463.48,303463.48,100.0,True,,error
+45810640852,national_progress,2026-10-31,Total RE + Nuclear = Total Non-Fossil (cumulative),All India,312243.48,312243.48,100.0,True,,error
+45810640852,national_solar_breakdown,2026-10-31,Solar components sum to Solar (GW),All India,174.55,174.55,100.0,True,published in GW to 2 d.p.,error
+45810640852,national_yearwise,2026-10-31,RE technologies sum to Total,Cumulative Achievements (till-31.03.2014),35849.59,35849.59,100.0,True,,error
+45810640852,national_yearwise,2026-10-31,RE technologies sum to Total,2014-15,4100.5,4100.5,100.0,True,,error
+45810640852,national_yearwise,2026-10-31,RE technologies sum to Total,2015-16,7141.3,7141.3,100.0,True,,error
+45810640852,national_yearwise,2026-10-31,RE technologies sum to Total,2016-17,11466.8,11466.81,100.0,True,,error
+45810640852,national_yearwise,2026-10-31,RE technologies sum to Total,2017-18,12093.24,12093.24,100.0,True,,error
+45810640852,national_yearwise,2026-10-31,RE technologies sum to Total,2018-19,8760.56,8760.56,100.0,True,,error
+45810640852,national_yearwise,2026-10-31,RE technologies sum to Total,2019-20,8843.31,8843.31,100.0,True,,error
+45810640852,national_yearwise,2026-10-31,RE technologies sum to Total,2020-21,7548.11,7548.11,100.0,True,,error
+45810640852,national_yearwise,2026-10-31,RE technologies sum to Total,2021-22,14081.97,14081.97,100.0,True,,error
+45810640852,national_yearwise,2026-10-31,RE technologies sum to Total,2022-23,15274.43,15274.43,100.0,True,,error
+45810640852,national_yearwise,2026-10-31,RE technologies sum to Total,2023-24,18484.68,18484.68,100.0,True,,error
+45810640852,national_yearwise,2026-10-31,RE technologies sum to Total,2024-25,28723.65,28723.65,100.0,True,,error
+45810640852,national_yearwise,2026-10-31,RE technologies sum to Total,2025-26,50905.28,50905.28,100.0,True,,error
+45810640852,national_yearwise,2026-10-31,RE technologies sum to Total,2026-27 (1st April 2026-31st October 2026),27889.58,27875.38,100.051,True,,error
+45810640852,national_yearwise,2026-10-31,RE technologies sum to Total,Cumulative Achievements (till-31.10.2026),251148.81,251148.81,100.0,True,,error
+45810640852,national_yearwise,2026-10-31,Years sum to cumulative,Wind Power,59529.68,59529.67,100.0,True,consistency of MNRE's historical series,warning
+45810640852,national_yearwise,2026-10-31,Years sum to cumulative,Solar Power,174547.05,174547.05,100.0,True,consistency of MNRE's historical series,warning
+45810640852,national_yearwise,2026-10-31,Years sum to cumulative,Small Hydro Power,5189.25,5189.26,100.0,True,consistency of MNRE's historical series,warning
+45810640852,national_yearwise,2026-10-31,Years sum to cumulative,Biomass (Bagasse) Cogeneration,9821.32,9821.32,100.0,True,consistency of MNRE's historical series,warning
+45810640852,national_yearwise,2026-10-31,Years sum to cumulative,Biomass (Non-bagasse) Cogeneration,1062.05,1047.85,101.355,False,consistency of MNRE's historical series,warning
+45810640852,national_yearwise,2026-10-31,Years sum to cumulative,Waste to Energy,324.24,324.24,100.0,True,consistency of MNRE's historical series,warning
+45810640852,national_yearwise,2026-10-31,Years sum to cumulative,Waste to Energy (Off-grid),689.41,689.42,99.999,True,consistency of MNRE's historical series,warning
+45810640852,national_yearwise,2026-10-31,Years sum to cumulative,Total,251148.81,251148.81,100.0,True,consistency of MNRE's historical series,warning
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Andhra Pradesh,17678.66,17678.66,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Andhra Pradesh,8981.95,8981.95,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Andhra Pradesh,637.52,637.52,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Arunachal Pradesh,2522.73,2522.73,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Arunachal Pradesh,17.12,17.12,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Arunachal Pradesh,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Assam,1280.88,1280.88,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Assam,892.77,892.77,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Assam,8.0,8.0,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Bihar,830.72,830.72,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Bihar,613.55,613.55,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Bihar,146.47,146.47,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Chhattisgarh,2839.03,2839.03,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Chhattisgarh,2312.71,2312.71,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Chhattisgarh,289.92,289.92,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Goa,106.8,106.8,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Goa,104.81,104.81,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Goa,1.94,1.94,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Gujarat,56288.51,56288.51,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Gujarat,36791.85,36791.84,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Gujarat,140.11,140.11,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Haryana,3355.8,3355.8,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Haryana,2946.73,2946.73,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Haryana,335.57,335.57,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Himachal Pradesh,12984.77,12984.77,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Himachal Pradesh,390.08,390.09,99.997,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Himachal Pradesh,10.2,10.2,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Jammu & Kashmir,3838.77,3838.77,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Jammu & Kashmir,283.84,283.84,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Jammu & Kashmir,5.0,5.0,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Jharkhand,681.59,681.59,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Jharkhand,447.4,447.4,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Jharkhand,20.14,20.14,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Karnataka,28583.71,28583.71,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Karnataka,12696.08,12696.07,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Karnataka,1923.77,1923.77,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Kerala,5111.77,5111.77,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Kerala,2753.08,2753.08,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Kerala,2.5,2.5,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Ladakh,154.4,154.4,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Ladakh,19.61,19.61,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Ladakh,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Madhya Pradesh,13024.53,13024.53,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Madhya Pradesh,6744.01,6744.0,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Madhya Pradesh,165.37,165.37,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Maharashtra,33664.04,33664.04,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Maharashtra,20648.39,20648.39,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Maharashtra,3042.26,3042.26,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Manipur,128.9,128.9,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Manipur,18.45,18.45,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Manipur,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Meghalaya,395.11,395.11,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Meghalaya,4.28,4.28,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Meghalaya,13.8,13.8,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Mizoram,141.34,141.34,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Mizoram,35.87,35.87,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Mizoram,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Nagaland,114.84,114.84,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Nagaland,4.77,4.77,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Nagaland,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Odisha,3720.65,3720.65,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Odisha,1361.25,1361.25,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Odisha,64.22,64.22,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Punjab,3563.22,3563.22,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Punjab,1706.65,1706.65,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Punjab,584.17,584.17,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Rajasthan,52133.8,52133.8,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Rajasthan,45627.96,45627.96,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Rajasthan,229.2,229.2,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Sikkim,2344.67,2344.67,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Sikkim,7.56,7.56,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Sikkim,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Tamil Nadu,30401.01,30401.01,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Tamil Nadu,14680.61,14680.62,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Tamil Nadu,1055.12,1055.12,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Telangana,8057.85,8057.85,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Telangana,5188.0,5188.0,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Telangana,246.48,246.48,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Tripura,66.84,66.84,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Tripura,50.83,50.83,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Tripura,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Uttar Pradesh,9879.58,9879.58,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Uttar Pradesh,6968.58,6968.58,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Uttar Pradesh,2358.8,2358.8,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Uttarakhand,6436.03,6436.03,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Uttarakhand,1005.37,1005.37,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Uttarakhand,161.49,161.49,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,West Bengal,2155.06,2155.06,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,West Bengal,363.5,363.5,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,West Bengal,351.86,351.86,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Andaman & Nicobar Islands,38.39,38.39,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Andaman & Nicobar Islands,33.14,33.14,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Andaman & Nicobar Islands,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Chandigarh,80.24,80.24,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Chandigarh,80.24,80.24,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Chandigarh,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Dadra & Nagar Haveli and Daman & Diu,147.77,147.77,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Dadra & Nagar Haveli and Daman & Diu,144.02,144.02,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Dadra & Nagar Haveli and Daman & Diu,3.75,3.75,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Delhi,557.8,557.8,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Delhi,472.63,472.63,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Delhi,85.17,85.17,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Lakshadweep,9.6,9.6,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Lakshadweep,9.6,9.6,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Lakshadweep,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Puducherry,94.73,94.73,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Puducherry,94.73,94.73,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Puducherry,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Others,49.31,49.31,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Others,45.01,45.01,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Others,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,RE technologies sum to Total RE,Total (MW) row,303463.48,303463.48,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-10-31,Solar components sum to Solar total,Total (MW) row,174547.05,174547.05,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,Bio-power components sum to Bio-power total,Total (MW) row,11882.83,11882.83,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,States sum to PDF Total row,solar_ground_mounted,127330.65,127330.66,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,States sum to PDF Total row,solar_rooftop,34966.92,34966.92,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,States sum to PDF Total row,solar_hybrid,5620.21,5620.21,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,States sum to PDF Total row,solar_offgrid_kusum_b,6629.25,6629.26,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,States sum to PDF Total row,solar_total,174547.02,174547.05,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,States sum to PDF Total row,wind,59529.67,59529.67,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,States sum to PDF Total row,bio_bagasse_cogen,9821.32,9821.32,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,States sum to PDF Total row,bio_non_bagasse_cogen,1047.85,1047.85,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,States sum to PDF Total row,bio_wte,324.24,324.24,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,States sum to PDF Total row,bio_wte_offgrid,689.42,689.42,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,States sum to PDF Total row,bio_total,11882.83,11882.83,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,States sum to PDF Total row,small_hydro,5189.26,5189.26,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,States sum to PDF Total row,large_hydro,52314.67,52314.67,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,States sum to PDF Total row,total_re,303463.45,303463.48,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,PDF Total row matches national table,solar_total,174547.05,174547.05,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,PDF Total row matches national table,wind,59529.67,59529.67,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,PDF Total row matches national table,bio_bagasse_cogen,9821.32,9821.32,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,PDF Total row matches national table,bio_non_bagasse_cogen,1047.85,1047.85,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,PDF Total row matches national table,bio_wte,324.24,324.24,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,PDF Total row matches national table,bio_wte_offgrid,689.42,689.42,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,PDF Total row matches national table,small_hydro,5189.26,5189.26,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,PDF Total row matches national table,large_hydro,52314.67,52314.67,100.0,True,,error
+45810640852,state_cumulative,2026-10-31,PDF Total row matches national table,total_re,303463.48,303463.48,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Andhra Pradesh,14835.58,14835.58,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Andhra Pradesh,6389.27,6389.27,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Andhra Pradesh,594.02,594.02,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Arunachal Pradesh,1521.05,1521.05,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Arunachal Pradesh,15.44,15.44,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Arunachal Pradesh,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Assam,758.02,758.02,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Assam,375.91,375.91,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Assam,2.0,2.0,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Bihar,646.26,646.26,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Bihar,435.34,435.34,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Bihar,140.22,140.22,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Chhattisgarh,2195.82,2195.82,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Chhattisgarh,1689.5,1689.5,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Chhattisgarh,285.42,285.42,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Goa,73.43,73.43,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Goa,71.44,71.44,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Goa,1.94,1.94,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Gujarat,42583.49,42583.49,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Gujarat,25529.4,25529.4,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Gujarat,129.85,129.85,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Haryana,2912.13,2912.13,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Haryana,2512.96,2512.96,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Haryana,325.67,325.67,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Himachal Pradesh,12778.21,12778.21,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Himachal Pradesh,346.28,346.28,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Himachal Pradesh,10.2,10.2,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Jammu & Kashmir,3629.41,3629.41,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Jammu & Kashmir,79.48,79.48,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Jammu & Kashmir,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Jharkhand,469.96,469.96,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Jharkhand,235.77,235.77,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Jharkhand,20.14,20.14,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Karnataka,25983.63,25983.63,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Karnataka,10679.01,10679.01,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Karnataka,1917.05,1917.05,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Kerala,4390.49,4390.49,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Kerala,2031.8,2031.8,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Kerala,2.5,2.5,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Ladakh,146.19,146.19,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Ladakh,11.4,11.4,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Ladakh,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Madhya Pradesh,11879.86,11879.86,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Madhya Pradesh,5817.54,5817.54,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Madhya Pradesh,155.46,155.46,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Maharashtra,30312.54,30312.54,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Maharashtra,18060.95,18060.95,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Maharashtra,2998.3,2998.3,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Manipur,127.97,127.97,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Manipur,17.52,17.52,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Manipur,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Meghalaya,395.11,395.11,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Meghalaya,4.28,4.28,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Meghalaya,13.8,13.8,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Mizoram,137.16,137.16,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Mizoram,31.69,31.69,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Mizoram,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Nagaland,111.01,111.01,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Nagaland,3.34,3.34,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Nagaland,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Odisha,3122.42,3122.42,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Odisha,763.02,763.02,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Odisha,64.22,64.22,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Punjab,3403.8,3403.8,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Punjab,1554.81,1554.81,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Punjab,576.59,576.59,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Rajasthan,42531.37,42531.37,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Rajasthan,36658.35,36658.35,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Rajasthan,207.52,207.52,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Sikkim,2344.67,2344.67,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Sikkim,7.56,7.56,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Sikkim,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Tamil Nadu,27113.02,27113.02,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Tamil Nadu,11664.81,11664.81,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Tamil Nadu,1046.62,1046.62,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Telangana,7896.74,7896.74,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Telangana,5051.7,5051.7,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Telangana,221.67,221.67,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Tripura,51.03,51.03,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Tripura,35.02,35.02,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Tripura,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Uttar Pradesh,6685.27,6685.27,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Uttar Pradesh,3822.68,3822.68,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Uttar Pradesh,2310.39,2310.39,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Uttarakhand,6006.63,6006.63,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Uttarakhand,837.89,837.89,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Uttarakhand,149.57,149.57,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,West Bengal,2112.18,2112.18,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,West Bengal,320.62,320.62,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,West Bengal,351.86,351.86,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Andaman & Nicobar Islands,36.97,36.97,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Andaman & Nicobar Islands,31.72,31.72,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Andaman & Nicobar Islands,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Chandigarh,78.85,78.85,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Chandigarh,78.85,78.85,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Chandigarh,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Dadra & Nagar Haveli and Daman & Diu,133.15,133.15,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Dadra & Nagar Haveli and Daman & Diu,129.4,129.4,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Dadra & Nagar Haveli and Daman & Diu,3.75,3.75,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Delhi,474.37,474.37,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Delhi,389.2,389.2,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Delhi,85.17,85.17,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Lakshadweep,6.57,6.57,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Lakshadweep,6.57,6.57,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Lakshadweep,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Puducherry,74.41,74.41,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Puducherry,74.41,74.41,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Puducherry,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Others,49.31,49.31,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Others,45.01,45.01,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Others,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,RE technologies sum to Total RE,Total (MW) row,258008.08,258008.08,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2025-12-31,Solar components sum to Solar total,Total (MW) row,135809.94,135809.94,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,Bio-power components sum to Bio-power total,Total (MW) row,11613.93,11613.93,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,States sum to PDF Total row,solar_ground_mounted,103238.35,103238.35,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,States sum to PDF Total row,solar_rooftop,23619.15,23619.15,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,States sum to PDF Total row,solar_hybrid,3364.63,3364.63,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,States sum to PDF Total row,solar_offgrid_kusum_b,5587.81,5587.81,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,States sum to PDF Total row,solar_total,135809.94,135809.94,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,States sum to PDF Total row,wind,54510.93,54510.93,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,States sum to PDF Total row,bio_bagasse_cogen,9821.32,9821.32,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,States sum to PDF Total row,bio_non_bagasse_cogen,935.99,935.99,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,States sum to PDF Total row,bio_wte,309.34,309.34,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,States sum to PDF Total row,bio_wte_offgrid,547.28,547.28,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,States sum to PDF Total row,bio_total,11613.93,11613.93,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,States sum to PDF Total row,small_hydro,5158.61,5158.61,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,States sum to PDF Total row,large_hydro,50914.67,50914.67,100.0,True,,error
+45810640852,state_cumulative,2025-12-31,States sum to PDF Total row,total_re,258008.08,258008.08,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Andhra Pradesh,17079.61,17079.61,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Andhra Pradesh,8405.4,8405.4,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Andhra Pradesh,615.02,615.02,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Arunachal Pradesh,2272.73,2272.73,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Arunachal Pradesh,17.12,17.12,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Arunachal Pradesh,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Assam,1243.01,1243.01,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Assam,854.9,854.9,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Assam,8.0,8.0,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Bihar,788.16,788.16,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Bihar,572.24,572.24,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Bihar,145.22,145.22,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Chhattisgarh,2765.74,2765.74,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Chhattisgarh,2246.92,2246.92,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Chhattisgarh,289.92,289.92,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Goa,104.2,104.2,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Goa,102.21,102.21,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Goa,1.94,1.94,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Gujarat,55511.46,55511.46,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Gujarat,36234.56,36234.55,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Gujarat,129.85,129.85,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Haryana,3303.74,3303.74,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Haryana,2899.36,2899.36,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Haryana,330.88,330.88,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Himachal Pradesh,12979.97,12979.97,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Himachal Pradesh,385.28,385.29,99.997,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Himachal Pradesh,10.2,10.2,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Jammu & Kashmir,3826.47,3826.47,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Jammu & Kashmir,271.54,271.54,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Jammu & Kashmir,5.0,5.0,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Jharkhand,629.63,629.63,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Jharkhand,395.44,395.44,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Jharkhand,20.14,20.14,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Karnataka,28212.74,28212.74,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Karnataka,12348.03,12348.02,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Karnataka,1917.05,1917.05,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Kerala,4985.53,4985.53,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Kerala,2626.84,2626.84,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Kerala,2.5,2.5,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Ladakh,153.54,153.54,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Ladakh,18.75,18.75,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Ladakh,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Madhya Pradesh,12877.44,12877.44,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Madhya Pradesh,6619.83,6619.82,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Madhya Pradesh,159.46,159.46,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Maharashtra,33315.99,33315.99,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Maharashtra,20399.93,20399.93,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Maharashtra,2999.97,2999.97,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Manipur,128.04,128.04,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Manipur,17.59,17.59,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Manipur,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Meghalaya,395.11,395.11,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Meghalaya,4.28,4.28,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Meghalaya,13.8,13.8,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Mizoram,140.99,140.99,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Mizoram,35.52,35.52,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Mizoram,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Nagaland,114.55,114.55,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Nagaland,4.48,4.48,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Nagaland,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Odisha,3641.23,3641.23,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Odisha,1281.83,1281.83,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Odisha,64.22,64.22,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Punjab,3555.28,3555.28,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Punjab,1700.29,1700.29,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Punjab,582.59,582.59,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Rajasthan,51595.5,51595.5,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Rajasthan,45121.44,45121.44,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Rajasthan,222.42,222.42,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Sikkim,2344.67,2344.67,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Sikkim,7.56,7.56,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Sikkim,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Tamil Nadu,30070.37,30070.37,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Tamil Nadu,14353.58,14353.58,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Tamil Nadu,1055.12,1055.12,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Telangana,8030.62,8030.62,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Telangana,5165.14,5165.14,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Telangana,242.11,242.11,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Tripura,65.64,65.64,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Tripura,49.63,49.63,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Tripura,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Uttar Pradesh,9582.66,9582.66,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Uttar Pradesh,6700.57,6700.57,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Uttar Pradesh,2329.89,2329.89,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Uttarakhand,6410.79,6410.79,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Uttarakhand,980.13,980.13,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Uttarakhand,161.49,161.49,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,West Bengal,2155.06,2155.06,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,West Bengal,363.5,363.5,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,West Bengal,351.86,351.86,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Andaman & Nicobar Islands,38.07,38.07,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Andaman & Nicobar Islands,32.82,32.82,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Andaman & Nicobar Islands,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Chandigarh,78.85,78.85,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Chandigarh,78.85,78.85,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Chandigarh,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Dadra & Nagar Haveli and Daman & Diu,147.15,147.15,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Dadra & Nagar Haveli and Daman & Diu,143.4,143.4,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Dadra & Nagar Haveli and Daman & Diu,3.75,3.75,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Delhi,550.77,550.77,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Delhi,465.6,465.6,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Delhi,85.17,85.17,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Lakshadweep,9.37,9.37,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Lakshadweep,9.37,9.37,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Lakshadweep,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Puducherry,92.51,92.51,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Puducherry,92.51,92.51,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Puducherry,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Others,49.31,49.31,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Others,45.01,45.01,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Others,0.0,0.0,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,RE technologies sum to Total RE,Total (MW) row,299246.53,299246.53,100.0,True,solar + wind + bio-power + small hydro + large hydro,error
+45810640852,state_cumulative,2026-09-30,Solar components sum to Solar total,Total (MW) row,171051.46,171051.46,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,Bio-power components sum to Bio-power total,Total (MW) row,11747.57,11747.57,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,States sum to PDF Total row,solar_ground_mounted,125650.69,125650.69,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,States sum to PDF Total row,solar_rooftop,33409.04,33409.04,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,States sum to PDF Total row,solar_hybrid,5362.47,5362.47,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,States sum to PDF Total row,solar_offgrid_kusum_b,6629.25,6629.26,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,States sum to PDF Total row,solar_total,171051.43,171051.46,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,States sum to PDF Total row,wind,59201.07,59201.07,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,States sum to PDF Total row,bio_bagasse_cogen,9821.32,9821.32,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,States sum to PDF Total row,bio_non_bagasse_cogen,1047.85,1047.85,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,States sum to PDF Total row,bio_wte,324.24,324.24,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,States sum to PDF Total row,bio_wte_offgrid,554.16,554.16,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,States sum to PDF Total row,bio_total,11747.57,11747.57,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,States sum to PDF Total row,small_hydro,5181.76,5181.76,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,States sum to PDF Total row,large_hydro,52064.67,52064.67,100.0,True,,error
+45810640852,state_cumulative,2026-09-30,States sum to PDF Total row,total_re,299246.5,299246.53,100.0,True,,error
+45810640852,state_monthly_additions,2026-10-31,State additions sum to national month addition,Total RE,4216.95,4216.95,100.0,True,breaks if MNRE revises earlier state figures,warning

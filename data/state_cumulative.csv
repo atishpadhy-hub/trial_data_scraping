@@ -1,0 +1,1555 @@
+as_on_date,state,lgd_code,technology,technology_group,level,mw,source_doc_id,source_sha256,scraped_utc
+2025-12-31,Andhra Pradesh,28,solar_ground_mounted,Solar,component,5565.33,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andhra Pradesh,28,solar_rooftop,Solar,component,735.6,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andhra Pradesh,28,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andhra Pradesh,28,solar_offgrid_kusum_b,Solar,component,88.34,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andhra Pradesh,28,solar_total,Solar,subtotal,6389.27,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andhra Pradesh,28,wind,Wind,technology,4397.78,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andhra Pradesh,28,bio_bagasse_cogen,Bio-power,component,378.1,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andhra Pradesh,28,bio_non_bagasse_cogen,Bio-power,component,113.57,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andhra Pradesh,28,bio_wte,Bio-power,component,53.16,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andhra Pradesh,28,bio_wte_offgrid,Bio-power,component,49.19,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andhra Pradesh,28,bio_total,Bio-power,subtotal,594.02,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andhra Pradesh,28,small_hydro,Small hydro,technology,164.51,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andhra Pradesh,28,large_hydro,Large hydro,technology,3290.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andhra Pradesh,28,total_re,Total RE,total,14835.58,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Arunachal Pradesh,12,solar_ground_mounted,Solar,component,1.27,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Arunachal Pradesh,12,solar_rooftop,Solar,component,6.68,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Arunachal Pradesh,12,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Arunachal Pradesh,12,solar_offgrid_kusum_b,Solar,component,7.49,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Arunachal Pradesh,12,solar_total,Solar,subtotal,15.44,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Arunachal Pradesh,12,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Arunachal Pradesh,12,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Arunachal Pradesh,12,bio_non_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Arunachal Pradesh,12,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Arunachal Pradesh,12,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Arunachal Pradesh,12,bio_total,Bio-power,subtotal,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Arunachal Pradesh,12,small_hydro,Small hydro,technology,140.61,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Arunachal Pradesh,12,large_hydro,Large hydro,technology,1365.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Arunachal Pradesh,12,total_re,Total RE,total,1521.05,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Assam,18,solar_ground_mounted,Solar,component,126.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Assam,18,solar_rooftop,Solar,component,240.2,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Assam,18,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Assam,18,solar_offgrid_kusum_b,Solar,component,9.71,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Assam,18,solar_total,Solar,subtotal,375.91,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Assam,18,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Assam,18,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Assam,18,bio_non_bagasse_cogen,Bio-power,component,2.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Assam,18,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Assam,18,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Assam,18,bio_total,Bio-power,subtotal,2.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Assam,18,small_hydro,Small hydro,technology,34.11,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Assam,18,large_hydro,Large hydro,technology,346.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Assam,18,total_re,Total RE,total,758.02,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Bihar,10,solar_ground_mounted,Solar,component,196.06,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Bihar,10,solar_rooftop,Solar,component,218.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Bihar,10,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Bihar,10,solar_offgrid_kusum_b,Solar,component,21.28,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Bihar,10,solar_total,Solar,subtotal,435.34,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Bihar,10,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Bihar,10,bio_bagasse_cogen,Bio-power,component,112.5,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Bihar,10,bio_non_bagasse_cogen,Bio-power,component,26.4,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Bihar,10,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Bihar,10,bio_wte_offgrid,Bio-power,component,1.32,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Bihar,10,bio_total,Bio-power,subtotal,140.22,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Bihar,10,small_hydro,Small hydro,technology,70.7,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Bihar,10,large_hydro,Large hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Bihar,10,total_re,Total RE,total,646.26,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chhattisgarh,22,solar_ground_mounted,Solar,component,1131.17,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chhattisgarh,22,solar_rooftop,Solar,component,167.6,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chhattisgarh,22,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chhattisgarh,22,solar_offgrid_kusum_b,Solar,component,390.73,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chhattisgarh,22,solar_total,Solar,subtotal,1689.5,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chhattisgarh,22,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chhattisgarh,22,bio_bagasse_cogen,Bio-power,component,272.09,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chhattisgarh,22,bio_non_bagasse_cogen,Bio-power,component,2.5,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chhattisgarh,22,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chhattisgarh,22,bio_wte_offgrid,Bio-power,component,10.83,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chhattisgarh,22,bio_total,Bio-power,subtotal,285.42,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chhattisgarh,22,small_hydro,Small hydro,technology,100.9,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chhattisgarh,22,large_hydro,Large hydro,technology,120.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chhattisgarh,22,total_re,Total RE,total,2195.82,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Goa,30,solar_ground_mounted,Solar,component,5.95,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Goa,30,solar_rooftop,Solar,component,64.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Goa,30,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Goa,30,solar_offgrid_kusum_b,Solar,component,1.49,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Goa,30,solar_total,Solar,subtotal,71.44,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Goa,30,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Goa,30,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Goa,30,bio_non_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Goa,30,bio_wte,Bio-power,component,1.94,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Goa,30,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Goa,30,bio_total,Bio-power,subtotal,1.94,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Goa,30,small_hydro,Small hydro,technology,0.05,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Goa,30,large_hydro,Large hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Goa,30,total_re,Total RE,total,73.43,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Gujarat,24,solar_ground_mounted,Solar,component,17771.21,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Gujarat,24,solar_rooftop,Solar,component,6412.8,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Gujarat,24,solar_hybrid,Solar,component,1172.38,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Gujarat,24,solar_offgrid_kusum_b,Solar,component,173.01,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Gujarat,24,solar_total,Solar,subtotal,25529.4,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Gujarat,24,wind,Wind,technology,14820.94,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Gujarat,24,bio_bagasse_cogen,Bio-power,component,65.3,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Gujarat,24,bio_non_bagasse_cogen,Bio-power,component,12.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Gujarat,24,bio_wte,Bio-power,component,7.5,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Gujarat,24,bio_wte_offgrid,Bio-power,component,45.05,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Gujarat,24,bio_total,Bio-power,subtotal,129.85,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Gujarat,24,small_hydro,Small hydro,technology,113.3,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Gujarat,24,large_hydro,Large hydro,technology,1990.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Gujarat,24,total_re,Total RE,total,42583.49,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Haryana,6,solar_ground_mounted,Solar,component,267.76,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Haryana,6,solar_rooftop,Solar,component,1104.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Haryana,6,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Haryana,6,solar_offgrid_kusum_b,Solar,component,1141.2,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Haryana,6,solar_total,Solar,subtotal,2512.96,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Haryana,6,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Haryana,6,bio_bagasse_cogen,Bio-power,component,151.4,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Haryana,6,bio_non_bagasse_cogen,Bio-power,component,125.46,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Haryana,6,bio_wte,Bio-power,component,11.2,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Haryana,6,bio_wte_offgrid,Bio-power,component,37.61,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Haryana,6,bio_total,Bio-power,subtotal,325.67,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Haryana,6,small_hydro,Small hydro,technology,73.5,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Haryana,6,large_hydro,Large hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Haryana,6,total_re,Total RE,total,2912.13,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Himachal Pradesh,2,solar_ground_mounted,Solar,component,245.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Himachal Pradesh,2,solar_rooftop,Solar,component,66.7,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Himachal Pradesh,2,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Himachal Pradesh,2,solar_offgrid_kusum_b,Solar,component,34.58,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Himachal Pradesh,2,solar_total,Solar,subtotal,346.28,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Himachal Pradesh,2,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Himachal Pradesh,2,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Himachal Pradesh,2,bio_non_bagasse_cogen,Bio-power,component,9.2,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Himachal Pradesh,2,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Himachal Pradesh,2,bio_wte_offgrid,Bio-power,component,1.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Himachal Pradesh,2,bio_total,Bio-power,subtotal,10.2,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Himachal Pradesh,2,small_hydro,Small hydro,technology,1000.71,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Himachal Pradesh,2,large_hydro,Large hydro,technology,11421.02,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Himachal Pradesh,2,total_re,Total RE,total,12778.21,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jammu & Kashmir,1,solar_ground_mounted,Solar,component,2.49,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jammu & Kashmir,1,solar_rooftop,Solar,component,42.2,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jammu & Kashmir,1,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jammu & Kashmir,1,solar_offgrid_kusum_b,Solar,component,34.79,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jammu & Kashmir,1,solar_total,Solar,subtotal,79.48,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jammu & Kashmir,1,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jammu & Kashmir,1,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jammu & Kashmir,1,bio_non_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jammu & Kashmir,1,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jammu & Kashmir,1,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jammu & Kashmir,1,bio_total,Bio-power,subtotal,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jammu & Kashmir,1,small_hydro,Small hydro,technology,189.93,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jammu & Kashmir,1,large_hydro,Large hydro,technology,3360.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jammu & Kashmir,1,total_re,Total RE,total,3629.41,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jharkhand,20,solar_ground_mounted,Solar,component,21.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jharkhand,20,solar_rooftop,Solar,component,93.8,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jharkhand,20,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jharkhand,20,solar_offgrid_kusum_b,Solar,component,120.97,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jharkhand,20,solar_total,Solar,subtotal,235.77,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jharkhand,20,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jharkhand,20,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jharkhand,20,bio_non_bagasse_cogen,Bio-power,component,19.1,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jharkhand,20,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jharkhand,20,bio_wte_offgrid,Bio-power,component,1.04,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jharkhand,20,bio_total,Bio-power,subtotal,20.14,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jharkhand,20,small_hydro,Small hydro,technology,4.05,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jharkhand,20,large_hydro,Large hydro,technology,210.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Jharkhand,20,total_re,Total RE,total,469.96,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Karnataka,29,solar_ground_mounted,Solar,component,9614.35,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Karnataka,29,solar_rooftop,Solar,component,808.3,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Karnataka,29,solar_hybrid,Solar,component,212.25,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Karnataka,29,solar_offgrid_kusum_b,Solar,component,44.11,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Karnataka,29,solar_total,Solar,subtotal,10679.01,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Karnataka,29,wind,Wind,technology,8413.64,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Karnataka,29,bio_bagasse_cogen,Bio-power,component,1868.91,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Karnataka,29,bio_non_bagasse_cogen,Bio-power,component,20.2,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Karnataka,29,bio_wte,Bio-power,component,1.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Karnataka,29,bio_wte_offgrid,Bio-power,component,26.94,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Karnataka,29,bio_total,Bio-power,subtotal,1917.05,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Karnataka,29,small_hydro,Small hydro,technology,1284.73,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Karnataka,29,large_hydro,Large hydro,technology,3689.2,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Karnataka,29,total_re,Total RE,total,25983.63,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Kerala,32,solar_ground_mounted,Solar,component,323.97,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Kerala,32,solar_rooftop,Solar,component,1682.9,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Kerala,32,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Kerala,32,solar_offgrid_kusum_b,Solar,component,24.93,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Kerala,32,solar_total,Solar,subtotal,2031.8,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Kerala,32,wind,Wind,technology,71.52,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Kerala,32,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Kerala,32,bio_non_bagasse_cogen,Bio-power,component,2.27,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Kerala,32,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Kerala,32,bio_wte_offgrid,Bio-power,component,0.23,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Kerala,32,bio_total,Bio-power,subtotal,2.5,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Kerala,32,small_hydro,Small hydro,technology,276.52,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Kerala,32,large_hydro,Large hydro,technology,2008.15,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Kerala,32,total_re,Total RE,total,4390.49,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Ladakh,37,solar_ground_mounted,Solar,component,6.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Ladakh,37,solar_rooftop,Solar,component,5.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Ladakh,37,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Ladakh,37,solar_offgrid_kusum_b,Solar,component,0.4,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Ladakh,37,solar_total,Solar,subtotal,11.4,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Ladakh,37,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Ladakh,37,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Ladakh,37,bio_non_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Ladakh,37,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Ladakh,37,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Ladakh,37,bio_total,Bio-power,subtotal,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Ladakh,37,small_hydro,Small hydro,technology,45.79,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Ladakh,37,large_hydro,Large hydro,technology,89.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Ladakh,37,total_re,Total RE,total,146.19,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Madhya Pradesh,23,solar_ground_mounted,Solar,component,4910.9,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Madhya Pradesh,23,solar_rooftop,Solar,component,804.6,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Madhya Pradesh,23,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Madhya Pradesh,23,solar_offgrid_kusum_b,Solar,component,102.04,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Madhya Pradesh,23,solar_total,Solar,subtotal,5817.54,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Madhya Pradesh,23,wind,Wind,technology,3548.15,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Madhya Pradesh,23,bio_bagasse_cogen,Bio-power,component,92.5,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Madhya Pradesh,23,bio_non_bagasse_cogen,Bio-power,component,14.85,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Madhya Pradesh,23,bio_wte,Bio-power,component,15.4,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Madhya Pradesh,23,bio_wte_offgrid,Bio-power,component,32.71,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Madhya Pradesh,23,bio_total,Bio-power,subtotal,155.46,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Madhya Pradesh,23,small_hydro,Small hydro,technology,123.71,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Madhya Pradesh,23,large_hydro,Large hydro,technology,2235.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Madhya Pradesh,23,total_re,Total RE,total,11879.86,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Maharashtra,27,solar_ground_mounted,Solar,component,11415.62,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Maharashtra,27,solar_rooftop,Solar,component,4797.9,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Maharashtra,27,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Maharashtra,27,solar_offgrid_kusum_b,Solar,component,1847.43,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Maharashtra,27,solar_total,Solar,subtotal,18060.95,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Maharashtra,27,wind,Wind,technology,5822.01,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Maharashtra,27,bio_bagasse_cogen,Bio-power,component,2907.3,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Maharashtra,27,bio_non_bagasse_cogen,Bio-power,component,16.4,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Maharashtra,27,bio_wte,Bio-power,component,12.59,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Maharashtra,27,bio_wte_offgrid,Bio-power,component,62.01,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Maharashtra,27,bio_total,Bio-power,subtotal,2998.3,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Maharashtra,27,small_hydro,Small hydro,technology,384.28,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Maharashtra,27,large_hydro,Large hydro,technology,3047.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Maharashtra,27,total_re,Total RE,total,30312.54,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Manipur,14,solar_ground_mounted,Solar,component,0.6,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Manipur,14,solar_rooftop,Solar,component,10.6,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Manipur,14,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Manipur,14,solar_offgrid_kusum_b,Solar,component,6.32,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Manipur,14,solar_total,Solar,subtotal,17.52,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Manipur,14,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Manipur,14,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Manipur,14,bio_non_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Manipur,14,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Manipur,14,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Manipur,14,bio_total,Bio-power,subtotal,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Manipur,14,small_hydro,Small hydro,technology,5.45,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Manipur,14,large_hydro,Large hydro,technology,105.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Manipur,14,total_re,Total RE,total,127.97,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Meghalaya,17,solar_ground_mounted,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Meghalaya,17,solar_rooftop,Solar,component,0.21,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Meghalaya,17,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Meghalaya,17,solar_offgrid_kusum_b,Solar,component,4.07,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Meghalaya,17,solar_total,Solar,subtotal,4.28,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Meghalaya,17,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Meghalaya,17,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Meghalaya,17,bio_non_bagasse_cogen,Bio-power,component,13.8,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Meghalaya,17,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Meghalaya,17,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Meghalaya,17,bio_total,Bio-power,subtotal,13.8,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Meghalaya,17,small_hydro,Small hydro,technology,55.03,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Meghalaya,17,large_hydro,Large hydro,technology,322.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Meghalaya,17,total_re,Total RE,total,395.11,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Mizoram,15,solar_ground_mounted,Solar,component,22.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Mizoram,15,solar_rooftop,Solar,component,3.3,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Mizoram,15,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Mizoram,15,solar_offgrid_kusum_b,Solar,component,6.39,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Mizoram,15,solar_total,Solar,subtotal,31.69,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Mizoram,15,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Mizoram,15,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Mizoram,15,bio_non_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Mizoram,15,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Mizoram,15,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Mizoram,15,bio_total,Bio-power,subtotal,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Mizoram,15,small_hydro,Small hydro,technology,45.47,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Mizoram,15,large_hydro,Large hydro,technology,60.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Mizoram,15,total_re,Total RE,total,137.16,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Nagaland,13,solar_ground_mounted,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Nagaland,13,solar_rooftop,Solar,component,1.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Nagaland,13,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Nagaland,13,solar_offgrid_kusum_b,Solar,component,2.34,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Nagaland,13,solar_total,Solar,subtotal,3.34,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Nagaland,13,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Nagaland,13,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Nagaland,13,bio_non_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Nagaland,13,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Nagaland,13,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Nagaland,13,bio_total,Bio-power,subtotal,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Nagaland,13,small_hydro,Small hydro,technology,32.67,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Nagaland,13,large_hydro,Large hydro,technology,75.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Nagaland,13,total_re,Total RE,total,111.01,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Odisha,21,solar_ground_mounted,Solar,component,574.5,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Odisha,21,solar_rooftop,Solar,component,130.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Odisha,21,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Odisha,21,solar_offgrid_kusum_b,Solar,component,58.52,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Odisha,21,solar_total,Solar,subtotal,763.02,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Odisha,21,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Odisha,21,bio_bagasse_cogen,Bio-power,component,50.4,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Odisha,21,bio_non_bagasse_cogen,Bio-power,component,8.82,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Odisha,21,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Odisha,21,bio_wte_offgrid,Bio-power,component,5.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Odisha,21,bio_total,Bio-power,subtotal,64.22,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Odisha,21,small_hydro,Small hydro,technology,140.63,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Odisha,21,large_hydro,Large hydro,technology,2154.55,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Odisha,21,total_re,Total RE,total,3122.42,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Punjab,3,solar_ground_mounted,Solar,component,886.27,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Punjab,3,solar_rooftop,Solar,component,564.6,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Punjab,3,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Punjab,3,solar_offgrid_kusum_b,Solar,component,103.94,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Punjab,3,solar_total,Solar,subtotal,1554.81,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Punjab,3,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Punjab,3,bio_bagasse_cogen,Bio-power,component,299.5,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Punjab,3,bio_non_bagasse_cogen,Bio-power,component,231.79,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Punjab,3,bio_wte,Bio-power,component,10.75,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Punjab,3,bio_wte_offgrid,Bio-power,component,34.55,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Punjab,3,bio_total,Bio-power,subtotal,576.59,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Punjab,3,small_hydro,Small hydro,technology,176.1,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Punjab,3,large_hydro,Large hydro,technology,1096.3,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Punjab,3,total_re,Total RE,total,3403.8,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Rajasthan,8,solar_ground_mounted,Solar,component,31833.08,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Rajasthan,8,solar_rooftop,Solar,component,2029.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Rajasthan,8,solar_hybrid,Solar,component,1980.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Rajasthan,8,solar_offgrid_kusum_b,Solar,component,816.27,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Rajasthan,8,solar_total,Solar,subtotal,36658.35,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Rajasthan,8,wind,Wind,technology,5229.15,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Rajasthan,8,bio_bagasse_cogen,Bio-power,component,134.15,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Rajasthan,8,bio_non_bagasse_cogen,Bio-power,component,2.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Rajasthan,8,bio_wte,Bio-power,component,59.6,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Rajasthan,8,bio_wte_offgrid,Bio-power,component,11.77,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Rajasthan,8,bio_total,Bio-power,subtotal,207.52,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Rajasthan,8,small_hydro,Small hydro,technology,23.85,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Rajasthan,8,large_hydro,Large hydro,technology,412.5,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Rajasthan,8,total_re,Total RE,total,42531.37,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Sikkim,11,solar_ground_mounted,Solar,component,0.52,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Sikkim,11,solar_rooftop,Solar,component,5.12,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Sikkim,11,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Sikkim,11,solar_offgrid_kusum_b,Solar,component,1.92,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Sikkim,11,solar_total,Solar,subtotal,7.56,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Sikkim,11,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Sikkim,11,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Sikkim,11,bio_non_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Sikkim,11,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Sikkim,11,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Sikkim,11,bio_total,Bio-power,subtotal,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Sikkim,11,small_hydro,Small hydro,technology,55.11,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Sikkim,11,large_hydro,Large hydro,technology,2282.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Sikkim,11,total_re,Total RE,total,2344.67,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tamil Nadu,33,solar_ground_mounted,Solar,component,10321.56,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tamil Nadu,33,solar_rooftop,Solar,component,1268.7,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tamil Nadu,33,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tamil Nadu,33,solar_offgrid_kusum_b,Solar,component,74.55,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tamil Nadu,33,solar_total,Solar,subtotal,11664.81,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tamil Nadu,33,wind,Wind,technology,12075.34,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tamil Nadu,33,bio_bagasse_cogen,Bio-power,component,969.1,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tamil Nadu,33,bio_non_bagasse_cogen,Bio-power,component,43.55,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tamil Nadu,33,bio_wte,Bio-power,component,6.4,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tamil Nadu,33,bio_wte_offgrid,Bio-power,component,27.57,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tamil Nadu,33,bio_total,Bio-power,subtotal,1046.62,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tamil Nadu,33,small_hydro,Small hydro,technology,123.05,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tamil Nadu,33,large_hydro,Large hydro,technology,2203.2,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tamil Nadu,33,total_re,Total RE,total,27113.02,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Telangana,36,solar_ground_mounted,Solar,component,4360.49,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Telangana,36,solar_rooftop,Solar,component,682.5,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Telangana,36,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Telangana,36,solar_offgrid_kusum_b,Solar,component,8.71,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Telangana,36,solar_total,Solar,subtotal,5051.7,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Telangana,36,wind,Wind,technology,128.1,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Telangana,36,bio_bagasse_cogen,Bio-power,component,158.1,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Telangana,36,bio_non_bagasse_cogen,Bio-power,component,3.3,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Telangana,36,bio_wte,Bio-power,component,45.8,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Telangana,36,bio_wte_offgrid,Bio-power,component,14.47,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Telangana,36,bio_total,Bio-power,subtotal,221.67,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Telangana,36,small_hydro,Small hydro,technology,89.67,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Telangana,36,large_hydro,Large hydro,technology,2405.6,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Telangana,36,total_re,Total RE,total,7896.74,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tripura,16,solar_ground_mounted,Solar,component,6.57,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tripura,16,solar_rooftop,Solar,component,12.2,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tripura,16,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tripura,16,solar_offgrid_kusum_b,Solar,component,16.25,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tripura,16,solar_total,Solar,subtotal,35.02,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tripura,16,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tripura,16,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tripura,16,bio_non_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tripura,16,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tripura,16,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tripura,16,bio_total,Bio-power,subtotal,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tripura,16,small_hydro,Small hydro,technology,16.01,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tripura,16,large_hydro,Large hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Tripura,16,total_re,Total RE,total,51.03,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttar Pradesh,9,solar_ground_mounted,Solar,component,2788.27,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttar Pradesh,9,solar_rooftop,Solar,component,674.9,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttar Pradesh,9,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttar Pradesh,9,solar_offgrid_kusum_b,Solar,component,359.51,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttar Pradesh,9,solar_total,Solar,subtotal,3822.68,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttar Pradesh,9,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttar Pradesh,9,bio_bagasse_cogen,Bio-power,component,1985.5,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttar Pradesh,9,bio_non_bagasse_cogen,Bio-power,component,165.26,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttar Pradesh,9,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttar Pradesh,9,bio_wte_offgrid,Bio-power,component,159.63,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttar Pradesh,9,bio_total,Bio-power,subtotal,2310.39,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttar Pradesh,9,small_hydro,Small hydro,technology,50.6,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttar Pradesh,9,large_hydro,Large hydro,technology,501.6,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttar Pradesh,9,total_re,Total RE,total,6685.27,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttarakhand,5,solar_ground_mounted,Solar,component,541.05,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttarakhand,5,solar_rooftop,Solar,component,273.71,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttarakhand,5,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttarakhand,5,solar_offgrid_kusum_b,Solar,component,23.13,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttarakhand,5,solar_total,Solar,subtotal,837.89,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttarakhand,5,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttarakhand,5,bio_bagasse_cogen,Bio-power,component,72.72,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttarakhand,5,bio_non_bagasse_cogen,Bio-power,component,60.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttarakhand,5,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttarakhand,5,bio_wte_offgrid,Bio-power,component,16.85,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttarakhand,5,bio_total,Bio-power,subtotal,149.57,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttarakhand,5,small_hydro,Small hydro,technology,233.82,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttarakhand,5,large_hydro,Large hydro,technology,4785.35,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Uttarakhand,5,total_re,Total RE,total,6006.63,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,West Bengal,19,solar_ground_mounted,Solar,component,240.35,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,West Bengal,19,solar_rooftop,Solar,component,67.13,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,West Bengal,19,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,West Bengal,19,solar_offgrid_kusum_b,Solar,component,13.14,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,West Bengal,19,solar_total,Solar,subtotal,320.62,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,West Bengal,19,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,West Bengal,19,bio_bagasse_cogen,Bio-power,component,300.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,West Bengal,19,bio_non_bagasse_cogen,Bio-power,component,43.52,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,West Bengal,19,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,West Bengal,19,bio_wte_offgrid,Bio-power,component,8.34,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,West Bengal,19,bio_total,Bio-power,subtotal,351.86,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,West Bengal,19,small_hydro,Small hydro,technology,98.5,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,West Bengal,19,large_hydro,Large hydro,technology,1341.2,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,West Bengal,19,total_re,Total RE,total,2112.18,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andaman & Nicobar Islands,35,solar_ground_mounted,Solar,component,25.05,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andaman & Nicobar Islands,35,solar_rooftop,Solar,component,6.4,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andaman & Nicobar Islands,35,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andaman & Nicobar Islands,35,solar_offgrid_kusum_b,Solar,component,0.27,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andaman & Nicobar Islands,35,solar_total,Solar,subtotal,31.72,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andaman & Nicobar Islands,35,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andaman & Nicobar Islands,35,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andaman & Nicobar Islands,35,bio_non_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andaman & Nicobar Islands,35,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andaman & Nicobar Islands,35,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andaman & Nicobar Islands,35,bio_total,Bio-power,subtotal,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andaman & Nicobar Islands,35,small_hydro,Small hydro,technology,5.25,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andaman & Nicobar Islands,35,large_hydro,Large hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Andaman & Nicobar Islands,35,total_re,Total RE,total,36.97,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chandigarh,4,solar_ground_mounted,Solar,component,6.34,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chandigarh,4,solar_rooftop,Solar,component,71.7,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chandigarh,4,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chandigarh,4,solar_offgrid_kusum_b,Solar,component,0.81,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chandigarh,4,solar_total,Solar,subtotal,78.85,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chandigarh,4,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chandigarh,4,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chandigarh,4,bio_non_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chandigarh,4,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chandigarh,4,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chandigarh,4,bio_total,Bio-power,subtotal,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chandigarh,4,small_hydro,Small hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chandigarh,4,large_hydro,Large hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Chandigarh,4,total_re,Total RE,total,78.85,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Dadra & Nagar Haveli and Daman & Diu,38,solar_ground_mounted,Solar,component,14.3,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Dadra & Nagar Haveli and Daman & Diu,38,solar_rooftop,Solar,component,115.1,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Dadra & Nagar Haveli and Daman & Diu,38,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Dadra & Nagar Haveli and Daman & Diu,38,solar_offgrid_kusum_b,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Dadra & Nagar Haveli and Daman & Diu,38,solar_total,Solar,subtotal,129.4,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Dadra & Nagar Haveli and Daman & Diu,38,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Dadra & Nagar Haveli and Daman & Diu,38,bio_bagasse_cogen,Bio-power,component,3.75,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Dadra & Nagar Haveli and Daman & Diu,38,bio_non_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Dadra & Nagar Haveli and Daman & Diu,38,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Dadra & Nagar Haveli and Daman & Diu,38,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Dadra & Nagar Haveli and Daman & Diu,38,bio_total,Bio-power,subtotal,3.75,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Dadra & Nagar Haveli and Daman & Diu,38,small_hydro,Small hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Dadra & Nagar Haveli and Daman & Diu,38,large_hydro,Large hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Dadra & Nagar Haveli and Daman & Diu,38,total_re,Total RE,total,133.15,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Delhi,7,solar_ground_mounted,Solar,component,9.84,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Delhi,7,solar_rooftop,Solar,component,377.9,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Delhi,7,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Delhi,7,solar_offgrid_kusum_b,Solar,component,1.46,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Delhi,7,solar_total,Solar,subtotal,389.2,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Delhi,7,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Delhi,7,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Delhi,7,bio_non_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Delhi,7,bio_wte,Bio-power,component,84.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Delhi,7,bio_wte_offgrid,Bio-power,component,1.17,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Delhi,7,bio_total,Bio-power,subtotal,85.17,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Delhi,7,small_hydro,Small hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Delhi,7,large_hydro,Large hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Delhi,7,total_re,Total RE,total,474.37,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Lakshadweep,31,solar_ground_mounted,Solar,component,2.45,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Lakshadweep,31,solar_rooftop,Solar,component,1.6,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Lakshadweep,31,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Lakshadweep,31,solar_offgrid_kusum_b,Solar,component,2.52,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Lakshadweep,31,solar_total,Solar,subtotal,6.57,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Lakshadweep,31,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Lakshadweep,31,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Lakshadweep,31,bio_non_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Lakshadweep,31,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Lakshadweep,31,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Lakshadweep,31,bio_total,Bio-power,subtotal,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Lakshadweep,31,small_hydro,Small hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Lakshadweep,31,large_hydro,Large hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Lakshadweep,31,total_re,Total RE,total,6.57,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Puducherry,34,solar_ground_mounted,Solar,component,1.03,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Puducherry,34,solar_rooftop,Solar,component,73.2,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Puducherry,34,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Puducherry,34,solar_offgrid_kusum_b,Solar,component,0.18,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Puducherry,34,solar_total,Solar,subtotal,74.41,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Puducherry,34,wind,Wind,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Puducherry,34,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Puducherry,34,bio_non_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Puducherry,34,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Puducherry,34,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Puducherry,34,bio_total,Bio-power,subtotal,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Puducherry,34,small_hydro,Small hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Puducherry,34,large_hydro,Large hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Puducherry,34,total_re,Total RE,total,74.41,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Others,,solar_ground_mounted,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Others,,solar_rooftop,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Others,,solar_hybrid,Solar,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Others,,solar_offgrid_kusum_b,Solar,component,45.01,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Others,,solar_total,Solar,subtotal,45.01,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Others,,wind,Wind,technology,4.3,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Others,,bio_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Others,,bio_non_bagasse_cogen,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Others,,bio_wte,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Others,,bio_wte_offgrid,Bio-power,component,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Others,,bio_total,Bio-power,subtotal,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Others,,small_hydro,Small hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Others,,large_hydro,Large hydro,technology,0.0,19698,e56217a89108,2026-11-26T11:27:20Z
+2025-12-31,Others,,total_re,Total RE,total,49.31,19698,e56217a89108,2026-11-26T11:27:20Z
+2026-09-30,Andhra Pradesh,28,solar_ground_mounted,Solar,component,6587.42,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andhra Pradesh,28,solar_rooftop,Solar,component,1128.6,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andhra Pradesh,28,solar_hybrid,Solar,component,600.56,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andhra Pradesh,28,solar_offgrid_kusum_b,Solar,component,88.82,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andhra Pradesh,28,solar_total,Solar,subtotal,8405.4,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andhra Pradesh,28,wind,Wind,technology,4604.68,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andhra Pradesh,28,bio_bagasse_cogen,Bio-power,component,378.1,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andhra Pradesh,28,bio_non_bagasse_cogen,Bio-power,component,134.57,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andhra Pradesh,28,bio_wte,Bio-power,component,53.16,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andhra Pradesh,28,bio_wte_offgrid,Bio-power,component,49.19,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andhra Pradesh,28,bio_total,Bio-power,subtotal,615.02,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andhra Pradesh,28,small_hydro,Small hydro,technology,164.51,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andhra Pradesh,28,large_hydro,Large hydro,technology,3290.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andhra Pradesh,28,total_re,Total RE,total,17079.61,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Arunachal Pradesh,12,solar_ground_mounted,Solar,component,1.27,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Arunachal Pradesh,12,solar_rooftop,Solar,component,6.68,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Arunachal Pradesh,12,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Arunachal Pradesh,12,solar_offgrid_kusum_b,Solar,component,9.17,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Arunachal Pradesh,12,solar_total,Solar,subtotal,17.12,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Arunachal Pradesh,12,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Arunachal Pradesh,12,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Arunachal Pradesh,12,bio_non_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Arunachal Pradesh,12,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Arunachal Pradesh,12,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Arunachal Pradesh,12,bio_total,Bio-power,subtotal,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Arunachal Pradesh,12,small_hydro,Small hydro,technology,140.61,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Arunachal Pradesh,12,large_hydro,Large hydro,technology,2115.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Arunachal Pradesh,12,total_re,Total RE,total,2272.73,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Assam,18,solar_ground_mounted,Solar,component,220.96,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Assam,18,solar_rooftop,Solar,component,621.3,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Assam,18,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Assam,18,solar_offgrid_kusum_b,Solar,component,12.64,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Assam,18,solar_total,Solar,subtotal,854.9,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Assam,18,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Assam,18,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Assam,18,bio_non_bagasse_cogen,Bio-power,component,8.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Assam,18,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Assam,18,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Assam,18,bio_total,Bio-power,subtotal,8.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Assam,18,small_hydro,Small hydro,technology,34.11,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Assam,18,large_hydro,Large hydro,technology,346.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Assam,18,total_re,Total RE,total,1243.01,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Bihar,10,solar_ground_mounted,Solar,component,302.16,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Bihar,10,solar_rooftop,Solar,component,248.8,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Bihar,10,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Bihar,10,solar_offgrid_kusum_b,Solar,component,21.28,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Bihar,10,solar_total,Solar,subtotal,572.24,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Bihar,10,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Bihar,10,bio_bagasse_cogen,Bio-power,component,112.5,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Bihar,10,bio_non_bagasse_cogen,Bio-power,component,31.4,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Bihar,10,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Bihar,10,bio_wte_offgrid,Bio-power,component,1.32,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Bihar,10,bio_total,Bio-power,subtotal,145.22,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Bihar,10,small_hydro,Small hydro,technology,70.7,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Bihar,10,large_hydro,Large hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Bihar,10,total_re,Total RE,total,788.16,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chhattisgarh,22,solar_ground_mounted,Solar,component,1477.05,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chhattisgarh,22,solar_rooftop,Solar,component,378.8,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chhattisgarh,22,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chhattisgarh,22,solar_offgrid_kusum_b,Solar,component,391.07,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chhattisgarh,22,solar_total,Solar,subtotal,2246.92,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chhattisgarh,22,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chhattisgarh,22,bio_bagasse_cogen,Bio-power,component,272.09,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chhattisgarh,22,bio_non_bagasse_cogen,Bio-power,component,7.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chhattisgarh,22,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chhattisgarh,22,bio_wte_offgrid,Bio-power,component,10.83,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chhattisgarh,22,bio_total,Bio-power,subtotal,289.92,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chhattisgarh,22,small_hydro,Small hydro,technology,108.9,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chhattisgarh,22,large_hydro,Large hydro,technology,120.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chhattisgarh,22,total_re,Total RE,total,2765.74,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Goa,30,solar_ground_mounted,Solar,component,8.52,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Goa,30,solar_rooftop,Solar,component,92.2,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Goa,30,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Goa,30,solar_offgrid_kusum_b,Solar,component,1.49,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Goa,30,solar_total,Solar,subtotal,102.21,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Goa,30,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Goa,30,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Goa,30,bio_non_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Goa,30,bio_wte,Bio-power,component,1.94,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Goa,30,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Goa,30,bio_total,Bio-power,subtotal,1.94,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Goa,30,small_hydro,Small hydro,technology,0.05,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Goa,30,large_hydro,Large hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Goa,30,total_re,Total RE,total,104.2,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Gujarat,24,solar_ground_mounted,Solar,component,25902.07,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Gujarat,24,solar_rooftop,Solar,component,8525.1,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Gujarat,24,solar_hybrid,Solar,component,1606.86,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Gujarat,24,solar_offgrid_kusum_b,Solar,component,200.53,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Gujarat,24,solar_total,Solar,subtotal,36234.55,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Gujarat,24,wind,Wind,technology,17043.76,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Gujarat,24,bio_bagasse_cogen,Bio-power,component,65.3,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Gujarat,24,bio_non_bagasse_cogen,Bio-power,component,12.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Gujarat,24,bio_wte,Bio-power,component,7.5,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Gujarat,24,bio_wte_offgrid,Bio-power,component,45.05,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Gujarat,24,bio_total,Bio-power,subtotal,129.85,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Gujarat,24,small_hydro,Small hydro,technology,113.3,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Gujarat,24,large_hydro,Large hydro,technology,1990.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Gujarat,24,total_re,Total RE,total,55511.46,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Haryana,6,solar_ground_mounted,Solar,component,267.76,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Haryana,6,solar_rooftop,Solar,component,1417.4,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Haryana,6,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Haryana,6,solar_offgrid_kusum_b,Solar,component,1214.2,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Haryana,6,solar_total,Solar,subtotal,2899.36,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Haryana,6,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Haryana,6,bio_bagasse_cogen,Bio-power,component,151.4,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Haryana,6,bio_non_bagasse_cogen,Bio-power,component,125.46,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Haryana,6,bio_wte,Bio-power,component,11.2,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Haryana,6,bio_wte_offgrid,Bio-power,component,42.82,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Haryana,6,bio_total,Bio-power,subtotal,330.88,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Haryana,6,small_hydro,Small hydro,technology,73.5,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Haryana,6,large_hydro,Large hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Haryana,6,total_re,Total RE,total,3303.74,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Himachal Pradesh,2,solar_ground_mounted,Solar,component,284.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Himachal Pradesh,2,solar_rooftop,Solar,component,66.7,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Himachal Pradesh,2,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Himachal Pradesh,2,solar_offgrid_kusum_b,Solar,component,34.58,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Himachal Pradesh,2,solar_total,Solar,subtotal,385.29,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Himachal Pradesh,2,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Himachal Pradesh,2,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Himachal Pradesh,2,bio_non_bagasse_cogen,Bio-power,component,9.2,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Himachal Pradesh,2,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Himachal Pradesh,2,bio_wte_offgrid,Bio-power,component,1.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Himachal Pradesh,2,bio_total,Bio-power,subtotal,10.2,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Himachal Pradesh,2,small_hydro,Small hydro,technology,1013.46,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Himachal Pradesh,2,large_hydro,Large hydro,technology,11571.02,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Himachal Pradesh,2,total_re,Total RE,total,12979.97,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jammu & Kashmir,1,solar_ground_mounted,Solar,component,2.49,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jammu & Kashmir,1,solar_rooftop,Solar,component,230.3,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jammu & Kashmir,1,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jammu & Kashmir,1,solar_offgrid_kusum_b,Solar,component,38.75,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jammu & Kashmir,1,solar_total,Solar,subtotal,271.54,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jammu & Kashmir,1,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jammu & Kashmir,1,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jammu & Kashmir,1,bio_non_bagasse_cogen,Bio-power,component,5.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jammu & Kashmir,1,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jammu & Kashmir,1,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jammu & Kashmir,1,bio_total,Bio-power,subtotal,5.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jammu & Kashmir,1,small_hydro,Small hydro,technology,189.93,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jammu & Kashmir,1,large_hydro,Large hydro,technology,3360.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jammu & Kashmir,1,total_re,Total RE,total,3826.47,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jharkhand,20,solar_ground_mounted,Solar,component,71.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jharkhand,20,solar_rooftop,Solar,component,96.7,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jharkhand,20,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jharkhand,20,solar_offgrid_kusum_b,Solar,component,227.74,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jharkhand,20,solar_total,Solar,subtotal,395.44,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jharkhand,20,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jharkhand,20,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jharkhand,20,bio_non_bagasse_cogen,Bio-power,component,19.1,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jharkhand,20,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jharkhand,20,bio_wte_offgrid,Bio-power,component,1.04,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jharkhand,20,bio_total,Bio-power,subtotal,20.14,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jharkhand,20,small_hydro,Small hydro,technology,4.05,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jharkhand,20,large_hydro,Large hydro,technology,210.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Jharkhand,20,total_re,Total RE,total,629.63,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Karnataka,29,solar_ground_mounted,Solar,component,10584.53,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Karnataka,29,solar_rooftop,Solar,component,945.1,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Karnataka,29,solar_hybrid,Solar,component,586.75,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Karnataka,29,solar_offgrid_kusum_b,Solar,component,231.65,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Karnataka,29,solar_total,Solar,subtotal,12348.02,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Karnataka,29,wind,Wind,technology,8973.74,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Karnataka,29,bio_bagasse_cogen,Bio-power,component,1868.91,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Karnataka,29,bio_non_bagasse_cogen,Bio-power,component,20.2,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Karnataka,29,bio_wte,Bio-power,component,1.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Karnataka,29,bio_wte_offgrid,Bio-power,component,26.94,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Karnataka,29,bio_total,Bio-power,subtotal,1917.05,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Karnataka,29,small_hydro,Small hydro,technology,1284.73,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Karnataka,29,large_hydro,Large hydro,technology,3689.2,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Karnataka,29,total_re,Total RE,total,28212.74,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Kerala,32,solar_ground_mounted,Solar,component,342.27,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Kerala,32,solar_rooftop,Solar,component,2259.5,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Kerala,32,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Kerala,32,solar_offgrid_kusum_b,Solar,component,25.07,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Kerala,32,solar_total,Solar,subtotal,2626.84,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Kerala,32,wind,Wind,technology,71.52,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Kerala,32,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Kerala,32,bio_non_bagasse_cogen,Bio-power,component,2.27,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Kerala,32,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Kerala,32,bio_wte_offgrid,Bio-power,component,0.23,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Kerala,32,bio_total,Bio-power,subtotal,2.5,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Kerala,32,small_hydro,Small hydro,technology,276.52,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Kerala,32,large_hydro,Large hydro,technology,2008.15,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Kerala,32,total_re,Total RE,total,4985.53,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Ladakh,37,solar_ground_mounted,Solar,component,6.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Ladakh,37,solar_rooftop,Solar,component,11.4,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Ladakh,37,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Ladakh,37,solar_offgrid_kusum_b,Solar,component,1.35,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Ladakh,37,solar_total,Solar,subtotal,18.75,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Ladakh,37,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Ladakh,37,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Ladakh,37,bio_non_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Ladakh,37,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Ladakh,37,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Ladakh,37,bio_total,Bio-power,subtotal,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Ladakh,37,small_hydro,Small hydro,technology,45.79,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Ladakh,37,large_hydro,Large hydro,technology,89.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Ladakh,37,total_re,Total RE,total,153.54,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Madhya Pradesh,23,solar_ground_mounted,Solar,component,5346.46,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Madhya Pradesh,23,solar_rooftop,Solar,component,1075.6,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Madhya Pradesh,23,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Madhya Pradesh,23,solar_offgrid_kusum_b,Solar,component,197.77,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Madhya Pradesh,23,solar_total,Solar,subtotal,6619.82,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Madhya Pradesh,23,wind,Wind,technology,3739.45,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Madhya Pradesh,23,bio_bagasse_cogen,Bio-power,component,92.5,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Madhya Pradesh,23,bio_non_bagasse_cogen,Bio-power,component,18.85,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Madhya Pradesh,23,bio_wte,Bio-power,component,15.4,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Madhya Pradesh,23,bio_wte_offgrid,Bio-power,component,32.71,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Madhya Pradesh,23,bio_total,Bio-power,subtotal,159.46,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Madhya Pradesh,23,small_hydro,Small hydro,technology,123.71,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Madhya Pradesh,23,large_hydro,Large hydro,technology,2235.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Madhya Pradesh,23,total_re,Total RE,total,12877.44,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Maharashtra,27,solar_ground_mounted,Solar,component,12171.3,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Maharashtra,27,solar_rooftop,Solar,component,5978.7,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Maharashtra,27,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Maharashtra,27,solar_offgrid_kusum_b,Solar,component,2249.93,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Maharashtra,27,solar_total,Solar,subtotal,20399.93,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Maharashtra,27,wind,Wind,technology,6484.81,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Maharashtra,27,bio_bagasse_cogen,Bio-power,component,2907.3,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Maharashtra,27,bio_non_bagasse_cogen,Bio-power,component,16.4,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Maharashtra,27,bio_wte,Bio-power,component,12.59,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Maharashtra,27,bio_wte_offgrid,Bio-power,component,63.68,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Maharashtra,27,bio_total,Bio-power,subtotal,2999.97,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Maharashtra,27,small_hydro,Small hydro,technology,384.28,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Maharashtra,27,large_hydro,Large hydro,technology,3047.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Maharashtra,27,total_re,Total RE,total,33315.99,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Manipur,14,solar_ground_mounted,Solar,component,0.6,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Manipur,14,solar_rooftop,Solar,component,10.6,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Manipur,14,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Manipur,14,solar_offgrid_kusum_b,Solar,component,6.39,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Manipur,14,solar_total,Solar,subtotal,17.59,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Manipur,14,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Manipur,14,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Manipur,14,bio_non_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Manipur,14,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Manipur,14,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Manipur,14,bio_total,Bio-power,subtotal,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Manipur,14,small_hydro,Small hydro,technology,5.45,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Manipur,14,large_hydro,Large hydro,technology,105.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Manipur,14,total_re,Total RE,total,128.04,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Meghalaya,17,solar_ground_mounted,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Meghalaya,17,solar_rooftop,Solar,component,0.21,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Meghalaya,17,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Meghalaya,17,solar_offgrid_kusum_b,Solar,component,4.07,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Meghalaya,17,solar_total,Solar,subtotal,4.28,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Meghalaya,17,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Meghalaya,17,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Meghalaya,17,bio_non_bagasse_cogen,Bio-power,component,13.8,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Meghalaya,17,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Meghalaya,17,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Meghalaya,17,bio_total,Bio-power,subtotal,13.8,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Meghalaya,17,small_hydro,Small hydro,technology,55.03,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Meghalaya,17,large_hydro,Large hydro,technology,322.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Meghalaya,17,total_re,Total RE,total,395.11,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Mizoram,15,solar_ground_mounted,Solar,component,22.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Mizoram,15,solar_rooftop,Solar,component,6.4,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Mizoram,15,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Mizoram,15,solar_offgrid_kusum_b,Solar,component,7.12,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Mizoram,15,solar_total,Solar,subtotal,35.52,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Mizoram,15,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Mizoram,15,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Mizoram,15,bio_non_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Mizoram,15,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Mizoram,15,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Mizoram,15,bio_total,Bio-power,subtotal,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Mizoram,15,small_hydro,Small hydro,technology,45.47,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Mizoram,15,large_hydro,Large hydro,technology,60.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Mizoram,15,total_re,Total RE,total,140.99,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Nagaland,13,solar_ground_mounted,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Nagaland,13,solar_rooftop,Solar,component,1.9,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Nagaland,13,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Nagaland,13,solar_offgrid_kusum_b,Solar,component,2.58,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Nagaland,13,solar_total,Solar,subtotal,4.48,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Nagaland,13,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Nagaland,13,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Nagaland,13,bio_non_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Nagaland,13,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Nagaland,13,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Nagaland,13,bio_total,Bio-power,subtotal,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Nagaland,13,small_hydro,Small hydro,technology,35.07,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Nagaland,13,large_hydro,Large hydro,technology,75.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Nagaland,13,total_re,Total RE,total,114.55,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Odisha,21,solar_ground_mounted,Solar,component,725.96,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Odisha,21,solar_rooftop,Solar,component,471.2,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Odisha,21,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Odisha,21,solar_offgrid_kusum_b,Solar,component,84.67,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Odisha,21,solar_total,Solar,subtotal,1281.83,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Odisha,21,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Odisha,21,bio_bagasse_cogen,Bio-power,component,50.4,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Odisha,21,bio_non_bagasse_cogen,Bio-power,component,8.82,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Odisha,21,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Odisha,21,bio_wte_offgrid,Bio-power,component,5.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Odisha,21,bio_total,Bio-power,subtotal,64.22,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Odisha,21,small_hydro,Small hydro,technology,140.63,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Odisha,21,large_hydro,Large hydro,technology,2154.55,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Odisha,21,total_re,Total RE,total,3641.23,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Punjab,3,solar_ground_mounted,Solar,component,886.77,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Punjab,3,solar_rooftop,Solar,component,696.5,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Punjab,3,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Punjab,3,solar_offgrid_kusum_b,Solar,component,117.02,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Punjab,3,solar_total,Solar,subtotal,1700.29,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Punjab,3,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Punjab,3,bio_bagasse_cogen,Bio-power,component,299.5,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Punjab,3,bio_non_bagasse_cogen,Bio-power,component,237.79,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Punjab,3,bio_wte,Bio-power,component,10.75,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Punjab,3,bio_wte_offgrid,Bio-power,component,34.55,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Punjab,3,bio_total,Bio-power,subtotal,582.59,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Punjab,3,small_hydro,Small hydro,technology,176.1,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Punjab,3,large_hydro,Large hydro,technology,1096.3,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Punjab,3,total_re,Total RE,total,3555.28,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Rajasthan,8,solar_ground_mounted,Solar,component,39363.1,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Rajasthan,8,solar_rooftop,Solar,component,2315.6,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Rajasthan,8,solar_hybrid,Solar,component,2568.3,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Rajasthan,8,solar_offgrid_kusum_b,Solar,component,874.44,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Rajasthan,8,solar_total,Solar,subtotal,45121.44,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Rajasthan,8,wind,Wind,technology,5815.29,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Rajasthan,8,bio_bagasse_cogen,Bio-power,component,134.15,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Rajasthan,8,bio_non_bagasse_cogen,Bio-power,component,2.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Rajasthan,8,bio_wte,Bio-power,component,74.5,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Rajasthan,8,bio_wte_offgrid,Bio-power,component,11.77,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Rajasthan,8,bio_total,Bio-power,subtotal,222.42,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Rajasthan,8,small_hydro,Small hydro,technology,23.85,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Rajasthan,8,large_hydro,Large hydro,technology,412.5,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Rajasthan,8,total_re,Total RE,total,51595.5,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Sikkim,11,solar_ground_mounted,Solar,component,0.52,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Sikkim,11,solar_rooftop,Solar,component,5.12,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Sikkim,11,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Sikkim,11,solar_offgrid_kusum_b,Solar,component,1.92,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Sikkim,11,solar_total,Solar,subtotal,7.56,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Sikkim,11,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Sikkim,11,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Sikkim,11,bio_non_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Sikkim,11,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Sikkim,11,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Sikkim,11,bio_total,Bio-power,subtotal,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Sikkim,11,small_hydro,Small hydro,technology,55.11,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Sikkim,11,large_hydro,Large hydro,technology,2282.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Sikkim,11,total_re,Total RE,total,2344.67,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tamil Nadu,33,solar_ground_mounted,Solar,component,12641.87,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tamil Nadu,33,solar_rooftop,Solar,component,1635.8,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tamil Nadu,33,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tamil Nadu,33,solar_offgrid_kusum_b,Solar,component,75.91,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tamil Nadu,33,solar_total,Solar,subtotal,14353.58,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tamil Nadu,33,wind,Wind,technology,12335.42,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tamil Nadu,33,bio_bagasse_cogen,Bio-power,component,969.1,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tamil Nadu,33,bio_non_bagasse_cogen,Bio-power,component,52.05,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tamil Nadu,33,bio_wte,Bio-power,component,6.4,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tamil Nadu,33,bio_wte_offgrid,Bio-power,component,27.57,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tamil Nadu,33,bio_total,Bio-power,subtotal,1055.12,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tamil Nadu,33,small_hydro,Small hydro,technology,123.05,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tamil Nadu,33,large_hydro,Large hydro,technology,2203.2,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tamil Nadu,33,total_re,Total RE,total,30070.37,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Telangana,36,solar_ground_mounted,Solar,component,4360.49,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Telangana,36,solar_rooftop,Solar,component,795.9,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Telangana,36,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Telangana,36,solar_offgrid_kusum_b,Solar,component,8.75,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Telangana,36,solar_total,Solar,subtotal,5165.14,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Telangana,36,wind,Wind,technology,128.1,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Telangana,36,bio_bagasse_cogen,Bio-power,component,158.1,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Telangana,36,bio_non_bagasse_cogen,Bio-power,component,23.74,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Telangana,36,bio_wte,Bio-power,component,45.8,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Telangana,36,bio_wte_offgrid,Bio-power,component,14.47,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Telangana,36,bio_total,Bio-power,subtotal,242.11,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Telangana,36,small_hydro,Small hydro,technology,89.67,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Telangana,36,large_hydro,Large hydro,technology,2405.6,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Telangana,36,total_re,Total RE,total,8030.62,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tripura,16,solar_ground_mounted,Solar,component,7.79,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tripura,16,solar_rooftop,Solar,component,18.2,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tripura,16,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tripura,16,solar_offgrid_kusum_b,Solar,component,23.64,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tripura,16,solar_total,Solar,subtotal,49.63,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tripura,16,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tripura,16,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tripura,16,bio_non_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tripura,16,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tripura,16,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tripura,16,bio_total,Bio-power,subtotal,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tripura,16,small_hydro,Small hydro,technology,16.01,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tripura,16,large_hydro,Large hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Tripura,16,total_re,Total RE,total,65.64,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttar Pradesh,9,solar_ground_mounted,Solar,component,3185.04,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttar Pradesh,9,solar_rooftop,Solar,component,3134.9,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttar Pradesh,9,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttar Pradesh,9,solar_offgrid_kusum_b,Solar,component,380.63,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttar Pradesh,9,solar_total,Solar,subtotal,6700.57,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttar Pradesh,9,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttar Pradesh,9,bio_bagasse_cogen,Bio-power,component,1985.5,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttar Pradesh,9,bio_non_bagasse_cogen,Bio-power,component,184.76,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttar Pradesh,9,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttar Pradesh,9,bio_wte_offgrid,Bio-power,component,159.63,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttar Pradesh,9,bio_total,Bio-power,subtotal,2329.89,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttar Pradesh,9,small_hydro,Small hydro,technology,50.6,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttar Pradesh,9,large_hydro,Large hydro,technology,501.6,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttar Pradesh,9,total_re,Total RE,total,9582.66,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttarakhand,5,solar_ground_mounted,Solar,component,541.05,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttarakhand,5,solar_rooftop,Solar,component,406.4,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttarakhand,5,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttarakhand,5,solar_offgrid_kusum_b,Solar,component,32.68,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttarakhand,5,solar_total,Solar,subtotal,980.13,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttarakhand,5,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttarakhand,5,bio_bagasse_cogen,Bio-power,component,72.72,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttarakhand,5,bio_non_bagasse_cogen,Bio-power,component,71.92,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttarakhand,5,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttarakhand,5,bio_wte_offgrid,Bio-power,component,16.85,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttarakhand,5,bio_total,Bio-power,subtotal,161.49,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttarakhand,5,small_hydro,Small hydro,technology,233.82,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttarakhand,5,large_hydro,Large hydro,technology,5035.35,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Uttarakhand,5,total_re,Total RE,total,6410.79,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,West Bengal,19,solar_ground_mounted,Solar,component,281.23,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,West Bengal,19,solar_rooftop,Solar,component,69.13,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,West Bengal,19,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,West Bengal,19,solar_offgrid_kusum_b,Solar,component,13.14,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,West Bengal,19,solar_total,Solar,subtotal,363.5,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,West Bengal,19,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,West Bengal,19,bio_bagasse_cogen,Bio-power,component,300.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,West Bengal,19,bio_non_bagasse_cogen,Bio-power,component,43.52,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,West Bengal,19,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,West Bengal,19,bio_wte_offgrid,Bio-power,component,8.34,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,West Bengal,19,bio_total,Bio-power,subtotal,351.86,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,West Bengal,19,small_hydro,Small hydro,technology,98.5,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,West Bengal,19,large_hydro,Large hydro,technology,1341.2,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,West Bengal,19,total_re,Total RE,total,2155.06,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andaman & Nicobar Islands,35,solar_ground_mounted,Solar,component,25.05,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andaman & Nicobar Islands,35,solar_rooftop,Solar,component,7.5,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andaman & Nicobar Islands,35,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andaman & Nicobar Islands,35,solar_offgrid_kusum_b,Solar,component,0.27,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andaman & Nicobar Islands,35,solar_total,Solar,subtotal,32.82,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andaman & Nicobar Islands,35,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andaman & Nicobar Islands,35,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andaman & Nicobar Islands,35,bio_non_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andaman & Nicobar Islands,35,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andaman & Nicobar Islands,35,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andaman & Nicobar Islands,35,bio_total,Bio-power,subtotal,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andaman & Nicobar Islands,35,small_hydro,Small hydro,technology,5.25,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andaman & Nicobar Islands,35,large_hydro,Large hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Andaman & Nicobar Islands,35,total_re,Total RE,total,38.07,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chandigarh,4,solar_ground_mounted,Solar,component,6.34,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chandigarh,4,solar_rooftop,Solar,component,71.7,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chandigarh,4,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chandigarh,4,solar_offgrid_kusum_b,Solar,component,0.81,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chandigarh,4,solar_total,Solar,subtotal,78.85,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chandigarh,4,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chandigarh,4,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chandigarh,4,bio_non_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chandigarh,4,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chandigarh,4,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chandigarh,4,bio_total,Bio-power,subtotal,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chandigarh,4,small_hydro,Small hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chandigarh,4,large_hydro,Large hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Chandigarh,4,total_re,Total RE,total,78.85,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Dadra & Nagar Haveli and Daman & Diu,38,solar_ground_mounted,Solar,component,14.3,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Dadra & Nagar Haveli and Daman & Diu,38,solar_rooftop,Solar,component,129.1,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Dadra & Nagar Haveli and Daman & Diu,38,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Dadra & Nagar Haveli and Daman & Diu,38,solar_offgrid_kusum_b,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Dadra & Nagar Haveli and Daman & Diu,38,solar_total,Solar,subtotal,143.4,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Dadra & Nagar Haveli and Daman & Diu,38,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Dadra & Nagar Haveli and Daman & Diu,38,bio_bagasse_cogen,Bio-power,component,3.75,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Dadra & Nagar Haveli and Daman & Diu,38,bio_non_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Dadra & Nagar Haveli and Daman & Diu,38,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Dadra & Nagar Haveli and Daman & Diu,38,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Dadra & Nagar Haveli and Daman & Diu,38,bio_total,Bio-power,subtotal,3.75,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Dadra & Nagar Haveli and Daman & Diu,38,small_hydro,Small hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Dadra & Nagar Haveli and Daman & Diu,38,large_hydro,Large hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Dadra & Nagar Haveli and Daman & Diu,38,total_re,Total RE,total,147.15,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Delhi,7,solar_ground_mounted,Solar,component,9.84,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Delhi,7,solar_rooftop,Solar,component,454.3,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Delhi,7,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Delhi,7,solar_offgrid_kusum_b,Solar,component,1.46,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Delhi,7,solar_total,Solar,subtotal,465.6,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Delhi,7,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Delhi,7,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Delhi,7,bio_non_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Delhi,7,bio_wte,Bio-power,component,84.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Delhi,7,bio_wte_offgrid,Bio-power,component,1.17,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Delhi,7,bio_total,Bio-power,subtotal,85.17,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Delhi,7,small_hydro,Small hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Delhi,7,large_hydro,Large hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Delhi,7,total_re,Total RE,total,550.77,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Lakshadweep,31,solar_ground_mounted,Solar,component,2.45,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Lakshadweep,31,solar_rooftop,Solar,component,4.4,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Lakshadweep,31,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Lakshadweep,31,solar_offgrid_kusum_b,Solar,component,2.52,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Lakshadweep,31,solar_total,Solar,subtotal,9.37,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Lakshadweep,31,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Lakshadweep,31,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Lakshadweep,31,bio_non_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Lakshadweep,31,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Lakshadweep,31,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Lakshadweep,31,bio_total,Bio-power,subtotal,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Lakshadweep,31,small_hydro,Small hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Lakshadweep,31,large_hydro,Large hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Lakshadweep,31,total_re,Total RE,total,9.37,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Puducherry,34,solar_ground_mounted,Solar,component,1.03,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Puducherry,34,solar_rooftop,Solar,component,91.3,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Puducherry,34,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Puducherry,34,solar_offgrid_kusum_b,Solar,component,0.18,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Puducherry,34,solar_total,Solar,subtotal,92.51,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Puducherry,34,wind,Wind,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Puducherry,34,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Puducherry,34,bio_non_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Puducherry,34,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Puducherry,34,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Puducherry,34,bio_total,Bio-power,subtotal,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Puducherry,34,small_hydro,Small hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Puducherry,34,large_hydro,Large hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Puducherry,34,total_re,Total RE,total,92.51,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Others,,solar_ground_mounted,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Others,,solar_rooftop,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Others,,solar_hybrid,Solar,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Others,,solar_offgrid_kusum_b,Solar,component,45.01,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Others,,solar_total,Solar,subtotal,45.01,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Others,,wind,Wind,technology,4.3,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Others,,bio_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Others,,bio_non_bagasse_cogen,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Others,,bio_wte,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Others,,bio_wte_offgrid,Bio-power,component,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Others,,bio_total,Bio-power,subtotal,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Others,,small_hydro,Small hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Others,,large_hydro,Large hydro,technology,0.0,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-09-30,Others,,total_re,Total RE,total,49.31,15046,fa1d28c93375,2026-11-26T11:27:20Z
+2026-10-31,Andhra Pradesh,28,solar_ground_mounted,Solar,component,6898.83,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andhra Pradesh,28,solar_rooftop,Solar,component,1314.54,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andhra Pradesh,28,solar_hybrid,Solar,component,679.76,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andhra Pradesh,28,solar_offgrid_kusum_b,Solar,component,88.82,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andhra Pradesh,28,solar_total,Solar,subtotal,8981.95,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andhra Pradesh,28,wind,Wind,technology,4604.68,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andhra Pradesh,28,bio_bagasse_cogen,Bio-power,component,378.1,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andhra Pradesh,28,bio_non_bagasse_cogen,Bio-power,component,134.57,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andhra Pradesh,28,bio_wte,Bio-power,component,53.16,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andhra Pradesh,28,bio_wte_offgrid,Bio-power,component,71.69,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andhra Pradesh,28,bio_total,Bio-power,subtotal,637.52,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andhra Pradesh,28,small_hydro,Small hydro,technology,164.51,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andhra Pradesh,28,large_hydro,Large hydro,technology,3290.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andhra Pradesh,28,total_re,Total RE,total,17678.66,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Arunachal Pradesh,12,solar_ground_mounted,Solar,component,1.27,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Arunachal Pradesh,12,solar_rooftop,Solar,component,6.68,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Arunachal Pradesh,12,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Arunachal Pradesh,12,solar_offgrid_kusum_b,Solar,component,9.17,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Arunachal Pradesh,12,solar_total,Solar,subtotal,17.12,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Arunachal Pradesh,12,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Arunachal Pradesh,12,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Arunachal Pradesh,12,bio_non_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Arunachal Pradesh,12,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Arunachal Pradesh,12,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Arunachal Pradesh,12,bio_total,Bio-power,subtotal,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Arunachal Pradesh,12,small_hydro,Small hydro,technology,140.61,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Arunachal Pradesh,12,large_hydro,Large hydro,technology,2365.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Arunachal Pradesh,12,total_re,Total RE,total,2522.73,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Assam,18,solar_ground_mounted,Solar,component,220.96,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Assam,18,solar_rooftop,Solar,component,659.17,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Assam,18,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Assam,18,solar_offgrid_kusum_b,Solar,component,12.64,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Assam,18,solar_total,Solar,subtotal,892.77,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Assam,18,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Assam,18,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Assam,18,bio_non_bagasse_cogen,Bio-power,component,8.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Assam,18,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Assam,18,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Assam,18,bio_total,Bio-power,subtotal,8.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Assam,18,small_hydro,Small hydro,technology,34.11,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Assam,18,large_hydro,Large hydro,technology,346.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Assam,18,total_re,Total RE,total,1280.88,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Bihar,10,solar_ground_mounted,Solar,component,315.74,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Bihar,10,solar_rooftop,Solar,component,276.53,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Bihar,10,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Bihar,10,solar_offgrid_kusum_b,Solar,component,21.28,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Bihar,10,solar_total,Solar,subtotal,613.55,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Bihar,10,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Bihar,10,bio_bagasse_cogen,Bio-power,component,112.5,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Bihar,10,bio_non_bagasse_cogen,Bio-power,component,31.4,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Bihar,10,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Bihar,10,bio_wte_offgrid,Bio-power,component,2.57,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Bihar,10,bio_total,Bio-power,subtotal,146.47,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Bihar,10,small_hydro,Small hydro,technology,70.7,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Bihar,10,large_hydro,Large hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Bihar,10,total_re,Total RE,total,830.72,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chhattisgarh,22,solar_ground_mounted,Solar,component,1490.05,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chhattisgarh,22,solar_rooftop,Solar,component,431.59,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chhattisgarh,22,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chhattisgarh,22,solar_offgrid_kusum_b,Solar,component,391.07,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chhattisgarh,22,solar_total,Solar,subtotal,2312.71,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chhattisgarh,22,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chhattisgarh,22,bio_bagasse_cogen,Bio-power,component,272.09,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chhattisgarh,22,bio_non_bagasse_cogen,Bio-power,component,7.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chhattisgarh,22,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chhattisgarh,22,bio_wte_offgrid,Bio-power,component,10.83,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chhattisgarh,22,bio_total,Bio-power,subtotal,289.92,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chhattisgarh,22,small_hydro,Small hydro,technology,116.4,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chhattisgarh,22,large_hydro,Large hydro,technology,120.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chhattisgarh,22,total_re,Total RE,total,2839.03,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Goa,30,solar_ground_mounted,Solar,component,8.52,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Goa,30,solar_rooftop,Solar,component,94.8,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Goa,30,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Goa,30,solar_offgrid_kusum_b,Solar,component,1.49,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Goa,30,solar_total,Solar,subtotal,104.81,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Goa,30,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Goa,30,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Goa,30,bio_non_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Goa,30,bio_wte,Bio-power,component,1.94,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Goa,30,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Goa,30,bio_total,Bio-power,subtotal,1.94,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Goa,30,small_hydro,Small hydro,technology,0.05,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Goa,30,large_hydro,Large hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Goa,30,total_re,Total RE,total,106.8,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Gujarat,24,solar_ground_mounted,Solar,component,26202.27,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Gujarat,24,solar_rooftop,Solar,component,8735.39,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Gujarat,24,solar_hybrid,Solar,component,1653.66,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Gujarat,24,solar_offgrid_kusum_b,Solar,component,200.53,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Gujarat,24,solar_total,Solar,subtotal,36791.84,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Gujarat,24,wind,Wind,technology,17253.26,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Gujarat,24,bio_bagasse_cogen,Bio-power,component,65.3,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Gujarat,24,bio_non_bagasse_cogen,Bio-power,component,12.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Gujarat,24,bio_wte,Bio-power,component,7.5,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Gujarat,24,bio_wte_offgrid,Bio-power,component,55.31,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Gujarat,24,bio_total,Bio-power,subtotal,140.11,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Gujarat,24,small_hydro,Small hydro,technology,113.3,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Gujarat,24,large_hydro,Large hydro,technology,1990.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Gujarat,24,total_re,Total RE,total,56288.51,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Haryana,6,solar_ground_mounted,Solar,component,267.76,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Haryana,6,solar_rooftop,Solar,component,1464.77,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Haryana,6,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Haryana,6,solar_offgrid_kusum_b,Solar,component,1214.2,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Haryana,6,solar_total,Solar,subtotal,2946.73,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Haryana,6,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Haryana,6,bio_bagasse_cogen,Bio-power,component,151.4,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Haryana,6,bio_non_bagasse_cogen,Bio-power,component,125.46,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Haryana,6,bio_wte,Bio-power,component,11.2,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Haryana,6,bio_wte_offgrid,Bio-power,component,47.51,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Haryana,6,bio_total,Bio-power,subtotal,335.57,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Haryana,6,small_hydro,Small hydro,technology,73.5,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Haryana,6,large_hydro,Large hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Haryana,6,total_re,Total RE,total,3355.8,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Himachal Pradesh,2,solar_ground_mounted,Solar,component,284.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Himachal Pradesh,2,solar_rooftop,Solar,component,71.5,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Himachal Pradesh,2,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Himachal Pradesh,2,solar_offgrid_kusum_b,Solar,component,34.58,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Himachal Pradesh,2,solar_total,Solar,subtotal,390.09,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Himachal Pradesh,2,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Himachal Pradesh,2,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Himachal Pradesh,2,bio_non_bagasse_cogen,Bio-power,component,9.2,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Himachal Pradesh,2,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Himachal Pradesh,2,bio_wte_offgrid,Bio-power,component,1.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Himachal Pradesh,2,bio_total,Bio-power,subtotal,10.2,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Himachal Pradesh,2,small_hydro,Small hydro,technology,1013.46,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Himachal Pradesh,2,large_hydro,Large hydro,technology,11571.02,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Himachal Pradesh,2,total_re,Total RE,total,12984.77,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jammu & Kashmir,1,solar_ground_mounted,Solar,component,2.49,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jammu & Kashmir,1,solar_rooftop,Solar,component,242.6,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jammu & Kashmir,1,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jammu & Kashmir,1,solar_offgrid_kusum_b,Solar,component,38.75,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jammu & Kashmir,1,solar_total,Solar,subtotal,283.84,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jammu & Kashmir,1,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jammu & Kashmir,1,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jammu & Kashmir,1,bio_non_bagasse_cogen,Bio-power,component,5.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jammu & Kashmir,1,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jammu & Kashmir,1,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jammu & Kashmir,1,bio_total,Bio-power,subtotal,5.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jammu & Kashmir,1,small_hydro,Small hydro,technology,189.93,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jammu & Kashmir,1,large_hydro,Large hydro,technology,3360.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jammu & Kashmir,1,total_re,Total RE,total,3838.77,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jharkhand,20,solar_ground_mounted,Solar,component,121.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jharkhand,20,solar_rooftop,Solar,component,98.66,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jharkhand,20,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jharkhand,20,solar_offgrid_kusum_b,Solar,component,227.74,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jharkhand,20,solar_total,Solar,subtotal,447.4,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jharkhand,20,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jharkhand,20,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jharkhand,20,bio_non_bagasse_cogen,Bio-power,component,19.1,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jharkhand,20,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jharkhand,20,bio_wte_offgrid,Bio-power,component,1.04,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jharkhand,20,bio_total,Bio-power,subtotal,20.14,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jharkhand,20,small_hydro,Small hydro,technology,4.05,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jharkhand,20,large_hydro,Large hydro,technology,210.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Jharkhand,20,total_re,Total RE,total,681.59,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Karnataka,29,solar_ground_mounted,Solar,component,10924.47,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Karnataka,29,solar_rooftop,Solar,component,953.21,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Karnataka,29,solar_hybrid,Solar,component,586.75,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Karnataka,29,solar_offgrid_kusum_b,Solar,component,231.65,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Karnataka,29,solar_total,Solar,subtotal,12696.07,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Karnataka,29,wind,Wind,technology,8989.94,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Karnataka,29,bio_bagasse_cogen,Bio-power,component,1868.91,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Karnataka,29,bio_non_bagasse_cogen,Bio-power,component,20.2,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Karnataka,29,bio_wte,Bio-power,component,1.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Karnataka,29,bio_wte_offgrid,Bio-power,component,33.66,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Karnataka,29,bio_total,Bio-power,subtotal,1923.77,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Karnataka,29,small_hydro,Small hydro,technology,1284.73,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Karnataka,29,large_hydro,Large hydro,technology,3689.2,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Karnataka,29,total_re,Total RE,total,28583.71,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Kerala,32,solar_ground_mounted,Solar,component,342.27,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Kerala,32,solar_rooftop,Solar,component,2385.74,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Kerala,32,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Kerala,32,solar_offgrid_kusum_b,Solar,component,25.07,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Kerala,32,solar_total,Solar,subtotal,2753.08,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Kerala,32,wind,Wind,technology,71.52,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Kerala,32,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Kerala,32,bio_non_bagasse_cogen,Bio-power,component,2.27,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Kerala,32,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Kerala,32,bio_wte_offgrid,Bio-power,component,0.23,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Kerala,32,bio_total,Bio-power,subtotal,2.5,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Kerala,32,small_hydro,Small hydro,technology,276.52,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Kerala,32,large_hydro,Large hydro,technology,2008.15,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Kerala,32,total_re,Total RE,total,5111.77,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Ladakh,37,solar_ground_mounted,Solar,component,6.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Ladakh,37,solar_rooftop,Solar,component,12.26,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Ladakh,37,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Ladakh,37,solar_offgrid_kusum_b,Solar,component,1.35,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Ladakh,37,solar_total,Solar,subtotal,19.61,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Ladakh,37,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Ladakh,37,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Ladakh,37,bio_non_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Ladakh,37,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Ladakh,37,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Ladakh,37,bio_total,Bio-power,subtotal,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Ladakh,37,small_hydro,Small hydro,technology,45.79,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Ladakh,37,large_hydro,Large hydro,technology,89.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Ladakh,37,total_re,Total RE,total,154.4,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Madhya Pradesh,23,solar_ground_mounted,Solar,component,5421.36,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Madhya Pradesh,23,solar_rooftop,Solar,component,1124.88,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Madhya Pradesh,23,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Madhya Pradesh,23,solar_offgrid_kusum_b,Solar,component,197.77,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Madhya Pradesh,23,solar_total,Solar,subtotal,6744.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Madhya Pradesh,23,wind,Wind,technology,3756.45,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Madhya Pradesh,23,bio_bagasse_cogen,Bio-power,component,92.5,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Madhya Pradesh,23,bio_non_bagasse_cogen,Bio-power,component,18.85,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Madhya Pradesh,23,bio_wte,Bio-power,component,15.4,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Madhya Pradesh,23,bio_wte_offgrid,Bio-power,component,38.62,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Madhya Pradesh,23,bio_total,Bio-power,subtotal,165.37,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Madhya Pradesh,23,small_hydro,Small hydro,technology,123.71,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Madhya Pradesh,23,large_hydro,Large hydro,technology,2235.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Madhya Pradesh,23,total_re,Total RE,total,13024.53,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Maharashtra,27,solar_ground_mounted,Solar,component,12196.3,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Maharashtra,27,solar_rooftop,Solar,component,6202.16,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Maharashtra,27,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Maharashtra,27,solar_offgrid_kusum_b,Solar,component,2249.93,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Maharashtra,27,solar_total,Solar,subtotal,20648.39,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Maharashtra,27,wind,Wind,technology,6542.11,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Maharashtra,27,bio_bagasse_cogen,Bio-power,component,2907.3,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Maharashtra,27,bio_non_bagasse_cogen,Bio-power,component,16.4,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Maharashtra,27,bio_wte,Bio-power,component,12.59,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Maharashtra,27,bio_wte_offgrid,Bio-power,component,105.97,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Maharashtra,27,bio_total,Bio-power,subtotal,3042.26,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Maharashtra,27,small_hydro,Small hydro,technology,384.28,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Maharashtra,27,large_hydro,Large hydro,technology,3047.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Maharashtra,27,total_re,Total RE,total,33664.04,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Manipur,14,solar_ground_mounted,Solar,component,0.6,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Manipur,14,solar_rooftop,Solar,component,11.46,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Manipur,14,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Manipur,14,solar_offgrid_kusum_b,Solar,component,6.39,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Manipur,14,solar_total,Solar,subtotal,18.45,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Manipur,14,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Manipur,14,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Manipur,14,bio_non_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Manipur,14,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Manipur,14,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Manipur,14,bio_total,Bio-power,subtotal,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Manipur,14,small_hydro,Small hydro,technology,5.45,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Manipur,14,large_hydro,Large hydro,technology,105.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Manipur,14,total_re,Total RE,total,128.9,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Meghalaya,17,solar_ground_mounted,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Meghalaya,17,solar_rooftop,Solar,component,0.21,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Meghalaya,17,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Meghalaya,17,solar_offgrid_kusum_b,Solar,component,4.07,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Meghalaya,17,solar_total,Solar,subtotal,4.28,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Meghalaya,17,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Meghalaya,17,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Meghalaya,17,bio_non_bagasse_cogen,Bio-power,component,13.8,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Meghalaya,17,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Meghalaya,17,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Meghalaya,17,bio_total,Bio-power,subtotal,13.8,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Meghalaya,17,small_hydro,Small hydro,technology,55.03,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Meghalaya,17,large_hydro,Large hydro,technology,322.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Meghalaya,17,total_re,Total RE,total,395.11,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Mizoram,15,solar_ground_mounted,Solar,component,22.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Mizoram,15,solar_rooftop,Solar,component,6.75,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Mizoram,15,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Mizoram,15,solar_offgrid_kusum_b,Solar,component,7.12,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Mizoram,15,solar_total,Solar,subtotal,35.87,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Mizoram,15,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Mizoram,15,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Mizoram,15,bio_non_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Mizoram,15,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Mizoram,15,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Mizoram,15,bio_total,Bio-power,subtotal,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Mizoram,15,small_hydro,Small hydro,technology,45.47,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Mizoram,15,large_hydro,Large hydro,technology,60.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Mizoram,15,total_re,Total RE,total,141.34,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Nagaland,13,solar_ground_mounted,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Nagaland,13,solar_rooftop,Solar,component,2.19,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Nagaland,13,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Nagaland,13,solar_offgrid_kusum_b,Solar,component,2.58,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Nagaland,13,solar_total,Solar,subtotal,4.77,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Nagaland,13,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Nagaland,13,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Nagaland,13,bio_non_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Nagaland,13,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Nagaland,13,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Nagaland,13,bio_total,Bio-power,subtotal,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Nagaland,13,small_hydro,Small hydro,technology,35.07,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Nagaland,13,large_hydro,Large hydro,technology,75.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Nagaland,13,total_re,Total RE,total,114.84,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Odisha,21,solar_ground_mounted,Solar,component,727.96,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Odisha,21,solar_rooftop,Solar,component,548.62,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Odisha,21,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Odisha,21,solar_offgrid_kusum_b,Solar,component,84.67,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Odisha,21,solar_total,Solar,subtotal,1361.25,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Odisha,21,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Odisha,21,bio_bagasse_cogen,Bio-power,component,50.4,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Odisha,21,bio_non_bagasse_cogen,Bio-power,component,8.82,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Odisha,21,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Odisha,21,bio_wte_offgrid,Bio-power,component,5.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Odisha,21,bio_total,Bio-power,subtotal,64.22,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Odisha,21,small_hydro,Small hydro,technology,140.63,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Odisha,21,large_hydro,Large hydro,technology,2154.55,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Odisha,21,total_re,Total RE,total,3720.65,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Punjab,3,solar_ground_mounted,Solar,component,886.77,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Punjab,3,solar_rooftop,Solar,component,702.86,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Punjab,3,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Punjab,3,solar_offgrid_kusum_b,Solar,component,117.02,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Punjab,3,solar_total,Solar,subtotal,1706.65,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Punjab,3,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Punjab,3,bio_bagasse_cogen,Bio-power,component,299.5,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Punjab,3,bio_non_bagasse_cogen,Bio-power,component,237.79,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Punjab,3,bio_wte,Bio-power,component,10.75,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Punjab,3,bio_wte_offgrid,Bio-power,component,36.13,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Punjab,3,bio_total,Bio-power,subtotal,584.17,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Punjab,3,small_hydro,Small hydro,technology,176.1,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Punjab,3,large_hydro,Large hydro,technology,1096.3,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Punjab,3,total_re,Total RE,total,3563.22,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Rajasthan,8,solar_ground_mounted,Solar,component,39618.95,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Rajasthan,8,solar_rooftop,Solar,component,2434.53,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Rajasthan,8,solar_hybrid,Solar,component,2700.04,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Rajasthan,8,solar_offgrid_kusum_b,Solar,component,874.44,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Rajasthan,8,solar_total,Solar,subtotal,45627.96,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Rajasthan,8,wind,Wind,technology,5840.29,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Rajasthan,8,bio_bagasse_cogen,Bio-power,component,134.15,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Rajasthan,8,bio_non_bagasse_cogen,Bio-power,component,2.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Rajasthan,8,bio_wte,Bio-power,component,74.5,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Rajasthan,8,bio_wte_offgrid,Bio-power,component,18.55,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Rajasthan,8,bio_total,Bio-power,subtotal,229.2,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Rajasthan,8,small_hydro,Small hydro,technology,23.85,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Rajasthan,8,large_hydro,Large hydro,technology,412.5,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Rajasthan,8,total_re,Total RE,total,52133.8,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Sikkim,11,solar_ground_mounted,Solar,component,0.52,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Sikkim,11,solar_rooftop,Solar,component,5.12,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Sikkim,11,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Sikkim,11,solar_offgrid_kusum_b,Solar,component,1.92,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Sikkim,11,solar_total,Solar,subtotal,7.56,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Sikkim,11,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Sikkim,11,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Sikkim,11,bio_non_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Sikkim,11,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Sikkim,11,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Sikkim,11,bio_total,Bio-power,subtotal,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Sikkim,11,small_hydro,Small hydro,technology,55.11,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Sikkim,11,large_hydro,Large hydro,technology,2282.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Sikkim,11,total_re,Total RE,total,2344.67,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tamil Nadu,33,solar_ground_mounted,Solar,component,12927.72,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tamil Nadu,33,solar_rooftop,Solar,component,1676.98,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tamil Nadu,33,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tamil Nadu,33,solar_offgrid_kusum_b,Solar,component,75.91,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tamil Nadu,33,solar_total,Solar,subtotal,14680.62,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tamil Nadu,33,wind,Wind,technology,12339.02,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tamil Nadu,33,bio_bagasse_cogen,Bio-power,component,969.1,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tamil Nadu,33,bio_non_bagasse_cogen,Bio-power,component,52.05,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tamil Nadu,33,bio_wte,Bio-power,component,6.4,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tamil Nadu,33,bio_wte_offgrid,Bio-power,component,27.57,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tamil Nadu,33,bio_total,Bio-power,subtotal,1055.12,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tamil Nadu,33,small_hydro,Small hydro,technology,123.05,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tamil Nadu,33,large_hydro,Large hydro,technology,2203.2,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tamil Nadu,33,total_re,Total RE,total,30401.01,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Telangana,36,solar_ground_mounted,Solar,component,4360.49,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Telangana,36,solar_rooftop,Solar,component,818.76,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Telangana,36,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Telangana,36,solar_offgrid_kusum_b,Solar,component,8.75,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Telangana,36,solar_total,Solar,subtotal,5188.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Telangana,36,wind,Wind,technology,128.1,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Telangana,36,bio_bagasse_cogen,Bio-power,component,158.1,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Telangana,36,bio_non_bagasse_cogen,Bio-power,component,23.74,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Telangana,36,bio_wte,Bio-power,component,45.8,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Telangana,36,bio_wte_offgrid,Bio-power,component,18.84,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Telangana,36,bio_total,Bio-power,subtotal,246.48,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Telangana,36,small_hydro,Small hydro,technology,89.67,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Telangana,36,large_hydro,Large hydro,technology,2405.6,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Telangana,36,total_re,Total RE,total,8057.85,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tripura,16,solar_ground_mounted,Solar,component,7.94,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tripura,16,solar_rooftop,Solar,component,19.25,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tripura,16,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tripura,16,solar_offgrid_kusum_b,Solar,component,23.64,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tripura,16,solar_total,Solar,subtotal,50.83,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tripura,16,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tripura,16,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tripura,16,bio_non_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tripura,16,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tripura,16,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tripura,16,bio_total,Bio-power,subtotal,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tripura,16,small_hydro,Small hydro,technology,16.01,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tripura,16,large_hydro,Large hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Tripura,16,total_re,Total RE,total,66.84,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttar Pradesh,9,solar_ground_mounted,Solar,component,3193.12,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttar Pradesh,9,solar_rooftop,Solar,component,3394.83,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttar Pradesh,9,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttar Pradesh,9,solar_offgrid_kusum_b,Solar,component,380.63,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttar Pradesh,9,solar_total,Solar,subtotal,6968.58,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttar Pradesh,9,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttar Pradesh,9,bio_bagasse_cogen,Bio-power,component,1985.5,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttar Pradesh,9,bio_non_bagasse_cogen,Bio-power,component,184.76,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttar Pradesh,9,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttar Pradesh,9,bio_wte_offgrid,Bio-power,component,188.54,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttar Pradesh,9,bio_total,Bio-power,subtotal,2358.8,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttar Pradesh,9,small_hydro,Small hydro,technology,50.6,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttar Pradesh,9,large_hydro,Large hydro,technology,501.6,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttar Pradesh,9,total_re,Total RE,total,9879.58,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttarakhand,5,solar_ground_mounted,Solar,component,541.05,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttarakhand,5,solar_rooftop,Solar,component,431.64,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttarakhand,5,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttarakhand,5,solar_offgrid_kusum_b,Solar,component,32.68,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttarakhand,5,solar_total,Solar,subtotal,1005.37,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttarakhand,5,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttarakhand,5,bio_bagasse_cogen,Bio-power,component,72.72,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttarakhand,5,bio_non_bagasse_cogen,Bio-power,component,71.92,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttarakhand,5,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttarakhand,5,bio_wte_offgrid,Bio-power,component,16.85,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttarakhand,5,bio_total,Bio-power,subtotal,161.49,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttarakhand,5,small_hydro,Small hydro,technology,233.82,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttarakhand,5,large_hydro,Large hydro,technology,5035.35,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Uttarakhand,5,total_re,Total RE,total,6436.03,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,West Bengal,19,solar_ground_mounted,Solar,component,281.23,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,West Bengal,19,solar_rooftop,Solar,component,69.13,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,West Bengal,19,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,West Bengal,19,solar_offgrid_kusum_b,Solar,component,13.14,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,West Bengal,19,solar_total,Solar,subtotal,363.5,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,West Bengal,19,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,West Bengal,19,bio_bagasse_cogen,Bio-power,component,300.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,West Bengal,19,bio_non_bagasse_cogen,Bio-power,component,43.52,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,West Bengal,19,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,West Bengal,19,bio_wte_offgrid,Bio-power,component,8.34,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,West Bengal,19,bio_total,Bio-power,subtotal,351.86,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,West Bengal,19,small_hydro,Small hydro,technology,98.5,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,West Bengal,19,large_hydro,Large hydro,technology,1341.2,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,West Bengal,19,total_re,Total RE,total,2155.06,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andaman & Nicobar Islands,35,solar_ground_mounted,Solar,component,25.05,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andaman & Nicobar Islands,35,solar_rooftop,Solar,component,7.82,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andaman & Nicobar Islands,35,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andaman & Nicobar Islands,35,solar_offgrid_kusum_b,Solar,component,0.27,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andaman & Nicobar Islands,35,solar_total,Solar,subtotal,33.14,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andaman & Nicobar Islands,35,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andaman & Nicobar Islands,35,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andaman & Nicobar Islands,35,bio_non_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andaman & Nicobar Islands,35,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andaman & Nicobar Islands,35,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andaman & Nicobar Islands,35,bio_total,Bio-power,subtotal,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andaman & Nicobar Islands,35,small_hydro,Small hydro,technology,5.25,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andaman & Nicobar Islands,35,large_hydro,Large hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Andaman & Nicobar Islands,35,total_re,Total RE,total,38.39,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chandigarh,4,solar_ground_mounted,Solar,component,6.34,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chandigarh,4,solar_rooftop,Solar,component,73.09,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chandigarh,4,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chandigarh,4,solar_offgrid_kusum_b,Solar,component,0.81,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chandigarh,4,solar_total,Solar,subtotal,80.24,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chandigarh,4,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chandigarh,4,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chandigarh,4,bio_non_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chandigarh,4,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chandigarh,4,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chandigarh,4,bio_total,Bio-power,subtotal,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chandigarh,4,small_hydro,Small hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chandigarh,4,large_hydro,Large hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Chandigarh,4,total_re,Total RE,total,80.24,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Dadra & Nagar Haveli and Daman & Diu,38,solar_ground_mounted,Solar,component,14.3,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Dadra & Nagar Haveli and Daman & Diu,38,solar_rooftop,Solar,component,129.72,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Dadra & Nagar Haveli and Daman & Diu,38,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Dadra & Nagar Haveli and Daman & Diu,38,solar_offgrid_kusum_b,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Dadra & Nagar Haveli and Daman & Diu,38,solar_total,Solar,subtotal,144.02,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Dadra & Nagar Haveli and Daman & Diu,38,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Dadra & Nagar Haveli and Daman & Diu,38,bio_bagasse_cogen,Bio-power,component,3.75,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Dadra & Nagar Haveli and Daman & Diu,38,bio_non_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Dadra & Nagar Haveli and Daman & Diu,38,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Dadra & Nagar Haveli and Daman & Diu,38,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Dadra & Nagar Haveli and Daman & Diu,38,bio_total,Bio-power,subtotal,3.75,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Dadra & Nagar Haveli and Daman & Diu,38,small_hydro,Small hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Dadra & Nagar Haveli and Daman & Diu,38,large_hydro,Large hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Dadra & Nagar Haveli and Daman & Diu,38,total_re,Total RE,total,147.77,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Delhi,7,solar_ground_mounted,Solar,component,9.84,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Delhi,7,solar_rooftop,Solar,component,461.33,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Delhi,7,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Delhi,7,solar_offgrid_kusum_b,Solar,component,1.46,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Delhi,7,solar_total,Solar,subtotal,472.63,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Delhi,7,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Delhi,7,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Delhi,7,bio_non_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Delhi,7,bio_wte,Bio-power,component,84.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Delhi,7,bio_wte_offgrid,Bio-power,component,1.17,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Delhi,7,bio_total,Bio-power,subtotal,85.17,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Delhi,7,small_hydro,Small hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Delhi,7,large_hydro,Large hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Delhi,7,total_re,Total RE,total,557.8,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Lakshadweep,31,solar_ground_mounted,Solar,component,2.45,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Lakshadweep,31,solar_rooftop,Solar,component,4.63,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Lakshadweep,31,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Lakshadweep,31,solar_offgrid_kusum_b,Solar,component,2.52,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Lakshadweep,31,solar_total,Solar,subtotal,9.6,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Lakshadweep,31,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Lakshadweep,31,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Lakshadweep,31,bio_non_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Lakshadweep,31,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Lakshadweep,31,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Lakshadweep,31,bio_total,Bio-power,subtotal,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Lakshadweep,31,small_hydro,Small hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Lakshadweep,31,large_hydro,Large hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Lakshadweep,31,total_re,Total RE,total,9.6,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Puducherry,34,solar_ground_mounted,Solar,component,1.03,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Puducherry,34,solar_rooftop,Solar,component,93.52,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Puducherry,34,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Puducherry,34,solar_offgrid_kusum_b,Solar,component,0.18,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Puducherry,34,solar_total,Solar,subtotal,94.73,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Puducherry,34,wind,Wind,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Puducherry,34,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Puducherry,34,bio_non_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Puducherry,34,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Puducherry,34,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Puducherry,34,bio_total,Bio-power,subtotal,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Puducherry,34,small_hydro,Small hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Puducherry,34,large_hydro,Large hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Puducherry,34,total_re,Total RE,total,94.73,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Others,,solar_ground_mounted,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Others,,solar_rooftop,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Others,,solar_hybrid,Solar,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Others,,solar_offgrid_kusum_b,Solar,component,45.01,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Others,,solar_total,Solar,subtotal,45.01,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Others,,wind,Wind,technology,4.3,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Others,,bio_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Others,,bio_non_bagasse_cogen,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Others,,bio_wte,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Others,,bio_wte_offgrid,Bio-power,component,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Others,,bio_total,Bio-power,subtotal,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Others,,small_hydro,Small hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Others,,large_hydro,Large hydro,technology,0.0,23330,1a47d414a775,2026-11-26T11:27:20Z
+2026-10-31,Others,,total_re,Total RE,total,49.31,23330,1a47d414a775,2026-11-26T11:27:20Z

@@ -1,0 +1,1037 @@
+as_on_date,prev_as_on_date,months_covered,state,lgd_code,technology,technology_group,level,prev_cumulative_mw,cumulative_mw,addition_mw,note
+2026-09-30,2025-12-31,9,Andaman & Nicobar Islands,35,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andaman & Nicobar Islands,35,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andaman & Nicobar Islands,35,bio_total,Bio-power,subtotal,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andaman & Nicobar Islands,35,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andaman & Nicobar Islands,35,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andaman & Nicobar Islands,35,large_hydro,Large hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andaman & Nicobar Islands,35,small_hydro,Small hydro,technology,5.25,5.25,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andaman & Nicobar Islands,35,solar_ground_mounted,Solar,component,25.05,25.05,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andaman & Nicobar Islands,35,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andaman & Nicobar Islands,35,solar_offgrid_kusum_b,Solar,component,0.27,0.27,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andaman & Nicobar Islands,35,solar_rooftop,Solar,component,6.4,7.5,1.1,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andaman & Nicobar Islands,35,solar_total,Solar,subtotal,31.72,32.82,1.1,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andaman & Nicobar Islands,35,total_re,Total RE,total,36.97,38.07,1.1,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andaman & Nicobar Islands,35,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andhra Pradesh,28,bio_bagasse_cogen,Bio-power,component,378.1,378.1,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andhra Pradesh,28,bio_non_bagasse_cogen,Bio-power,component,113.57,134.57,21.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andhra Pradesh,28,bio_total,Bio-power,subtotal,594.02,615.02,21.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andhra Pradesh,28,bio_wte,Bio-power,component,53.16,53.16,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andhra Pradesh,28,bio_wte_offgrid,Bio-power,component,49.19,49.19,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andhra Pradesh,28,large_hydro,Large hydro,technology,3290.0,3290.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andhra Pradesh,28,small_hydro,Small hydro,technology,164.51,164.51,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andhra Pradesh,28,solar_ground_mounted,Solar,component,5565.33,6587.42,1022.09,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andhra Pradesh,28,solar_hybrid,Solar,component,0.0,600.56,600.56,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andhra Pradesh,28,solar_offgrid_kusum_b,Solar,component,88.34,88.82,0.48,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andhra Pradesh,28,solar_rooftop,Solar,component,735.6,1128.6,393.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andhra Pradesh,28,solar_total,Solar,subtotal,6389.27,8405.4,2016.13,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andhra Pradesh,28,total_re,Total RE,total,14835.58,17079.61,2244.03,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Andhra Pradesh,28,wind,Wind,technology,4397.78,4604.68,206.9,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Arunachal Pradesh,12,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Arunachal Pradesh,12,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Arunachal Pradesh,12,bio_total,Bio-power,subtotal,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Arunachal Pradesh,12,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Arunachal Pradesh,12,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Arunachal Pradesh,12,large_hydro,Large hydro,technology,1365.0,2115.0,750.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Arunachal Pradesh,12,small_hydro,Small hydro,technology,140.61,140.61,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Arunachal Pradesh,12,solar_ground_mounted,Solar,component,1.27,1.27,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Arunachal Pradesh,12,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Arunachal Pradesh,12,solar_offgrid_kusum_b,Solar,component,7.49,9.17,1.68,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Arunachal Pradesh,12,solar_rooftop,Solar,component,6.68,6.68,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Arunachal Pradesh,12,solar_total,Solar,subtotal,15.44,17.12,1.68,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Arunachal Pradesh,12,total_re,Total RE,total,1521.05,2272.73,751.68,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Arunachal Pradesh,12,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Assam,18,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Assam,18,bio_non_bagasse_cogen,Bio-power,component,2.0,8.0,6.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Assam,18,bio_total,Bio-power,subtotal,2.0,8.0,6.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Assam,18,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Assam,18,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Assam,18,large_hydro,Large hydro,technology,346.0,346.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Assam,18,small_hydro,Small hydro,technology,34.11,34.11,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Assam,18,solar_ground_mounted,Solar,component,126.0,220.96,94.96,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Assam,18,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Assam,18,solar_offgrid_kusum_b,Solar,component,9.71,12.64,2.93,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Assam,18,solar_rooftop,Solar,component,240.2,621.3,381.1,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Assam,18,solar_total,Solar,subtotal,375.91,854.9,478.99,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Assam,18,total_re,Total RE,total,758.02,1243.01,484.99,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Assam,18,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Bihar,10,bio_bagasse_cogen,Bio-power,component,112.5,112.5,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Bihar,10,bio_non_bagasse_cogen,Bio-power,component,26.4,31.4,5.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Bihar,10,bio_total,Bio-power,subtotal,140.22,145.22,5.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Bihar,10,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Bihar,10,bio_wte_offgrid,Bio-power,component,1.32,1.32,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Bihar,10,large_hydro,Large hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Bihar,10,small_hydro,Small hydro,technology,70.7,70.7,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Bihar,10,solar_ground_mounted,Solar,component,196.06,302.16,106.1,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Bihar,10,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Bihar,10,solar_offgrid_kusum_b,Solar,component,21.28,21.28,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Bihar,10,solar_rooftop,Solar,component,218.0,248.8,30.8,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Bihar,10,solar_total,Solar,subtotal,435.34,572.24,136.9,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Bihar,10,total_re,Total RE,total,646.26,788.16,141.9,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Bihar,10,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chandigarh,4,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chandigarh,4,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chandigarh,4,bio_total,Bio-power,subtotal,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chandigarh,4,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chandigarh,4,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chandigarh,4,large_hydro,Large hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chandigarh,4,small_hydro,Small hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chandigarh,4,solar_ground_mounted,Solar,component,6.34,6.34,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chandigarh,4,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chandigarh,4,solar_offgrid_kusum_b,Solar,component,0.81,0.81,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chandigarh,4,solar_rooftop,Solar,component,71.7,71.7,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chandigarh,4,solar_total,Solar,subtotal,78.85,78.85,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chandigarh,4,total_re,Total RE,total,78.85,78.85,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chandigarh,4,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chhattisgarh,22,bio_bagasse_cogen,Bio-power,component,272.09,272.09,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chhattisgarh,22,bio_non_bagasse_cogen,Bio-power,component,2.5,7.0,4.5,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chhattisgarh,22,bio_total,Bio-power,subtotal,285.42,289.92,4.5,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chhattisgarh,22,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chhattisgarh,22,bio_wte_offgrid,Bio-power,component,10.83,10.83,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chhattisgarh,22,large_hydro,Large hydro,technology,120.0,120.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chhattisgarh,22,small_hydro,Small hydro,technology,100.9,108.9,8.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chhattisgarh,22,solar_ground_mounted,Solar,component,1131.17,1477.05,345.88,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chhattisgarh,22,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chhattisgarh,22,solar_offgrid_kusum_b,Solar,component,390.73,391.07,0.34,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chhattisgarh,22,solar_rooftop,Solar,component,167.6,378.8,211.2,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chhattisgarh,22,solar_total,Solar,subtotal,1689.5,2246.92,557.42,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chhattisgarh,22,total_re,Total RE,total,2195.82,2765.74,569.92,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Chhattisgarh,22,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Dadra & Nagar Haveli and Daman & Diu,38,bio_bagasse_cogen,Bio-power,component,3.75,3.75,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Dadra & Nagar Haveli and Daman & Diu,38,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Dadra & Nagar Haveli and Daman & Diu,38,bio_total,Bio-power,subtotal,3.75,3.75,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Dadra & Nagar Haveli and Daman & Diu,38,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Dadra & Nagar Haveli and Daman & Diu,38,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Dadra & Nagar Haveli and Daman & Diu,38,large_hydro,Large hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Dadra & Nagar Haveli and Daman & Diu,38,small_hydro,Small hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Dadra & Nagar Haveli and Daman & Diu,38,solar_ground_mounted,Solar,component,14.3,14.3,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Dadra & Nagar Haveli and Daman & Diu,38,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Dadra & Nagar Haveli and Daman & Diu,38,solar_offgrid_kusum_b,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Dadra & Nagar Haveli and Daman & Diu,38,solar_rooftop,Solar,component,115.1,129.1,14.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Dadra & Nagar Haveli and Daman & Diu,38,solar_total,Solar,subtotal,129.4,143.4,14.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Dadra & Nagar Haveli and Daman & Diu,38,total_re,Total RE,total,133.15,147.15,14.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Dadra & Nagar Haveli and Daman & Diu,38,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Delhi,7,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Delhi,7,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Delhi,7,bio_total,Bio-power,subtotal,85.17,85.17,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Delhi,7,bio_wte,Bio-power,component,84.0,84.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Delhi,7,bio_wte_offgrid,Bio-power,component,1.17,1.17,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Delhi,7,large_hydro,Large hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Delhi,7,small_hydro,Small hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Delhi,7,solar_ground_mounted,Solar,component,9.84,9.84,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Delhi,7,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Delhi,7,solar_offgrid_kusum_b,Solar,component,1.46,1.46,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Delhi,7,solar_rooftop,Solar,component,377.9,454.3,76.4,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Delhi,7,solar_total,Solar,subtotal,389.2,465.6,76.4,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Delhi,7,total_re,Total RE,total,474.37,550.77,76.4,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Delhi,7,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Goa,30,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Goa,30,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Goa,30,bio_total,Bio-power,subtotal,1.94,1.94,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Goa,30,bio_wte,Bio-power,component,1.94,1.94,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Goa,30,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Goa,30,large_hydro,Large hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Goa,30,small_hydro,Small hydro,technology,0.05,0.05,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Goa,30,solar_ground_mounted,Solar,component,5.95,8.52,2.57,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Goa,30,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Goa,30,solar_offgrid_kusum_b,Solar,component,1.49,1.49,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Goa,30,solar_rooftop,Solar,component,64.0,92.2,28.2,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Goa,30,solar_total,Solar,subtotal,71.44,102.21,30.77,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Goa,30,total_re,Total RE,total,73.43,104.2,30.77,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Goa,30,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Gujarat,24,bio_bagasse_cogen,Bio-power,component,65.3,65.3,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Gujarat,24,bio_non_bagasse_cogen,Bio-power,component,12.0,12.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Gujarat,24,bio_total,Bio-power,subtotal,129.85,129.85,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Gujarat,24,bio_wte,Bio-power,component,7.5,7.5,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Gujarat,24,bio_wte_offgrid,Bio-power,component,45.05,45.05,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Gujarat,24,large_hydro,Large hydro,technology,1990.0,1990.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Gujarat,24,small_hydro,Small hydro,technology,113.3,113.3,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Gujarat,24,solar_ground_mounted,Solar,component,17771.21,25902.07,8130.86,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Gujarat,24,solar_hybrid,Solar,component,1172.38,1606.86,434.48,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Gujarat,24,solar_offgrid_kusum_b,Solar,component,173.01,200.53,27.52,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Gujarat,24,solar_rooftop,Solar,component,6412.8,8525.1,2112.3,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Gujarat,24,solar_total,Solar,subtotal,25529.4,36234.55,10705.15,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Gujarat,24,total_re,Total RE,total,42583.49,55511.46,12927.97,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Gujarat,24,wind,Wind,technology,14820.94,17043.76,2222.82,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Haryana,6,bio_bagasse_cogen,Bio-power,component,151.4,151.4,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Haryana,6,bio_non_bagasse_cogen,Bio-power,component,125.46,125.46,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Haryana,6,bio_total,Bio-power,subtotal,325.67,330.88,5.21,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Haryana,6,bio_wte,Bio-power,component,11.2,11.2,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Haryana,6,bio_wte_offgrid,Bio-power,component,37.61,42.82,5.21,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Haryana,6,large_hydro,Large hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Haryana,6,small_hydro,Small hydro,technology,73.5,73.5,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Haryana,6,solar_ground_mounted,Solar,component,267.76,267.76,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Haryana,6,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Haryana,6,solar_offgrid_kusum_b,Solar,component,1141.2,1214.2,73.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Haryana,6,solar_rooftop,Solar,component,1104.0,1417.4,313.4,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Haryana,6,solar_total,Solar,subtotal,2512.96,2899.36,386.4,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Haryana,6,total_re,Total RE,total,2912.13,3303.74,391.61,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Haryana,6,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Himachal Pradesh,2,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Himachal Pradesh,2,bio_non_bagasse_cogen,Bio-power,component,9.2,9.2,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Himachal Pradesh,2,bio_total,Bio-power,subtotal,10.2,10.2,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Himachal Pradesh,2,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Himachal Pradesh,2,bio_wte_offgrid,Bio-power,component,1.0,1.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Himachal Pradesh,2,large_hydro,Large hydro,technology,11421.02,11571.02,150.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Himachal Pradesh,2,small_hydro,Small hydro,technology,1000.71,1013.46,12.75,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Himachal Pradesh,2,solar_ground_mounted,Solar,component,245.0,284.0,39.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Himachal Pradesh,2,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Himachal Pradesh,2,solar_offgrid_kusum_b,Solar,component,34.58,34.58,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Himachal Pradesh,2,solar_rooftop,Solar,component,66.7,66.7,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Himachal Pradesh,2,solar_total,Solar,subtotal,346.28,385.29,39.01,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Himachal Pradesh,2,total_re,Total RE,total,12778.21,12979.97,201.76,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Himachal Pradesh,2,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jammu & Kashmir,1,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jammu & Kashmir,1,bio_non_bagasse_cogen,Bio-power,component,0.0,5.0,5.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jammu & Kashmir,1,bio_total,Bio-power,subtotal,0.0,5.0,5.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jammu & Kashmir,1,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jammu & Kashmir,1,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jammu & Kashmir,1,large_hydro,Large hydro,technology,3360.0,3360.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jammu & Kashmir,1,small_hydro,Small hydro,technology,189.93,189.93,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jammu & Kashmir,1,solar_ground_mounted,Solar,component,2.49,2.49,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jammu & Kashmir,1,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jammu & Kashmir,1,solar_offgrid_kusum_b,Solar,component,34.79,38.75,3.96,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jammu & Kashmir,1,solar_rooftop,Solar,component,42.2,230.3,188.1,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jammu & Kashmir,1,solar_total,Solar,subtotal,79.48,271.54,192.06,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jammu & Kashmir,1,total_re,Total RE,total,3629.41,3826.47,197.06,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jammu & Kashmir,1,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jharkhand,20,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jharkhand,20,bio_non_bagasse_cogen,Bio-power,component,19.1,19.1,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jharkhand,20,bio_total,Bio-power,subtotal,20.14,20.14,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jharkhand,20,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jharkhand,20,bio_wte_offgrid,Bio-power,component,1.04,1.04,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jharkhand,20,large_hydro,Large hydro,technology,210.0,210.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jharkhand,20,small_hydro,Small hydro,technology,4.05,4.05,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jharkhand,20,solar_ground_mounted,Solar,component,21.0,71.0,50.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jharkhand,20,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jharkhand,20,solar_offgrid_kusum_b,Solar,component,120.97,227.74,106.77,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jharkhand,20,solar_rooftop,Solar,component,93.8,96.7,2.9,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jharkhand,20,solar_total,Solar,subtotal,235.77,395.44,159.67,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jharkhand,20,total_re,Total RE,total,469.96,629.63,159.67,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Jharkhand,20,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Karnataka,29,bio_bagasse_cogen,Bio-power,component,1868.91,1868.91,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Karnataka,29,bio_non_bagasse_cogen,Bio-power,component,20.2,20.2,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Karnataka,29,bio_total,Bio-power,subtotal,1917.05,1917.05,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Karnataka,29,bio_wte,Bio-power,component,1.0,1.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Karnataka,29,bio_wte_offgrid,Bio-power,component,26.94,26.94,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Karnataka,29,large_hydro,Large hydro,technology,3689.2,3689.2,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Karnataka,29,small_hydro,Small hydro,technology,1284.73,1284.73,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Karnataka,29,solar_ground_mounted,Solar,component,9614.35,10584.53,970.18,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Karnataka,29,solar_hybrid,Solar,component,212.25,586.75,374.5,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Karnataka,29,solar_offgrid_kusum_b,Solar,component,44.11,231.65,187.54,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Karnataka,29,solar_rooftop,Solar,component,808.3,945.1,136.8,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Karnataka,29,solar_total,Solar,subtotal,10679.01,12348.02,1669.01,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Karnataka,29,total_re,Total RE,total,25983.63,28212.74,2229.11,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Karnataka,29,wind,Wind,technology,8413.64,8973.74,560.1,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Kerala,32,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Kerala,32,bio_non_bagasse_cogen,Bio-power,component,2.27,2.27,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Kerala,32,bio_total,Bio-power,subtotal,2.5,2.5,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Kerala,32,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Kerala,32,bio_wte_offgrid,Bio-power,component,0.23,0.23,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Kerala,32,large_hydro,Large hydro,technology,2008.15,2008.15,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Kerala,32,small_hydro,Small hydro,technology,276.52,276.52,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Kerala,32,solar_ground_mounted,Solar,component,323.97,342.27,18.3,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Kerala,32,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Kerala,32,solar_offgrid_kusum_b,Solar,component,24.93,25.07,0.14,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Kerala,32,solar_rooftop,Solar,component,1682.9,2259.5,576.6,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Kerala,32,solar_total,Solar,subtotal,2031.8,2626.84,595.04,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Kerala,32,total_re,Total RE,total,4390.49,4985.53,595.04,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Kerala,32,wind,Wind,technology,71.52,71.52,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Ladakh,37,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Ladakh,37,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Ladakh,37,bio_total,Bio-power,subtotal,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Ladakh,37,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Ladakh,37,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Ladakh,37,large_hydro,Large hydro,technology,89.0,89.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Ladakh,37,small_hydro,Small hydro,technology,45.79,45.79,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Ladakh,37,solar_ground_mounted,Solar,component,6.0,6.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Ladakh,37,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Ladakh,37,solar_offgrid_kusum_b,Solar,component,0.4,1.35,0.95,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Ladakh,37,solar_rooftop,Solar,component,5.0,11.4,6.4,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Ladakh,37,solar_total,Solar,subtotal,11.4,18.75,7.35,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Ladakh,37,total_re,Total RE,total,146.19,153.54,7.35,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Ladakh,37,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Lakshadweep,31,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Lakshadweep,31,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Lakshadweep,31,bio_total,Bio-power,subtotal,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Lakshadweep,31,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Lakshadweep,31,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Lakshadweep,31,large_hydro,Large hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Lakshadweep,31,small_hydro,Small hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Lakshadweep,31,solar_ground_mounted,Solar,component,2.45,2.45,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Lakshadweep,31,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Lakshadweep,31,solar_offgrid_kusum_b,Solar,component,2.52,2.52,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Lakshadweep,31,solar_rooftop,Solar,component,1.6,4.4,2.8,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Lakshadweep,31,solar_total,Solar,subtotal,6.57,9.37,2.8,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Lakshadweep,31,total_re,Total RE,total,6.57,9.37,2.8,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Lakshadweep,31,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Madhya Pradesh,23,bio_bagasse_cogen,Bio-power,component,92.5,92.5,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Madhya Pradesh,23,bio_non_bagasse_cogen,Bio-power,component,14.85,18.85,4.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Madhya Pradesh,23,bio_total,Bio-power,subtotal,155.46,159.46,4.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Madhya Pradesh,23,bio_wte,Bio-power,component,15.4,15.4,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Madhya Pradesh,23,bio_wte_offgrid,Bio-power,component,32.71,32.71,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Madhya Pradesh,23,large_hydro,Large hydro,technology,2235.0,2235.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Madhya Pradesh,23,small_hydro,Small hydro,technology,123.71,123.71,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Madhya Pradesh,23,solar_ground_mounted,Solar,component,4910.9,5346.46,435.56,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Madhya Pradesh,23,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Madhya Pradesh,23,solar_offgrid_kusum_b,Solar,component,102.04,197.77,95.73,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Madhya Pradesh,23,solar_rooftop,Solar,component,804.6,1075.6,271.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Madhya Pradesh,23,solar_total,Solar,subtotal,5817.54,6619.82,802.28,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Madhya Pradesh,23,total_re,Total RE,total,11879.86,12877.44,997.58,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Madhya Pradesh,23,wind,Wind,technology,3548.15,3739.45,191.3,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Maharashtra,27,bio_bagasse_cogen,Bio-power,component,2907.3,2907.3,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Maharashtra,27,bio_non_bagasse_cogen,Bio-power,component,16.4,16.4,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Maharashtra,27,bio_total,Bio-power,subtotal,2998.3,2999.97,1.67,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Maharashtra,27,bio_wte,Bio-power,component,12.59,12.59,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Maharashtra,27,bio_wte_offgrid,Bio-power,component,62.01,63.68,1.67,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Maharashtra,27,large_hydro,Large hydro,technology,3047.0,3047.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Maharashtra,27,small_hydro,Small hydro,technology,384.28,384.28,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Maharashtra,27,solar_ground_mounted,Solar,component,11415.62,12171.3,755.68,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Maharashtra,27,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Maharashtra,27,solar_offgrid_kusum_b,Solar,component,1847.43,2249.93,402.5,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Maharashtra,27,solar_rooftop,Solar,component,4797.9,5978.7,1180.8,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Maharashtra,27,solar_total,Solar,subtotal,18060.95,20399.93,2338.98,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Maharashtra,27,total_re,Total RE,total,30312.54,33315.99,3003.45,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Maharashtra,27,wind,Wind,technology,5822.01,6484.81,662.8,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Manipur,14,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Manipur,14,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Manipur,14,bio_total,Bio-power,subtotal,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Manipur,14,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Manipur,14,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Manipur,14,large_hydro,Large hydro,technology,105.0,105.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Manipur,14,small_hydro,Small hydro,technology,5.45,5.45,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Manipur,14,solar_ground_mounted,Solar,component,0.6,0.6,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Manipur,14,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Manipur,14,solar_offgrid_kusum_b,Solar,component,6.32,6.39,0.07,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Manipur,14,solar_rooftop,Solar,component,10.6,10.6,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Manipur,14,solar_total,Solar,subtotal,17.52,17.59,0.07,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Manipur,14,total_re,Total RE,total,127.97,128.04,0.07,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Manipur,14,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Meghalaya,17,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Meghalaya,17,bio_non_bagasse_cogen,Bio-power,component,13.8,13.8,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Meghalaya,17,bio_total,Bio-power,subtotal,13.8,13.8,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Meghalaya,17,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Meghalaya,17,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Meghalaya,17,large_hydro,Large hydro,technology,322.0,322.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Meghalaya,17,small_hydro,Small hydro,technology,55.03,55.03,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Meghalaya,17,solar_ground_mounted,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Meghalaya,17,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Meghalaya,17,solar_offgrid_kusum_b,Solar,component,4.07,4.07,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Meghalaya,17,solar_rooftop,Solar,component,0.21,0.21,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Meghalaya,17,solar_total,Solar,subtotal,4.28,4.28,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Meghalaya,17,total_re,Total RE,total,395.11,395.11,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Meghalaya,17,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Mizoram,15,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Mizoram,15,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Mizoram,15,bio_total,Bio-power,subtotal,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Mizoram,15,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Mizoram,15,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Mizoram,15,large_hydro,Large hydro,technology,60.0,60.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Mizoram,15,small_hydro,Small hydro,technology,45.47,45.47,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Mizoram,15,solar_ground_mounted,Solar,component,22.0,22.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Mizoram,15,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Mizoram,15,solar_offgrid_kusum_b,Solar,component,6.39,7.12,0.73,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Mizoram,15,solar_rooftop,Solar,component,3.3,6.4,3.1,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Mizoram,15,solar_total,Solar,subtotal,31.69,35.52,3.83,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Mizoram,15,total_re,Total RE,total,137.16,140.99,3.83,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Mizoram,15,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Nagaland,13,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Nagaland,13,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Nagaland,13,bio_total,Bio-power,subtotal,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Nagaland,13,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Nagaland,13,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Nagaland,13,large_hydro,Large hydro,technology,75.0,75.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Nagaland,13,small_hydro,Small hydro,technology,32.67,35.07,2.4,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Nagaland,13,solar_ground_mounted,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Nagaland,13,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Nagaland,13,solar_offgrid_kusum_b,Solar,component,2.34,2.58,0.24,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Nagaland,13,solar_rooftop,Solar,component,1.0,1.9,0.9,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Nagaland,13,solar_total,Solar,subtotal,3.34,4.48,1.14,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Nagaland,13,total_re,Total RE,total,111.01,114.55,3.54,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Nagaland,13,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Odisha,21,bio_bagasse_cogen,Bio-power,component,50.4,50.4,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Odisha,21,bio_non_bagasse_cogen,Bio-power,component,8.82,8.82,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Odisha,21,bio_total,Bio-power,subtotal,64.22,64.22,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Odisha,21,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Odisha,21,bio_wte_offgrid,Bio-power,component,5.0,5.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Odisha,21,large_hydro,Large hydro,technology,2154.55,2154.55,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Odisha,21,small_hydro,Small hydro,technology,140.63,140.63,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Odisha,21,solar_ground_mounted,Solar,component,574.5,725.96,151.46,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Odisha,21,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Odisha,21,solar_offgrid_kusum_b,Solar,component,58.52,84.67,26.15,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Odisha,21,solar_rooftop,Solar,component,130.0,471.2,341.2,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Odisha,21,solar_total,Solar,subtotal,763.02,1281.83,518.81,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Odisha,21,total_re,Total RE,total,3122.42,3641.23,518.81,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Odisha,21,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Others,,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Others,,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Others,,bio_total,Bio-power,subtotal,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Others,,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Others,,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Others,,large_hydro,Large hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Others,,small_hydro,Small hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Others,,solar_ground_mounted,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Others,,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Others,,solar_offgrid_kusum_b,Solar,component,45.01,45.01,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Others,,solar_rooftop,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Others,,solar_total,Solar,subtotal,45.01,45.01,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Others,,total_re,Total RE,total,49.31,49.31,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Others,,wind,Wind,technology,4.3,4.3,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Puducherry,34,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Puducherry,34,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Puducherry,34,bio_total,Bio-power,subtotal,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Puducherry,34,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Puducherry,34,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Puducherry,34,large_hydro,Large hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Puducherry,34,small_hydro,Small hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Puducherry,34,solar_ground_mounted,Solar,component,1.03,1.03,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Puducherry,34,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Puducherry,34,solar_offgrid_kusum_b,Solar,component,0.18,0.18,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Puducherry,34,solar_rooftop,Solar,component,73.2,91.3,18.1,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Puducherry,34,solar_total,Solar,subtotal,74.41,92.51,18.1,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Puducherry,34,total_re,Total RE,total,74.41,92.51,18.1,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Puducherry,34,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Punjab,3,bio_bagasse_cogen,Bio-power,component,299.5,299.5,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Punjab,3,bio_non_bagasse_cogen,Bio-power,component,231.79,237.79,6.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Punjab,3,bio_total,Bio-power,subtotal,576.59,582.59,6.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Punjab,3,bio_wte,Bio-power,component,10.75,10.75,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Punjab,3,bio_wte_offgrid,Bio-power,component,34.55,34.55,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Punjab,3,large_hydro,Large hydro,technology,1096.3,1096.3,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Punjab,3,small_hydro,Small hydro,technology,176.1,176.1,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Punjab,3,solar_ground_mounted,Solar,component,886.27,886.77,0.5,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Punjab,3,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Punjab,3,solar_offgrid_kusum_b,Solar,component,103.94,117.02,13.08,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Punjab,3,solar_rooftop,Solar,component,564.6,696.5,131.9,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Punjab,3,solar_total,Solar,subtotal,1554.81,1700.29,145.48,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Punjab,3,total_re,Total RE,total,3403.8,3555.28,151.48,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Punjab,3,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Rajasthan,8,bio_bagasse_cogen,Bio-power,component,134.15,134.15,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Rajasthan,8,bio_non_bagasse_cogen,Bio-power,component,2.0,2.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Rajasthan,8,bio_total,Bio-power,subtotal,207.52,222.42,14.9,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Rajasthan,8,bio_wte,Bio-power,component,59.6,74.5,14.9,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Rajasthan,8,bio_wte_offgrid,Bio-power,component,11.77,11.77,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Rajasthan,8,large_hydro,Large hydro,technology,412.5,412.5,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Rajasthan,8,small_hydro,Small hydro,technology,23.85,23.85,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Rajasthan,8,solar_ground_mounted,Solar,component,31833.08,39363.1,7530.02,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Rajasthan,8,solar_hybrid,Solar,component,1980.0,2568.3,588.3,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Rajasthan,8,solar_offgrid_kusum_b,Solar,component,816.27,874.44,58.17,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Rajasthan,8,solar_rooftop,Solar,component,2029.0,2315.6,286.6,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Rajasthan,8,solar_total,Solar,subtotal,36658.35,45121.44,8463.09,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Rajasthan,8,total_re,Total RE,total,42531.37,51595.5,9064.13,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Rajasthan,8,wind,Wind,technology,5229.15,5815.29,586.14,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Sikkim,11,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Sikkim,11,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Sikkim,11,bio_total,Bio-power,subtotal,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Sikkim,11,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Sikkim,11,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Sikkim,11,large_hydro,Large hydro,technology,2282.0,2282.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Sikkim,11,small_hydro,Small hydro,technology,55.11,55.11,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Sikkim,11,solar_ground_mounted,Solar,component,0.52,0.52,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Sikkim,11,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Sikkim,11,solar_offgrid_kusum_b,Solar,component,1.92,1.92,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Sikkim,11,solar_rooftop,Solar,component,5.12,5.12,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Sikkim,11,solar_total,Solar,subtotal,7.56,7.56,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Sikkim,11,total_re,Total RE,total,2344.67,2344.67,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Sikkim,11,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tamil Nadu,33,bio_bagasse_cogen,Bio-power,component,969.1,969.1,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tamil Nadu,33,bio_non_bagasse_cogen,Bio-power,component,43.55,52.05,8.5,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tamil Nadu,33,bio_total,Bio-power,subtotal,1046.62,1055.12,8.5,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tamil Nadu,33,bio_wte,Bio-power,component,6.4,6.4,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tamil Nadu,33,bio_wte_offgrid,Bio-power,component,27.57,27.57,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tamil Nadu,33,large_hydro,Large hydro,technology,2203.2,2203.2,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tamil Nadu,33,small_hydro,Small hydro,technology,123.05,123.05,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tamil Nadu,33,solar_ground_mounted,Solar,component,10321.56,12641.87,2320.31,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tamil Nadu,33,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tamil Nadu,33,solar_offgrid_kusum_b,Solar,component,74.55,75.91,1.36,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tamil Nadu,33,solar_rooftop,Solar,component,1268.7,1635.8,367.1,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tamil Nadu,33,solar_total,Solar,subtotal,11664.81,14353.58,2688.77,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tamil Nadu,33,total_re,Total RE,total,27113.02,30070.37,2957.35,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tamil Nadu,33,wind,Wind,technology,12075.34,12335.42,260.08,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Telangana,36,bio_bagasse_cogen,Bio-power,component,158.1,158.1,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Telangana,36,bio_non_bagasse_cogen,Bio-power,component,3.3,23.74,20.44,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Telangana,36,bio_total,Bio-power,subtotal,221.67,242.11,20.44,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Telangana,36,bio_wte,Bio-power,component,45.8,45.8,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Telangana,36,bio_wte_offgrid,Bio-power,component,14.47,14.47,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Telangana,36,large_hydro,Large hydro,technology,2405.6,2405.6,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Telangana,36,small_hydro,Small hydro,technology,89.67,89.67,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Telangana,36,solar_ground_mounted,Solar,component,4360.49,4360.49,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Telangana,36,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Telangana,36,solar_offgrid_kusum_b,Solar,component,8.71,8.75,0.04,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Telangana,36,solar_rooftop,Solar,component,682.5,795.9,113.4,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Telangana,36,solar_total,Solar,subtotal,5051.7,5165.14,113.44,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Telangana,36,total_re,Total RE,total,7896.74,8030.62,133.88,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Telangana,36,wind,Wind,technology,128.1,128.1,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tripura,16,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tripura,16,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tripura,16,bio_total,Bio-power,subtotal,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tripura,16,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tripura,16,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tripura,16,large_hydro,Large hydro,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tripura,16,small_hydro,Small hydro,technology,16.01,16.01,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tripura,16,solar_ground_mounted,Solar,component,6.57,7.79,1.22,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tripura,16,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tripura,16,solar_offgrid_kusum_b,Solar,component,16.25,23.64,7.39,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tripura,16,solar_rooftop,Solar,component,12.2,18.2,6.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tripura,16,solar_total,Solar,subtotal,35.02,49.63,14.61,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tripura,16,total_re,Total RE,total,51.03,65.64,14.61,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Tripura,16,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttar Pradesh,9,bio_bagasse_cogen,Bio-power,component,1985.5,1985.5,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttar Pradesh,9,bio_non_bagasse_cogen,Bio-power,component,165.26,184.76,19.5,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttar Pradesh,9,bio_total,Bio-power,subtotal,2310.39,2329.89,19.5,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttar Pradesh,9,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttar Pradesh,9,bio_wte_offgrid,Bio-power,component,159.63,159.63,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttar Pradesh,9,large_hydro,Large hydro,technology,501.6,501.6,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttar Pradesh,9,small_hydro,Small hydro,technology,50.6,50.6,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttar Pradesh,9,solar_ground_mounted,Solar,component,2788.27,3185.04,396.77,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttar Pradesh,9,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttar Pradesh,9,solar_offgrid_kusum_b,Solar,component,359.51,380.63,21.12,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttar Pradesh,9,solar_rooftop,Solar,component,674.9,3134.9,2460.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttar Pradesh,9,solar_total,Solar,subtotal,3822.68,6700.57,2877.89,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttar Pradesh,9,total_re,Total RE,total,6685.27,9582.66,2897.39,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttar Pradesh,9,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttarakhand,5,bio_bagasse_cogen,Bio-power,component,72.72,72.72,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttarakhand,5,bio_non_bagasse_cogen,Bio-power,component,60.0,71.92,11.92,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttarakhand,5,bio_total,Bio-power,subtotal,149.57,161.49,11.92,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttarakhand,5,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttarakhand,5,bio_wte_offgrid,Bio-power,component,16.85,16.85,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttarakhand,5,large_hydro,Large hydro,technology,4785.35,5035.35,250.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttarakhand,5,small_hydro,Small hydro,technology,233.82,233.82,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttarakhand,5,solar_ground_mounted,Solar,component,541.05,541.05,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttarakhand,5,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttarakhand,5,solar_offgrid_kusum_b,Solar,component,23.13,32.68,9.55,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttarakhand,5,solar_rooftop,Solar,component,273.71,406.4,132.69,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttarakhand,5,solar_total,Solar,subtotal,837.89,980.13,142.24,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttarakhand,5,total_re,Total RE,total,6006.63,6410.79,404.16,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,Uttarakhand,5,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,West Bengal,19,bio_bagasse_cogen,Bio-power,component,300.0,300.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,West Bengal,19,bio_non_bagasse_cogen,Bio-power,component,43.52,43.52,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,West Bengal,19,bio_total,Bio-power,subtotal,351.86,351.86,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,West Bengal,19,bio_wte,Bio-power,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,West Bengal,19,bio_wte_offgrid,Bio-power,component,8.34,8.34,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,West Bengal,19,large_hydro,Large hydro,technology,1341.2,1341.2,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,West Bengal,19,small_hydro,Small hydro,technology,98.5,98.5,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,West Bengal,19,solar_ground_mounted,Solar,component,240.35,281.23,40.88,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,West Bengal,19,solar_hybrid,Solar,component,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,West Bengal,19,solar_offgrid_kusum_b,Solar,component,13.14,13.14,0.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,West Bengal,19,solar_rooftop,Solar,component,67.13,69.13,2.0,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,West Bengal,19,solar_total,Solar,subtotal,320.62,363.5,42.88,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,West Bengal,19,total_re,Total RE,total,2112.18,2155.06,42.88,covers 9 months (no data published in between)
+2026-09-30,2025-12-31,9,West Bengal,19,wind,Wind,technology,0.0,0.0,0.0,covers 9 months (no data published in between)
+2026-10-31,2026-09-30,1,Andaman & Nicobar Islands,35,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Andaman & Nicobar Islands,35,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Andaman & Nicobar Islands,35,bio_total,Bio-power,subtotal,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Andaman & Nicobar Islands,35,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Andaman & Nicobar Islands,35,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Andaman & Nicobar Islands,35,large_hydro,Large hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Andaman & Nicobar Islands,35,small_hydro,Small hydro,technology,5.25,5.25,0.0,
+2026-10-31,2026-09-30,1,Andaman & Nicobar Islands,35,solar_ground_mounted,Solar,component,25.05,25.05,0.0,
+2026-10-31,2026-09-30,1,Andaman & Nicobar Islands,35,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Andaman & Nicobar Islands,35,solar_offgrid_kusum_b,Solar,component,0.27,0.27,0.0,
+2026-10-31,2026-09-30,1,Andaman & Nicobar Islands,35,solar_rooftop,Solar,component,7.5,7.82,0.32,
+2026-10-31,2026-09-30,1,Andaman & Nicobar Islands,35,solar_total,Solar,subtotal,32.82,33.14,0.32,
+2026-10-31,2026-09-30,1,Andaman & Nicobar Islands,35,total_re,Total RE,total,38.07,38.39,0.32,
+2026-10-31,2026-09-30,1,Andaman & Nicobar Islands,35,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Andhra Pradesh,28,bio_bagasse_cogen,Bio-power,component,378.1,378.1,0.0,
+2026-10-31,2026-09-30,1,Andhra Pradesh,28,bio_non_bagasse_cogen,Bio-power,component,134.57,134.57,0.0,
+2026-10-31,2026-09-30,1,Andhra Pradesh,28,bio_total,Bio-power,subtotal,615.02,637.52,22.5,
+2026-10-31,2026-09-30,1,Andhra Pradesh,28,bio_wte,Bio-power,component,53.16,53.16,0.0,
+2026-10-31,2026-09-30,1,Andhra Pradesh,28,bio_wte_offgrid,Bio-power,component,49.19,71.69,22.5,
+2026-10-31,2026-09-30,1,Andhra Pradesh,28,large_hydro,Large hydro,technology,3290.0,3290.0,0.0,
+2026-10-31,2026-09-30,1,Andhra Pradesh,28,small_hydro,Small hydro,technology,164.51,164.51,0.0,
+2026-10-31,2026-09-30,1,Andhra Pradesh,28,solar_ground_mounted,Solar,component,6587.42,6898.83,311.41,
+2026-10-31,2026-09-30,1,Andhra Pradesh,28,solar_hybrid,Solar,component,600.56,679.76,79.2,
+2026-10-31,2026-09-30,1,Andhra Pradesh,28,solar_offgrid_kusum_b,Solar,component,88.82,88.82,0.0,
+2026-10-31,2026-09-30,1,Andhra Pradesh,28,solar_rooftop,Solar,component,1128.6,1314.54,185.94,
+2026-10-31,2026-09-30,1,Andhra Pradesh,28,solar_total,Solar,subtotal,8405.4,8981.95,576.55,
+2026-10-31,2026-09-30,1,Andhra Pradesh,28,total_re,Total RE,total,17079.61,17678.66,599.05,
+2026-10-31,2026-09-30,1,Andhra Pradesh,28,wind,Wind,technology,4604.68,4604.68,0.0,
+2026-10-31,2026-09-30,1,Arunachal Pradesh,12,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Arunachal Pradesh,12,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Arunachal Pradesh,12,bio_total,Bio-power,subtotal,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Arunachal Pradesh,12,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Arunachal Pradesh,12,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Arunachal Pradesh,12,large_hydro,Large hydro,technology,2115.0,2365.0,250.0,
+2026-10-31,2026-09-30,1,Arunachal Pradesh,12,small_hydro,Small hydro,technology,140.61,140.61,0.0,
+2026-10-31,2026-09-30,1,Arunachal Pradesh,12,solar_ground_mounted,Solar,component,1.27,1.27,0.0,
+2026-10-31,2026-09-30,1,Arunachal Pradesh,12,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Arunachal Pradesh,12,solar_offgrid_kusum_b,Solar,component,9.17,9.17,0.0,
+2026-10-31,2026-09-30,1,Arunachal Pradesh,12,solar_rooftop,Solar,component,6.68,6.68,0.0,
+2026-10-31,2026-09-30,1,Arunachal Pradesh,12,solar_total,Solar,subtotal,17.12,17.12,0.0,
+2026-10-31,2026-09-30,1,Arunachal Pradesh,12,total_re,Total RE,total,2272.73,2522.73,250.0,
+2026-10-31,2026-09-30,1,Arunachal Pradesh,12,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Assam,18,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Assam,18,bio_non_bagasse_cogen,Bio-power,component,8.0,8.0,0.0,
+2026-10-31,2026-09-30,1,Assam,18,bio_total,Bio-power,subtotal,8.0,8.0,0.0,
+2026-10-31,2026-09-30,1,Assam,18,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Assam,18,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Assam,18,large_hydro,Large hydro,technology,346.0,346.0,0.0,
+2026-10-31,2026-09-30,1,Assam,18,small_hydro,Small hydro,technology,34.11,34.11,0.0,
+2026-10-31,2026-09-30,1,Assam,18,solar_ground_mounted,Solar,component,220.96,220.96,0.0,
+2026-10-31,2026-09-30,1,Assam,18,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Assam,18,solar_offgrid_kusum_b,Solar,component,12.64,12.64,0.0,
+2026-10-31,2026-09-30,1,Assam,18,solar_rooftop,Solar,component,621.3,659.17,37.87,
+2026-10-31,2026-09-30,1,Assam,18,solar_total,Solar,subtotal,854.9,892.77,37.87,
+2026-10-31,2026-09-30,1,Assam,18,total_re,Total RE,total,1243.01,1280.88,37.87,
+2026-10-31,2026-09-30,1,Assam,18,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Bihar,10,bio_bagasse_cogen,Bio-power,component,112.5,112.5,0.0,
+2026-10-31,2026-09-30,1,Bihar,10,bio_non_bagasse_cogen,Bio-power,component,31.4,31.4,0.0,
+2026-10-31,2026-09-30,1,Bihar,10,bio_total,Bio-power,subtotal,145.22,146.47,1.25,
+2026-10-31,2026-09-30,1,Bihar,10,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Bihar,10,bio_wte_offgrid,Bio-power,component,1.32,2.57,1.25,
+2026-10-31,2026-09-30,1,Bihar,10,large_hydro,Large hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Bihar,10,small_hydro,Small hydro,technology,70.7,70.7,0.0,
+2026-10-31,2026-09-30,1,Bihar,10,solar_ground_mounted,Solar,component,302.16,315.74,13.58,
+2026-10-31,2026-09-30,1,Bihar,10,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Bihar,10,solar_offgrid_kusum_b,Solar,component,21.28,21.28,0.0,
+2026-10-31,2026-09-30,1,Bihar,10,solar_rooftop,Solar,component,248.8,276.53,27.73,
+2026-10-31,2026-09-30,1,Bihar,10,solar_total,Solar,subtotal,572.24,613.55,41.31,
+2026-10-31,2026-09-30,1,Bihar,10,total_re,Total RE,total,788.16,830.72,42.56,
+2026-10-31,2026-09-30,1,Bihar,10,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Chandigarh,4,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Chandigarh,4,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Chandigarh,4,bio_total,Bio-power,subtotal,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Chandigarh,4,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Chandigarh,4,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Chandigarh,4,large_hydro,Large hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Chandigarh,4,small_hydro,Small hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Chandigarh,4,solar_ground_mounted,Solar,component,6.34,6.34,0.0,
+2026-10-31,2026-09-30,1,Chandigarh,4,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Chandigarh,4,solar_offgrid_kusum_b,Solar,component,0.81,0.81,0.0,
+2026-10-31,2026-09-30,1,Chandigarh,4,solar_rooftop,Solar,component,71.7,73.09,1.39,
+2026-10-31,2026-09-30,1,Chandigarh,4,solar_total,Solar,subtotal,78.85,80.24,1.39,
+2026-10-31,2026-09-30,1,Chandigarh,4,total_re,Total RE,total,78.85,80.24,1.39,
+2026-10-31,2026-09-30,1,Chandigarh,4,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Chhattisgarh,22,bio_bagasse_cogen,Bio-power,component,272.09,272.09,0.0,
+2026-10-31,2026-09-30,1,Chhattisgarh,22,bio_non_bagasse_cogen,Bio-power,component,7.0,7.0,0.0,
+2026-10-31,2026-09-30,1,Chhattisgarh,22,bio_total,Bio-power,subtotal,289.92,289.92,0.0,
+2026-10-31,2026-09-30,1,Chhattisgarh,22,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Chhattisgarh,22,bio_wte_offgrid,Bio-power,component,10.83,10.83,0.0,
+2026-10-31,2026-09-30,1,Chhattisgarh,22,large_hydro,Large hydro,technology,120.0,120.0,0.0,
+2026-10-31,2026-09-30,1,Chhattisgarh,22,small_hydro,Small hydro,technology,108.9,116.4,7.5,
+2026-10-31,2026-09-30,1,Chhattisgarh,22,solar_ground_mounted,Solar,component,1477.05,1490.05,13.0,
+2026-10-31,2026-09-30,1,Chhattisgarh,22,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Chhattisgarh,22,solar_offgrid_kusum_b,Solar,component,391.07,391.07,0.0,
+2026-10-31,2026-09-30,1,Chhattisgarh,22,solar_rooftop,Solar,component,378.8,431.59,52.79,
+2026-10-31,2026-09-30,1,Chhattisgarh,22,solar_total,Solar,subtotal,2246.92,2312.71,65.79,
+2026-10-31,2026-09-30,1,Chhattisgarh,22,total_re,Total RE,total,2765.74,2839.03,73.29,
+2026-10-31,2026-09-30,1,Chhattisgarh,22,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Dadra & Nagar Haveli and Daman & Diu,38,bio_bagasse_cogen,Bio-power,component,3.75,3.75,0.0,
+2026-10-31,2026-09-30,1,Dadra & Nagar Haveli and Daman & Diu,38,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Dadra & Nagar Haveli and Daman & Diu,38,bio_total,Bio-power,subtotal,3.75,3.75,0.0,
+2026-10-31,2026-09-30,1,Dadra & Nagar Haveli and Daman & Diu,38,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Dadra & Nagar Haveli and Daman & Diu,38,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Dadra & Nagar Haveli and Daman & Diu,38,large_hydro,Large hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Dadra & Nagar Haveli and Daman & Diu,38,small_hydro,Small hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Dadra & Nagar Haveli and Daman & Diu,38,solar_ground_mounted,Solar,component,14.3,14.3,0.0,
+2026-10-31,2026-09-30,1,Dadra & Nagar Haveli and Daman & Diu,38,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Dadra & Nagar Haveli and Daman & Diu,38,solar_offgrid_kusum_b,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Dadra & Nagar Haveli and Daman & Diu,38,solar_rooftop,Solar,component,129.1,129.72,0.62,
+2026-10-31,2026-09-30,1,Dadra & Nagar Haveli and Daman & Diu,38,solar_total,Solar,subtotal,143.4,144.02,0.62,
+2026-10-31,2026-09-30,1,Dadra & Nagar Haveli and Daman & Diu,38,total_re,Total RE,total,147.15,147.77,0.62,
+2026-10-31,2026-09-30,1,Dadra & Nagar Haveli and Daman & Diu,38,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Delhi,7,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Delhi,7,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Delhi,7,bio_total,Bio-power,subtotal,85.17,85.17,0.0,
+2026-10-31,2026-09-30,1,Delhi,7,bio_wte,Bio-power,component,84.0,84.0,0.0,
+2026-10-31,2026-09-30,1,Delhi,7,bio_wte_offgrid,Bio-power,component,1.17,1.17,0.0,
+2026-10-31,2026-09-30,1,Delhi,7,large_hydro,Large hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Delhi,7,small_hydro,Small hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Delhi,7,solar_ground_mounted,Solar,component,9.84,9.84,0.0,
+2026-10-31,2026-09-30,1,Delhi,7,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Delhi,7,solar_offgrid_kusum_b,Solar,component,1.46,1.46,0.0,
+2026-10-31,2026-09-30,1,Delhi,7,solar_rooftop,Solar,component,454.3,461.33,7.03,
+2026-10-31,2026-09-30,1,Delhi,7,solar_total,Solar,subtotal,465.6,472.63,7.03,
+2026-10-31,2026-09-30,1,Delhi,7,total_re,Total RE,total,550.77,557.8,7.03,
+2026-10-31,2026-09-30,1,Delhi,7,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Goa,30,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Goa,30,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Goa,30,bio_total,Bio-power,subtotal,1.94,1.94,0.0,
+2026-10-31,2026-09-30,1,Goa,30,bio_wte,Bio-power,component,1.94,1.94,0.0,
+2026-10-31,2026-09-30,1,Goa,30,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Goa,30,large_hydro,Large hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Goa,30,small_hydro,Small hydro,technology,0.05,0.05,0.0,
+2026-10-31,2026-09-30,1,Goa,30,solar_ground_mounted,Solar,component,8.52,8.52,0.0,
+2026-10-31,2026-09-30,1,Goa,30,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Goa,30,solar_offgrid_kusum_b,Solar,component,1.49,1.49,0.0,
+2026-10-31,2026-09-30,1,Goa,30,solar_rooftop,Solar,component,92.2,94.8,2.6,
+2026-10-31,2026-09-30,1,Goa,30,solar_total,Solar,subtotal,102.21,104.81,2.6,
+2026-10-31,2026-09-30,1,Goa,30,total_re,Total RE,total,104.2,106.8,2.6,
+2026-10-31,2026-09-30,1,Goa,30,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Gujarat,24,bio_bagasse_cogen,Bio-power,component,65.3,65.3,0.0,
+2026-10-31,2026-09-30,1,Gujarat,24,bio_non_bagasse_cogen,Bio-power,component,12.0,12.0,0.0,
+2026-10-31,2026-09-30,1,Gujarat,24,bio_total,Bio-power,subtotal,129.85,140.11,10.26,
+2026-10-31,2026-09-30,1,Gujarat,24,bio_wte,Bio-power,component,7.5,7.5,0.0,
+2026-10-31,2026-09-30,1,Gujarat,24,bio_wte_offgrid,Bio-power,component,45.05,55.31,10.26,
+2026-10-31,2026-09-30,1,Gujarat,24,large_hydro,Large hydro,technology,1990.0,1990.0,0.0,
+2026-10-31,2026-09-30,1,Gujarat,24,small_hydro,Small hydro,technology,113.3,113.3,0.0,
+2026-10-31,2026-09-30,1,Gujarat,24,solar_ground_mounted,Solar,component,25902.07,26202.27,300.2,
+2026-10-31,2026-09-30,1,Gujarat,24,solar_hybrid,Solar,component,1606.86,1653.66,46.8,
+2026-10-31,2026-09-30,1,Gujarat,24,solar_offgrid_kusum_b,Solar,component,200.53,200.53,0.0,
+2026-10-31,2026-09-30,1,Gujarat,24,solar_rooftop,Solar,component,8525.1,8735.39,210.29,
+2026-10-31,2026-09-30,1,Gujarat,24,solar_total,Solar,subtotal,36234.55,36791.84,557.29,
+2026-10-31,2026-09-30,1,Gujarat,24,total_re,Total RE,total,55511.46,56288.51,777.05,
+2026-10-31,2026-09-30,1,Gujarat,24,wind,Wind,technology,17043.76,17253.26,209.5,
+2026-10-31,2026-09-30,1,Haryana,6,bio_bagasse_cogen,Bio-power,component,151.4,151.4,0.0,
+2026-10-31,2026-09-30,1,Haryana,6,bio_non_bagasse_cogen,Bio-power,component,125.46,125.46,0.0,
+2026-10-31,2026-09-30,1,Haryana,6,bio_total,Bio-power,subtotal,330.88,335.57,4.69,
+2026-10-31,2026-09-30,1,Haryana,6,bio_wte,Bio-power,component,11.2,11.2,0.0,
+2026-10-31,2026-09-30,1,Haryana,6,bio_wte_offgrid,Bio-power,component,42.82,47.51,4.69,
+2026-10-31,2026-09-30,1,Haryana,6,large_hydro,Large hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Haryana,6,small_hydro,Small hydro,technology,73.5,73.5,0.0,
+2026-10-31,2026-09-30,1,Haryana,6,solar_ground_mounted,Solar,component,267.76,267.76,0.0,
+2026-10-31,2026-09-30,1,Haryana,6,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Haryana,6,solar_offgrid_kusum_b,Solar,component,1214.2,1214.2,0.0,
+2026-10-31,2026-09-30,1,Haryana,6,solar_rooftop,Solar,component,1417.4,1464.77,47.37,
+2026-10-31,2026-09-30,1,Haryana,6,solar_total,Solar,subtotal,2899.36,2946.73,47.37,
+2026-10-31,2026-09-30,1,Haryana,6,total_re,Total RE,total,3303.74,3355.8,52.06,
+2026-10-31,2026-09-30,1,Haryana,6,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Himachal Pradesh,2,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Himachal Pradesh,2,bio_non_bagasse_cogen,Bio-power,component,9.2,9.2,0.0,
+2026-10-31,2026-09-30,1,Himachal Pradesh,2,bio_total,Bio-power,subtotal,10.2,10.2,0.0,
+2026-10-31,2026-09-30,1,Himachal Pradesh,2,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Himachal Pradesh,2,bio_wte_offgrid,Bio-power,component,1.0,1.0,0.0,
+2026-10-31,2026-09-30,1,Himachal Pradesh,2,large_hydro,Large hydro,technology,11571.02,11571.02,0.0,
+2026-10-31,2026-09-30,1,Himachal Pradesh,2,small_hydro,Small hydro,technology,1013.46,1013.46,0.0,
+2026-10-31,2026-09-30,1,Himachal Pradesh,2,solar_ground_mounted,Solar,component,284.0,284.0,0.0,
+2026-10-31,2026-09-30,1,Himachal Pradesh,2,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Himachal Pradesh,2,solar_offgrid_kusum_b,Solar,component,34.58,34.58,0.0,
+2026-10-31,2026-09-30,1,Himachal Pradesh,2,solar_rooftop,Solar,component,66.7,71.5,4.8,
+2026-10-31,2026-09-30,1,Himachal Pradesh,2,solar_total,Solar,subtotal,385.29,390.09,4.8,
+2026-10-31,2026-09-30,1,Himachal Pradesh,2,total_re,Total RE,total,12979.97,12984.77,4.8,
+2026-10-31,2026-09-30,1,Himachal Pradesh,2,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Jammu & Kashmir,1,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Jammu & Kashmir,1,bio_non_bagasse_cogen,Bio-power,component,5.0,5.0,0.0,
+2026-10-31,2026-09-30,1,Jammu & Kashmir,1,bio_total,Bio-power,subtotal,5.0,5.0,0.0,
+2026-10-31,2026-09-30,1,Jammu & Kashmir,1,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Jammu & Kashmir,1,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Jammu & Kashmir,1,large_hydro,Large hydro,technology,3360.0,3360.0,0.0,
+2026-10-31,2026-09-30,1,Jammu & Kashmir,1,small_hydro,Small hydro,technology,189.93,189.93,0.0,
+2026-10-31,2026-09-30,1,Jammu & Kashmir,1,solar_ground_mounted,Solar,component,2.49,2.49,0.0,
+2026-10-31,2026-09-30,1,Jammu & Kashmir,1,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Jammu & Kashmir,1,solar_offgrid_kusum_b,Solar,component,38.75,38.75,0.0,
+2026-10-31,2026-09-30,1,Jammu & Kashmir,1,solar_rooftop,Solar,component,230.3,242.6,12.3,
+2026-10-31,2026-09-30,1,Jammu & Kashmir,1,solar_total,Solar,subtotal,271.54,283.84,12.3,
+2026-10-31,2026-09-30,1,Jammu & Kashmir,1,total_re,Total RE,total,3826.47,3838.77,12.3,
+2026-10-31,2026-09-30,1,Jammu & Kashmir,1,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Jharkhand,20,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Jharkhand,20,bio_non_bagasse_cogen,Bio-power,component,19.1,19.1,0.0,
+2026-10-31,2026-09-30,1,Jharkhand,20,bio_total,Bio-power,subtotal,20.14,20.14,0.0,
+2026-10-31,2026-09-30,1,Jharkhand,20,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Jharkhand,20,bio_wte_offgrid,Bio-power,component,1.04,1.04,0.0,
+2026-10-31,2026-09-30,1,Jharkhand,20,large_hydro,Large hydro,technology,210.0,210.0,0.0,
+2026-10-31,2026-09-30,1,Jharkhand,20,small_hydro,Small hydro,technology,4.05,4.05,0.0,
+2026-10-31,2026-09-30,1,Jharkhand,20,solar_ground_mounted,Solar,component,71.0,121.0,50.0,
+2026-10-31,2026-09-30,1,Jharkhand,20,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Jharkhand,20,solar_offgrid_kusum_b,Solar,component,227.74,227.74,0.0,
+2026-10-31,2026-09-30,1,Jharkhand,20,solar_rooftop,Solar,component,96.7,98.66,1.96,
+2026-10-31,2026-09-30,1,Jharkhand,20,solar_total,Solar,subtotal,395.44,447.4,51.96,
+2026-10-31,2026-09-30,1,Jharkhand,20,total_re,Total RE,total,629.63,681.59,51.96,
+2026-10-31,2026-09-30,1,Jharkhand,20,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Karnataka,29,bio_bagasse_cogen,Bio-power,component,1868.91,1868.91,0.0,
+2026-10-31,2026-09-30,1,Karnataka,29,bio_non_bagasse_cogen,Bio-power,component,20.2,20.2,0.0,
+2026-10-31,2026-09-30,1,Karnataka,29,bio_total,Bio-power,subtotal,1917.05,1923.77,6.72,
+2026-10-31,2026-09-30,1,Karnataka,29,bio_wte,Bio-power,component,1.0,1.0,0.0,
+2026-10-31,2026-09-30,1,Karnataka,29,bio_wte_offgrid,Bio-power,component,26.94,33.66,6.72,
+2026-10-31,2026-09-30,1,Karnataka,29,large_hydro,Large hydro,technology,3689.2,3689.2,0.0,
+2026-10-31,2026-09-30,1,Karnataka,29,small_hydro,Small hydro,technology,1284.73,1284.73,0.0,
+2026-10-31,2026-09-30,1,Karnataka,29,solar_ground_mounted,Solar,component,10584.53,10924.47,339.94,
+2026-10-31,2026-09-30,1,Karnataka,29,solar_hybrid,Solar,component,586.75,586.75,0.0,
+2026-10-31,2026-09-30,1,Karnataka,29,solar_offgrid_kusum_b,Solar,component,231.65,231.65,0.0,
+2026-10-31,2026-09-30,1,Karnataka,29,solar_rooftop,Solar,component,945.1,953.21,8.11,
+2026-10-31,2026-09-30,1,Karnataka,29,solar_total,Solar,subtotal,12348.02,12696.07,348.05,
+2026-10-31,2026-09-30,1,Karnataka,29,total_re,Total RE,total,28212.74,28583.71,370.97,
+2026-10-31,2026-09-30,1,Karnataka,29,wind,Wind,technology,8973.74,8989.94,16.2,
+2026-10-31,2026-09-30,1,Kerala,32,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Kerala,32,bio_non_bagasse_cogen,Bio-power,component,2.27,2.27,0.0,
+2026-10-31,2026-09-30,1,Kerala,32,bio_total,Bio-power,subtotal,2.5,2.5,0.0,
+2026-10-31,2026-09-30,1,Kerala,32,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Kerala,32,bio_wte_offgrid,Bio-power,component,0.23,0.23,0.0,
+2026-10-31,2026-09-30,1,Kerala,32,large_hydro,Large hydro,technology,2008.15,2008.15,0.0,
+2026-10-31,2026-09-30,1,Kerala,32,small_hydro,Small hydro,technology,276.52,276.52,0.0,
+2026-10-31,2026-09-30,1,Kerala,32,solar_ground_mounted,Solar,component,342.27,342.27,0.0,
+2026-10-31,2026-09-30,1,Kerala,32,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Kerala,32,solar_offgrid_kusum_b,Solar,component,25.07,25.07,0.0,
+2026-10-31,2026-09-30,1,Kerala,32,solar_rooftop,Solar,component,2259.5,2385.74,126.24,
+2026-10-31,2026-09-30,1,Kerala,32,solar_total,Solar,subtotal,2626.84,2753.08,126.24,
+2026-10-31,2026-09-30,1,Kerala,32,total_re,Total RE,total,4985.53,5111.77,126.24,
+2026-10-31,2026-09-30,1,Kerala,32,wind,Wind,technology,71.52,71.52,0.0,
+2026-10-31,2026-09-30,1,Ladakh,37,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Ladakh,37,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Ladakh,37,bio_total,Bio-power,subtotal,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Ladakh,37,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Ladakh,37,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Ladakh,37,large_hydro,Large hydro,technology,89.0,89.0,0.0,
+2026-10-31,2026-09-30,1,Ladakh,37,small_hydro,Small hydro,technology,45.79,45.79,0.0,
+2026-10-31,2026-09-30,1,Ladakh,37,solar_ground_mounted,Solar,component,6.0,6.0,0.0,
+2026-10-31,2026-09-30,1,Ladakh,37,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Ladakh,37,solar_offgrid_kusum_b,Solar,component,1.35,1.35,0.0,
+2026-10-31,2026-09-30,1,Ladakh,37,solar_rooftop,Solar,component,11.4,12.26,0.86,
+2026-10-31,2026-09-30,1,Ladakh,37,solar_total,Solar,subtotal,18.75,19.61,0.86,
+2026-10-31,2026-09-30,1,Ladakh,37,total_re,Total RE,total,153.54,154.4,0.86,
+2026-10-31,2026-09-30,1,Ladakh,37,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Lakshadweep,31,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Lakshadweep,31,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Lakshadweep,31,bio_total,Bio-power,subtotal,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Lakshadweep,31,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Lakshadweep,31,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Lakshadweep,31,large_hydro,Large hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Lakshadweep,31,small_hydro,Small hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Lakshadweep,31,solar_ground_mounted,Solar,component,2.45,2.45,0.0,
+2026-10-31,2026-09-30,1,Lakshadweep,31,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Lakshadweep,31,solar_offgrid_kusum_b,Solar,component,2.52,2.52,0.0,
+2026-10-31,2026-09-30,1,Lakshadweep,31,solar_rooftop,Solar,component,4.4,4.63,0.23,
+2026-10-31,2026-09-30,1,Lakshadweep,31,solar_total,Solar,subtotal,9.37,9.6,0.23,
+2026-10-31,2026-09-30,1,Lakshadweep,31,total_re,Total RE,total,9.37,9.6,0.23,
+2026-10-31,2026-09-30,1,Lakshadweep,31,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Madhya Pradesh,23,bio_bagasse_cogen,Bio-power,component,92.5,92.5,0.0,
+2026-10-31,2026-09-30,1,Madhya Pradesh,23,bio_non_bagasse_cogen,Bio-power,component,18.85,18.85,0.0,
+2026-10-31,2026-09-30,1,Madhya Pradesh,23,bio_total,Bio-power,subtotal,159.46,165.37,5.91,
+2026-10-31,2026-09-30,1,Madhya Pradesh,23,bio_wte,Bio-power,component,15.4,15.4,0.0,
+2026-10-31,2026-09-30,1,Madhya Pradesh,23,bio_wte_offgrid,Bio-power,component,32.71,38.62,5.91,
+2026-10-31,2026-09-30,1,Madhya Pradesh,23,large_hydro,Large hydro,technology,2235.0,2235.0,0.0,
+2026-10-31,2026-09-30,1,Madhya Pradesh,23,small_hydro,Small hydro,technology,123.71,123.71,0.0,
+2026-10-31,2026-09-30,1,Madhya Pradesh,23,solar_ground_mounted,Solar,component,5346.46,5421.36,74.9,
+2026-10-31,2026-09-30,1,Madhya Pradesh,23,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Madhya Pradesh,23,solar_offgrid_kusum_b,Solar,component,197.77,197.77,0.0,
+2026-10-31,2026-09-30,1,Madhya Pradesh,23,solar_rooftop,Solar,component,1075.6,1124.88,49.28,
+2026-10-31,2026-09-30,1,Madhya Pradesh,23,solar_total,Solar,subtotal,6619.82,6744.0,124.18,
+2026-10-31,2026-09-30,1,Madhya Pradesh,23,total_re,Total RE,total,12877.44,13024.53,147.09,
+2026-10-31,2026-09-30,1,Madhya Pradesh,23,wind,Wind,technology,3739.45,3756.45,17.0,
+2026-10-31,2026-09-30,1,Maharashtra,27,bio_bagasse_cogen,Bio-power,component,2907.3,2907.3,0.0,
+2026-10-31,2026-09-30,1,Maharashtra,27,bio_non_bagasse_cogen,Bio-power,component,16.4,16.4,0.0,
+2026-10-31,2026-09-30,1,Maharashtra,27,bio_total,Bio-power,subtotal,2999.97,3042.26,42.29,
+2026-10-31,2026-09-30,1,Maharashtra,27,bio_wte,Bio-power,component,12.59,12.59,0.0,
+2026-10-31,2026-09-30,1,Maharashtra,27,bio_wte_offgrid,Bio-power,component,63.68,105.97,42.29,
+2026-10-31,2026-09-30,1,Maharashtra,27,large_hydro,Large hydro,technology,3047.0,3047.0,0.0,
+2026-10-31,2026-09-30,1,Maharashtra,27,small_hydro,Small hydro,technology,384.28,384.28,0.0,
+2026-10-31,2026-09-30,1,Maharashtra,27,solar_ground_mounted,Solar,component,12171.3,12196.3,25.0,
+2026-10-31,2026-09-30,1,Maharashtra,27,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Maharashtra,27,solar_offgrid_kusum_b,Solar,component,2249.93,2249.93,0.0,
+2026-10-31,2026-09-30,1,Maharashtra,27,solar_rooftop,Solar,component,5978.7,6202.16,223.46,
+2026-10-31,2026-09-30,1,Maharashtra,27,solar_total,Solar,subtotal,20399.93,20648.39,248.46,
+2026-10-31,2026-09-30,1,Maharashtra,27,total_re,Total RE,total,33315.99,33664.04,348.05,
+2026-10-31,2026-09-30,1,Maharashtra,27,wind,Wind,technology,6484.81,6542.11,57.3,
+2026-10-31,2026-09-30,1,Manipur,14,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Manipur,14,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Manipur,14,bio_total,Bio-power,subtotal,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Manipur,14,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Manipur,14,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Manipur,14,large_hydro,Large hydro,technology,105.0,105.0,0.0,
+2026-10-31,2026-09-30,1,Manipur,14,small_hydro,Small hydro,technology,5.45,5.45,0.0,
+2026-10-31,2026-09-30,1,Manipur,14,solar_ground_mounted,Solar,component,0.6,0.6,0.0,
+2026-10-31,2026-09-30,1,Manipur,14,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Manipur,14,solar_offgrid_kusum_b,Solar,component,6.39,6.39,0.0,
+2026-10-31,2026-09-30,1,Manipur,14,solar_rooftop,Solar,component,10.6,11.46,0.86,
+2026-10-31,2026-09-30,1,Manipur,14,solar_total,Solar,subtotal,17.59,18.45,0.86,
+2026-10-31,2026-09-30,1,Manipur,14,total_re,Total RE,total,128.04,128.9,0.86,
+2026-10-31,2026-09-30,1,Manipur,14,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Meghalaya,17,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Meghalaya,17,bio_non_bagasse_cogen,Bio-power,component,13.8,13.8,0.0,
+2026-10-31,2026-09-30,1,Meghalaya,17,bio_total,Bio-power,subtotal,13.8,13.8,0.0,
+2026-10-31,2026-09-30,1,Meghalaya,17,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Meghalaya,17,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Meghalaya,17,large_hydro,Large hydro,technology,322.0,322.0,0.0,
+2026-10-31,2026-09-30,1,Meghalaya,17,small_hydro,Small hydro,technology,55.03,55.03,0.0,
+2026-10-31,2026-09-30,1,Meghalaya,17,solar_ground_mounted,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Meghalaya,17,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Meghalaya,17,solar_offgrid_kusum_b,Solar,component,4.07,4.07,0.0,
+2026-10-31,2026-09-30,1,Meghalaya,17,solar_rooftop,Solar,component,0.21,0.21,0.0,
+2026-10-31,2026-09-30,1,Meghalaya,17,solar_total,Solar,subtotal,4.28,4.28,0.0,
+2026-10-31,2026-09-30,1,Meghalaya,17,total_re,Total RE,total,395.11,395.11,0.0,
+2026-10-31,2026-09-30,1,Meghalaya,17,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Mizoram,15,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Mizoram,15,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Mizoram,15,bio_total,Bio-power,subtotal,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Mizoram,15,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Mizoram,15,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Mizoram,15,large_hydro,Large hydro,technology,60.0,60.0,0.0,
+2026-10-31,2026-09-30,1,Mizoram,15,small_hydro,Small hydro,technology,45.47,45.47,0.0,
+2026-10-31,2026-09-30,1,Mizoram,15,solar_ground_mounted,Solar,component,22.0,22.0,0.0,
+2026-10-31,2026-09-30,1,Mizoram,15,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Mizoram,15,solar_offgrid_kusum_b,Solar,component,7.12,7.12,0.0,
+2026-10-31,2026-09-30,1,Mizoram,15,solar_rooftop,Solar,component,6.4,6.75,0.35,
+2026-10-31,2026-09-30,1,Mizoram,15,solar_total,Solar,subtotal,35.52,35.87,0.35,
+2026-10-31,2026-09-30,1,Mizoram,15,total_re,Total RE,total,140.99,141.34,0.35,
+2026-10-31,2026-09-30,1,Mizoram,15,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Nagaland,13,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Nagaland,13,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Nagaland,13,bio_total,Bio-power,subtotal,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Nagaland,13,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Nagaland,13,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Nagaland,13,large_hydro,Large hydro,technology,75.0,75.0,0.0,
+2026-10-31,2026-09-30,1,Nagaland,13,small_hydro,Small hydro,technology,35.07,35.07,0.0,
+2026-10-31,2026-09-30,1,Nagaland,13,solar_ground_mounted,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Nagaland,13,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Nagaland,13,solar_offgrid_kusum_b,Solar,component,2.58,2.58,0.0,
+2026-10-31,2026-09-30,1,Nagaland,13,solar_rooftop,Solar,component,1.9,2.19,0.29,
+2026-10-31,2026-09-30,1,Nagaland,13,solar_total,Solar,subtotal,4.48,4.77,0.29,
+2026-10-31,2026-09-30,1,Nagaland,13,total_re,Total RE,total,114.55,114.84,0.29,
+2026-10-31,2026-09-30,1,Nagaland,13,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Odisha,21,bio_bagasse_cogen,Bio-power,component,50.4,50.4,0.0,
+2026-10-31,2026-09-30,1,Odisha,21,bio_non_bagasse_cogen,Bio-power,component,8.82,8.82,0.0,
+2026-10-31,2026-09-30,1,Odisha,21,bio_total,Bio-power,subtotal,64.22,64.22,0.0,
+2026-10-31,2026-09-30,1,Odisha,21,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Odisha,21,bio_wte_offgrid,Bio-power,component,5.0,5.0,0.0,
+2026-10-31,2026-09-30,1,Odisha,21,large_hydro,Large hydro,technology,2154.55,2154.55,0.0,
+2026-10-31,2026-09-30,1,Odisha,21,small_hydro,Small hydro,technology,140.63,140.63,0.0,
+2026-10-31,2026-09-30,1,Odisha,21,solar_ground_mounted,Solar,component,725.96,727.96,2.0,
+2026-10-31,2026-09-30,1,Odisha,21,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Odisha,21,solar_offgrid_kusum_b,Solar,component,84.67,84.67,0.0,
+2026-10-31,2026-09-30,1,Odisha,21,solar_rooftop,Solar,component,471.2,548.62,77.42,
+2026-10-31,2026-09-30,1,Odisha,21,solar_total,Solar,subtotal,1281.83,1361.25,79.42,
+2026-10-31,2026-09-30,1,Odisha,21,total_re,Total RE,total,3641.23,3720.65,79.42,
+2026-10-31,2026-09-30,1,Odisha,21,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Others,,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Others,,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Others,,bio_total,Bio-power,subtotal,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Others,,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Others,,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Others,,large_hydro,Large hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Others,,small_hydro,Small hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Others,,solar_ground_mounted,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Others,,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Others,,solar_offgrid_kusum_b,Solar,component,45.01,45.01,0.0,
+2026-10-31,2026-09-30,1,Others,,solar_rooftop,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Others,,solar_total,Solar,subtotal,45.01,45.01,0.0,
+2026-10-31,2026-09-30,1,Others,,total_re,Total RE,total,49.31,49.31,0.0,
+2026-10-31,2026-09-30,1,Others,,wind,Wind,technology,4.3,4.3,0.0,
+2026-10-31,2026-09-30,1,Puducherry,34,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Puducherry,34,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Puducherry,34,bio_total,Bio-power,subtotal,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Puducherry,34,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Puducherry,34,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Puducherry,34,large_hydro,Large hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Puducherry,34,small_hydro,Small hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Puducherry,34,solar_ground_mounted,Solar,component,1.03,1.03,0.0,
+2026-10-31,2026-09-30,1,Puducherry,34,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Puducherry,34,solar_offgrid_kusum_b,Solar,component,0.18,0.18,0.0,
+2026-10-31,2026-09-30,1,Puducherry,34,solar_rooftop,Solar,component,91.3,93.52,2.22,
+2026-10-31,2026-09-30,1,Puducherry,34,solar_total,Solar,subtotal,92.51,94.73,2.22,
+2026-10-31,2026-09-30,1,Puducherry,34,total_re,Total RE,total,92.51,94.73,2.22,
+2026-10-31,2026-09-30,1,Puducherry,34,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Punjab,3,bio_bagasse_cogen,Bio-power,component,299.5,299.5,0.0,
+2026-10-31,2026-09-30,1,Punjab,3,bio_non_bagasse_cogen,Bio-power,component,237.79,237.79,0.0,
+2026-10-31,2026-09-30,1,Punjab,3,bio_total,Bio-power,subtotal,582.59,584.17,1.58,
+2026-10-31,2026-09-30,1,Punjab,3,bio_wte,Bio-power,component,10.75,10.75,0.0,
+2026-10-31,2026-09-30,1,Punjab,3,bio_wte_offgrid,Bio-power,component,34.55,36.13,1.58,
+2026-10-31,2026-09-30,1,Punjab,3,large_hydro,Large hydro,technology,1096.3,1096.3,0.0,
+2026-10-31,2026-09-30,1,Punjab,3,small_hydro,Small hydro,technology,176.1,176.1,0.0,
+2026-10-31,2026-09-30,1,Punjab,3,solar_ground_mounted,Solar,component,886.77,886.77,0.0,
+2026-10-31,2026-09-30,1,Punjab,3,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Punjab,3,solar_offgrid_kusum_b,Solar,component,117.02,117.02,0.0,
+2026-10-31,2026-09-30,1,Punjab,3,solar_rooftop,Solar,component,696.5,702.86,6.36,
+2026-10-31,2026-09-30,1,Punjab,3,solar_total,Solar,subtotal,1700.29,1706.65,6.36,
+2026-10-31,2026-09-30,1,Punjab,3,total_re,Total RE,total,3555.28,3563.22,7.94,
+2026-10-31,2026-09-30,1,Punjab,3,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Rajasthan,8,bio_bagasse_cogen,Bio-power,component,134.15,134.15,0.0,
+2026-10-31,2026-09-30,1,Rajasthan,8,bio_non_bagasse_cogen,Bio-power,component,2.0,2.0,0.0,
+2026-10-31,2026-09-30,1,Rajasthan,8,bio_total,Bio-power,subtotal,222.42,229.2,6.78,
+2026-10-31,2026-09-30,1,Rajasthan,8,bio_wte,Bio-power,component,74.5,74.5,0.0,
+2026-10-31,2026-09-30,1,Rajasthan,8,bio_wte_offgrid,Bio-power,component,11.77,18.55,6.78,
+2026-10-31,2026-09-30,1,Rajasthan,8,large_hydro,Large hydro,technology,412.5,412.5,0.0,
+2026-10-31,2026-09-30,1,Rajasthan,8,small_hydro,Small hydro,technology,23.85,23.85,0.0,
+2026-10-31,2026-09-30,1,Rajasthan,8,solar_ground_mounted,Solar,component,39363.1,39618.95,255.85,
+2026-10-31,2026-09-30,1,Rajasthan,8,solar_hybrid,Solar,component,2568.3,2700.04,131.74,
+2026-10-31,2026-09-30,1,Rajasthan,8,solar_offgrid_kusum_b,Solar,component,874.44,874.44,0.0,
+2026-10-31,2026-09-30,1,Rajasthan,8,solar_rooftop,Solar,component,2315.6,2434.53,118.93,
+2026-10-31,2026-09-30,1,Rajasthan,8,solar_total,Solar,subtotal,45121.44,45627.96,506.52,
+2026-10-31,2026-09-30,1,Rajasthan,8,total_re,Total RE,total,51595.5,52133.8,538.3,
+2026-10-31,2026-09-30,1,Rajasthan,8,wind,Wind,technology,5815.29,5840.29,25.0,
+2026-10-31,2026-09-30,1,Sikkim,11,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Sikkim,11,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Sikkim,11,bio_total,Bio-power,subtotal,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Sikkim,11,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Sikkim,11,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Sikkim,11,large_hydro,Large hydro,technology,2282.0,2282.0,0.0,
+2026-10-31,2026-09-30,1,Sikkim,11,small_hydro,Small hydro,technology,55.11,55.11,0.0,
+2026-10-31,2026-09-30,1,Sikkim,11,solar_ground_mounted,Solar,component,0.52,0.52,0.0,
+2026-10-31,2026-09-30,1,Sikkim,11,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Sikkim,11,solar_offgrid_kusum_b,Solar,component,1.92,1.92,0.0,
+2026-10-31,2026-09-30,1,Sikkim,11,solar_rooftop,Solar,component,5.12,5.12,0.0,
+2026-10-31,2026-09-30,1,Sikkim,11,solar_total,Solar,subtotal,7.56,7.56,0.0,
+2026-10-31,2026-09-30,1,Sikkim,11,total_re,Total RE,total,2344.67,2344.67,0.0,
+2026-10-31,2026-09-30,1,Sikkim,11,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Tamil Nadu,33,bio_bagasse_cogen,Bio-power,component,969.1,969.1,0.0,
+2026-10-31,2026-09-30,1,Tamil Nadu,33,bio_non_bagasse_cogen,Bio-power,component,52.05,52.05,0.0,
+2026-10-31,2026-09-30,1,Tamil Nadu,33,bio_total,Bio-power,subtotal,1055.12,1055.12,0.0,
+2026-10-31,2026-09-30,1,Tamil Nadu,33,bio_wte,Bio-power,component,6.4,6.4,0.0,
+2026-10-31,2026-09-30,1,Tamil Nadu,33,bio_wte_offgrid,Bio-power,component,27.57,27.57,0.0,
+2026-10-31,2026-09-30,1,Tamil Nadu,33,large_hydro,Large hydro,technology,2203.2,2203.2,0.0,
+2026-10-31,2026-09-30,1,Tamil Nadu,33,small_hydro,Small hydro,technology,123.05,123.05,0.0,
+2026-10-31,2026-09-30,1,Tamil Nadu,33,solar_ground_mounted,Solar,component,12641.87,12927.72,285.85,
+2026-10-31,2026-09-30,1,Tamil Nadu,33,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Tamil Nadu,33,solar_offgrid_kusum_b,Solar,component,75.91,75.91,0.0,
+2026-10-31,2026-09-30,1,Tamil Nadu,33,solar_rooftop,Solar,component,1635.8,1676.98,41.18,
+2026-10-31,2026-09-30,1,Tamil Nadu,33,solar_total,Solar,subtotal,14353.58,14680.62,327.04,
+2026-10-31,2026-09-30,1,Tamil Nadu,33,total_re,Total RE,total,30070.37,30401.01,330.64,
+2026-10-31,2026-09-30,1,Tamil Nadu,33,wind,Wind,technology,12335.42,12339.02,3.6,
+2026-10-31,2026-09-30,1,Telangana,36,bio_bagasse_cogen,Bio-power,component,158.1,158.1,0.0,
+2026-10-31,2026-09-30,1,Telangana,36,bio_non_bagasse_cogen,Bio-power,component,23.74,23.74,0.0,
+2026-10-31,2026-09-30,1,Telangana,36,bio_total,Bio-power,subtotal,242.11,246.48,4.37,
+2026-10-31,2026-09-30,1,Telangana,36,bio_wte,Bio-power,component,45.8,45.8,0.0,
+2026-10-31,2026-09-30,1,Telangana,36,bio_wte_offgrid,Bio-power,component,14.47,18.84,4.37,
+2026-10-31,2026-09-30,1,Telangana,36,large_hydro,Large hydro,technology,2405.6,2405.6,0.0,
+2026-10-31,2026-09-30,1,Telangana,36,small_hydro,Small hydro,technology,89.67,89.67,0.0,
+2026-10-31,2026-09-30,1,Telangana,36,solar_ground_mounted,Solar,component,4360.49,4360.49,0.0,
+2026-10-31,2026-09-30,1,Telangana,36,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Telangana,36,solar_offgrid_kusum_b,Solar,component,8.75,8.75,0.0,
+2026-10-31,2026-09-30,1,Telangana,36,solar_rooftop,Solar,component,795.9,818.76,22.86,
+2026-10-31,2026-09-30,1,Telangana,36,solar_total,Solar,subtotal,5165.14,5188.0,22.86,
+2026-10-31,2026-09-30,1,Telangana,36,total_re,Total RE,total,8030.62,8057.85,27.23,
+2026-10-31,2026-09-30,1,Telangana,36,wind,Wind,technology,128.1,128.1,0.0,
+2026-10-31,2026-09-30,1,Tripura,16,bio_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Tripura,16,bio_non_bagasse_cogen,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Tripura,16,bio_total,Bio-power,subtotal,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Tripura,16,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Tripura,16,bio_wte_offgrid,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Tripura,16,large_hydro,Large hydro,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Tripura,16,small_hydro,Small hydro,technology,16.01,16.01,0.0,
+2026-10-31,2026-09-30,1,Tripura,16,solar_ground_mounted,Solar,component,7.79,7.94,0.15,
+2026-10-31,2026-09-30,1,Tripura,16,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Tripura,16,solar_offgrid_kusum_b,Solar,component,23.64,23.64,0.0,
+2026-10-31,2026-09-30,1,Tripura,16,solar_rooftop,Solar,component,18.2,19.25,1.05,
+2026-10-31,2026-09-30,1,Tripura,16,solar_total,Solar,subtotal,49.63,50.83,1.2,
+2026-10-31,2026-09-30,1,Tripura,16,total_re,Total RE,total,65.64,66.84,1.2,
+2026-10-31,2026-09-30,1,Tripura,16,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Uttar Pradesh,9,bio_bagasse_cogen,Bio-power,component,1985.5,1985.5,0.0,
+2026-10-31,2026-09-30,1,Uttar Pradesh,9,bio_non_bagasse_cogen,Bio-power,component,184.76,184.76,0.0,
+2026-10-31,2026-09-30,1,Uttar Pradesh,9,bio_total,Bio-power,subtotal,2329.89,2358.8,28.91,
+2026-10-31,2026-09-30,1,Uttar Pradesh,9,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Uttar Pradesh,9,bio_wte_offgrid,Bio-power,component,159.63,188.54,28.91,
+2026-10-31,2026-09-30,1,Uttar Pradesh,9,large_hydro,Large hydro,technology,501.6,501.6,0.0,
+2026-10-31,2026-09-30,1,Uttar Pradesh,9,small_hydro,Small hydro,technology,50.6,50.6,0.0,
+2026-10-31,2026-09-30,1,Uttar Pradesh,9,solar_ground_mounted,Solar,component,3185.04,3193.12,8.08,
+2026-10-31,2026-09-30,1,Uttar Pradesh,9,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Uttar Pradesh,9,solar_offgrid_kusum_b,Solar,component,380.63,380.63,0.0,
+2026-10-31,2026-09-30,1,Uttar Pradesh,9,solar_rooftop,Solar,component,3134.9,3394.83,259.93,
+2026-10-31,2026-09-30,1,Uttar Pradesh,9,solar_total,Solar,subtotal,6700.57,6968.58,268.01,
+2026-10-31,2026-09-30,1,Uttar Pradesh,9,total_re,Total RE,total,9582.66,9879.58,296.92,
+2026-10-31,2026-09-30,1,Uttar Pradesh,9,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Uttarakhand,5,bio_bagasse_cogen,Bio-power,component,72.72,72.72,0.0,
+2026-10-31,2026-09-30,1,Uttarakhand,5,bio_non_bagasse_cogen,Bio-power,component,71.92,71.92,0.0,
+2026-10-31,2026-09-30,1,Uttarakhand,5,bio_total,Bio-power,subtotal,161.49,161.49,0.0,
+2026-10-31,2026-09-30,1,Uttarakhand,5,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Uttarakhand,5,bio_wte_offgrid,Bio-power,component,16.85,16.85,0.0,
+2026-10-31,2026-09-30,1,Uttarakhand,5,large_hydro,Large hydro,technology,5035.35,5035.35,0.0,
+2026-10-31,2026-09-30,1,Uttarakhand,5,small_hydro,Small hydro,technology,233.82,233.82,0.0,
+2026-10-31,2026-09-30,1,Uttarakhand,5,solar_ground_mounted,Solar,component,541.05,541.05,0.0,
+2026-10-31,2026-09-30,1,Uttarakhand,5,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,Uttarakhand,5,solar_offgrid_kusum_b,Solar,component,32.68,32.68,0.0,
+2026-10-31,2026-09-30,1,Uttarakhand,5,solar_rooftop,Solar,component,406.4,431.64,25.24,
+2026-10-31,2026-09-30,1,Uttarakhand,5,solar_total,Solar,subtotal,980.13,1005.37,25.24,
+2026-10-31,2026-09-30,1,Uttarakhand,5,total_re,Total RE,total,6410.79,6436.03,25.24,
+2026-10-31,2026-09-30,1,Uttarakhand,5,wind,Wind,technology,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,West Bengal,19,bio_bagasse_cogen,Bio-power,component,300.0,300.0,0.0,
+2026-10-31,2026-09-30,1,West Bengal,19,bio_non_bagasse_cogen,Bio-power,component,43.52,43.52,0.0,
+2026-10-31,2026-09-30,1,West Bengal,19,bio_total,Bio-power,subtotal,351.86,351.86,0.0,
+2026-10-31,2026-09-30,1,West Bengal,19,bio_wte,Bio-power,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,West Bengal,19,bio_wte_offgrid,Bio-power,component,8.34,8.34,0.0,
+2026-10-31,2026-09-30,1,West Bengal,19,large_hydro,Large hydro,technology,1341.2,1341.2,0.0,
+2026-10-31,2026-09-30,1,West Bengal,19,small_hydro,Small hydro,technology,98.5,98.5,0.0,
+2026-10-31,2026-09-30,1,West Bengal,19,solar_ground_mounted,Solar,component,281.23,281.23,0.0,
+2026-10-31,2026-09-30,1,West Bengal,19,solar_hybrid,Solar,component,0.0,0.0,0.0,
+2026-10-31,2026-09-30,1,West Bengal,19,solar_offgrid_kusum_b,Solar,component,13.14,13.14,0.0,
+2026-10-31,2026-09-30,1,West Bengal,19,solar_rooftop,Solar,component,69.13,69.13,0.0,
+2026-10-31,2026-09-30,1,West Bengal,19,solar_total,Solar,subtotal,363.5,363.5,0.0,
+2026-10-31,2026-09-30,1,West Bengal,19,total_re,Total RE,total,2155.06,2155.06,0.0,
+2026-10-31,2026-09-30,1,West Bengal,19,wind,Wind,technology,0.0,0.0,0.0,
